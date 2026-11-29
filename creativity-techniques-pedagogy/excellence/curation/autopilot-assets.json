@@ -12,6 +12,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6.3"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Two studies of the Virgin and Child with a cat and three studies of the Child with a cat",
@@ -88,6 +92,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6.1"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Studies for the Libyan Sibyl",
@@ -168,6 +176,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6.1"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "The Thinker",
@@ -684,6 +696,10 @@
         {
           "project_id": "tc",
           "unit_id": "U3"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Cow",
@@ -720,6 +736,10 @@
         {
           "project_id": "tc",
           "unit_id": "U3"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Maqueta polifunicular",
@@ -760,6 +780,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6.1"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Sketches for the second movement of Symphony no. 7, op. 92 (Petter Sketchbook, 1812)",
@@ -880,6 +904,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6.3"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Design for Three Chairs with Curved Backs",
@@ -952,6 +980,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Iterative Process Diagram",
@@ -988,6 +1024,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Standard Symbols for Process Charts, 1921",
@@ -1024,6 +1068,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Process Chart for Ordering Blank Forms – Present Method, 1921",
@@ -1060,6 +1112,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "A Jacquard loom showing information punchcards",
@@ -1096,6 +1156,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Design for Six Chairs with Scarlet Upholstery",
@@ -1132,6 +1200,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "La danse serpentine, Loïe Fuller et ses transformations",
@@ -1347,6 +1423,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6.1"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Leonardo Design for a Flying Machine, c. 1488.jpg",
@@ -1421,6 +1501,14 @@
         {
           "project_id": "tc",
           "unit_id": "U6.1"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "People in workshop class.jpg",
@@ -1734,6 +1822,14 @@
         {
           "project_id": "ml",
           "unit_id": "ML-CPA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-CH"
         }
       ],
       "title": "Drafting room methods (1918) (14778398165).jpg",
@@ -2130,6 +2226,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Self Portrait of the Artist in His Studio by Thomas Hovenden 1875.jpeg",
@@ -2163,6 +2263,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Frances Benjamin Johnston, Self-Portrait (as \"New Woman\"), 1896.jpg",
@@ -2196,6 +2300,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg",
@@ -2394,6 +2502,10 @@
         {
           "project_id": "tc",
           "unit_id": "U6"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
@@ -3093,6 +3205,10 @@
         {
           "project_id": "tc",
           "unit_id": "ML-CS"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Grammar of Ornament, plate XLIII: Moresque No. 5",
@@ -3128,6 +3244,10 @@
         {
           "project_id": "tc",
           "unit_id": "ML-CS"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "La Mode Illustrée, 1880, No. 22: Toilettes de Mon. Fladry",
@@ -3163,6 +3283,10 @@
         {
           "project_id": "tc",
           "unit_id": "ML-CS"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Strickendes Mädchen (Girl Knitting)",
@@ -3233,6 +3357,10 @@
         {
           "project_id": "tc",
           "unit_id": "ML-CS"
+        },
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
         }
       ],
       "title": "Crazy Quilt",
@@ -3436,6 +3564,76 @@
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
       "origin": "ML-CS conceptual-spaces-creative-change lab-2 (2026-11-16)"
+    },
+    {
+      "asset_id": "wikimedia:File:Great Wave off Kanagawa2.jpg",
+      "assignments": [
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        }
+      ],
+      "title": "The Great Wave off Kanagawa",
+      "raw_title": "File:Great Wave off Kanagawa2.jpg",
+      "alt_text": "Hokusai's Great Wave rises above three boats, its clawed foam almost echoing Mount Fuji in the far distance.",
+      "author": "Katsushika Hokusai",
+      "author_death_year": 1849,
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Great_Wave_off_Kanagawa2.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1849; 1849+70 < 2026: public domain in the EU.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "Public domain",
+      "commons_artist": "Katsushika Hokusai",
+      "date": "circa 1831",
+      "cropped": false,
+      "rights_checked_on": "2026-11-29",
+      "rights_source": "Receipt image metadata + Commons source page; public-domain status verified from author death year and Commons licence marker.",
+      "approved_by": "Cursor forge completion pass (2026-11-29)",
+      "brief": "A world imagined through force and resistance: water becomes a shaping pressure rather than a passive backdrop.",
+      "brief_title": "Katsushika Hokusai, The Great Wave off Kanagawa (circa 1831)",
+      "vision_model": "manual source-image inspection",
+      "vision_fit_score": null,
+      "origin": "ML-IM-BA imagination-bachelard-matter masterclass-1 (2026-11-29)"
+    },
+    {
+      "asset_id": "wikimedia:File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
+      "assignments": [
+        {
+          "project_id": "tc",
+          "unit_id": "ML-IM-BA"
+        }
+      ],
+      "title": "Interior from Strandgade 30",
+      "raw_title": "File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
+      "alt_text": "A quiet Hammershoi interior: pale walls, a wooden floor, and a solitary figure turned away in a nearly empty room.",
+      "author": "Vilhelm Hammershoi",
+      "author_death_year": 1916,
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Interi%C3%B8r_fra_Strandgade_30,_1900.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Vilhelm_Hammersh%C3%B8i%2C_Interi%C3%B8r_fra_Strandgade_30%2C_1900.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1916; 1916+70 < 2026: public domain in the EU.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "Public domain",
+      "commons_artist": "Vilhelm Hammershoi",
+      "date": "1900",
+      "cropped": false,
+      "rights_checked_on": "2026-11-29",
+      "rights_source": "Receipt image metadata + Commons source page; public-domain status verified from author death year and Commons licence marker.",
+      "approved_by": "Cursor forge completion pass (2026-11-29)",
+      "brief": "A room that feels inward and resistant at once, useful for discussing the tension between being against something and being held within it.",
+      "brief_title": "Vilhelm Hammershoi, Interior from Strandgade 30 (1900)",
+      "vision_model": "manual source-image inspection",
+      "vision_fit_score": null,
+      "origin": "ML-IM-BA imagination-bachelard-matter masterclass-4 (2026-11-29)"
     }
   ]
 }

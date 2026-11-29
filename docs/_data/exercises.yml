@@ -1,4 +1,4 @@
-generated: '2026-11-16'
+generated: '2026-11-29'
 exercises:
   - id: alternative-uses-task
     title: Alternative Uses Task
@@ -564,6 +564,74 @@ exercises:
     used_in:
       - /lessons/en/creativity-techniques/u-2-idea-generation-selection/
       - /lessons/en/creativity-techniques/u-4-1-generate-before-you-judge/
+  - id: imagining-for-another-artist
+    title: Imagining for Another Artist
+    technique_id: synectics-excursion
+    status: pilot
+    categories:
+      - urn:in-practice:concept:association
+      - family:generation
+    fieldlex:
+      - ct:embodiedImagination
+    units:
+      - U2
+      - U3
+    summary: >-
+      Borrow another artist's wheelhouse for one short pass, then translate what it unlocks back
+      into your own design brief.
+    time_min: 20
+    group: individual or pairs
+    materials:
+      - one current brief or sketch
+      - notebook or digital canvas
+      - timer
+    requirements:
+      - Start from a brief you already understand.
+      - Name the chosen artist before you begin.
+      - >-
+        Keep the adaptation at the level of tone, pacing, and formal decisions; do not imitate
+        identity markers or copyrighted signatures.
+    accessibility: >-
+      The exercise can be written, spoken, sketched, or storyboarded. Students may choose a
+      designer, musician, filmmaker, or painter as the comparison artist.
+    steps:
+      - Write your brief in one sentence.
+      - Choose one artist whose tone, pacing, or material decisions feel unlike your usual habits.
+      - Spend three minutes listing what that artist would probably emphasise: scale, silence, density, colour, rhythm, texture, restraint, or excess.
+      - Make one fast response to your brief as if you were preparing a piece for that artist.
+      - Mark what became clearer in the borrowed version and what should return to your own voice.
+    adaptation: >-
+      This pilot exercise translates Rubin's music-writing prompt into a third-year design studio
+      exercise. The class version asks for one timed design response plus one boundary note on what
+      should not be borrowed literally.
+    quote:
+      chicago: (Rubin 2023, 59)
+      verbatim: >-
+        In the case of a musician who typically writes their own material, I'll suggest, 'Imagine
+        that a favorite artist asked you to write a song for their next album. What would that song
+        sound like?' [...] By creating something you'd be excited to hear your favorite artist
+        perform, it depersonalizes the process and can allow the writer to break free of themself.
+        [...] Like the other exercises, this can be applied to any craft. If you're a painter,
+        creating an original new work by your favorite artist can open a channel and lead to
+        interesting results. Many artists have a perceived idea of what's in their wheelhouse, and
+        that's ultimately a limitation. So it's helpful to step out of yourself and into someone
+        else's wheelhouse.
+      ref_key: rubin-2023
+    portfolio_trace: >-
+      One borrowed-version response; one note on what changed; one sentence on what returns to your
+      own brief.
+    judged_by: Portfolio rubric — creative fluency, flexibility, and originality
+    graphic:
+      svg: /assets/images/exercise-graphics/imagining-for-another-artist-ce1bc140eb24e859.svg
+      png: /assets/images/exercise-graphics/imagining-for-another-artist-ce1bc140eb24e859.png
+      alt: >-
+        A current brief is rerouted through a chosen artist's wheelhouse, producing several
+        associations and one translated design move.
+      caption: >-
+        Borrow the other artist's wheelhouse to force a new route, then translate only the useful
+        move back to your own brief.
+    used_in:
+      - /lessons/en/master-lectures/imagination-chekhov-body/
   - id: imposing-constraints
     title: Imposing Constraints
     technique_id: constraint-writing
@@ -912,6 +980,73 @@ exercises:
     used_in:
       - /lessons/en/creativity-techniques/u-3-development-solutions/
       - /lessons/en/creativity-techniques/u-5-creativity-technology/
+  - id: personal-analogy-problem-solving
+    title: Personal Analogy for Problem Solving
+    technique_id: synectics-excursion
+    status: pilot
+    categories:
+      - urn:in-practice:concept:association
+      - family:generation
+    fieldlex:
+      - ct:embodiedImagination
+    units:
+      - U2
+      - U3
+    summary: >-
+      Become one part of the problem for a moment, then translate what that embodied shift reveals
+      back into the design situation.
+    time_min: 20
+    group: individual, then pair share
+    materials:
+      - one brief or object sketch
+      - paper or notes app
+      - timer
+    requirements:
+      - Choose one component, material, or user touchpoint rather than a whole system.
+      - >-
+        Keep the exercise fictional and descriptive; do not imitate another person's body,
+        disability, or identity.
+      - End by translating the analogy back into one concrete design move.
+    accessibility: >-
+      The personal analogy can be written in first person rather than acted. Students may speak,
+      draw, or type the object's point of view.
+    steps:
+      - Name one stubborn part of the problem: hinge, handle, seam, fold, edge, warning, waiting line, or interface element.
+      - Write three first-person sentences as if you were that part inside the situation.
+      - Add what pressures, frictions, or desires you feel from within the problem.
+      - Translate those notes back into one practical design change.
+      - >-
+        Pair-share the translated change and say where the analogy helped and where it became
+        misleading.
+    adaptation: >-
+      The classroom version compresses Michalko's personal analogy into a short embodied-writing
+      exercise for design students and adds an explicit ethics boundary against role-playing real
+      identities.
+    quote:
+      chicago: (Michalko 2010, 281)
+      verbatim: >-
+        This analogy involves identifying with some part of your problem and trying to see the
+        challenge from its perspective. Imagine that you are trying to design a new clock. Ask
+        yourself what it would be like to be the hands of a clock. […] The personal analogy demands
+        that you lose yourself in the object of the challenge. Wear the problem's clothes, talk its
+        language, eat its food, sing its songs, recite its slogan and mottos. Become a kind of
+        blood-brother with the object.
+      ref_key: michalko-2010
+    portfolio_trace: >-
+      Three first-person object sentences; one translated design change; one boundary note on where
+      the analogy stopped being useful.
+    judged_by: Portfolio rubric — creative fluency, flexibility, and originality
+    graphic:
+      svg: /assets/images/exercise-graphics/personal-analogy-problem-solving-24788e2132a13016.svg
+      png: /assets/images/exercise-graphics/personal-analogy-problem-solving-24788e2132a13016.png
+      alt: >-
+        A design problem is entered from inside one chosen part, which speaks back and is then
+        translated into a changed design move.
+      caption: >-
+        Enter the problem from inside one part, listen to what it says, then translate that pressure
+        back into a concrete change.
+    used_in:
+      - /lessons/en/master-lectures/imagination-bachelard-matter/
   - id: process-trail
     title: Process trail
     technique_id: process-trail

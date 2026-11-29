@@ -123,8 +123,106 @@
       "rights_status": "ok"
     }
   },
-  "imagination-bachelard-matter": {},
-  "imagination-chekhov-body": {},
+  "imagination-bachelard-matter": {
+    "cover": {
+      "src": "/assets/images/deck-media/f8cc52faf8b35357.webp",
+      "alt": "Chardin painting of a boy building a house of cards.",
+      "caption_html": "<span class=\"slide-caption__title\">Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97</span> · <span class=\"slide-caption__author\">Jean-Baptiste-Siméon Chardin</span> · <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/a/a0/Jean_Sim%C3%A9on_Chardin%2C_The_House_of_Cards%2C_probably_1737%2C_NGA_97.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "analysis-model": {
+      "src": "/assets/images/deck-media/db042aadda24d26b.webp",
+      "alt": "Early-1900s photograph of Gaudí's hanging model for the Colonia Güell church: strings loaded with small sacks of weight hang from the ceiling, with paper draped over them to show the inverted form.",
+      "caption_html": "<span class=\"slide-caption__title\">Maqueta polifunicular</span> · <span class=\"slide-caption__author\">Unknown photographer (Gaudí workshop, c. 1908)</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/5/59/Maqueta_polifunicular.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-1": {
+      "src": "/assets/images/deck-media/9b6542002f1f1eb1.webp",
+      "alt": "Hokusai's Great Wave rises above three boats, its clawed foam almost echoing Mount Fuji in the far distance.",
+      "caption_html": "<span class=\"slide-caption__title\">The Great Wave off Kanagawa</span> · <span class=\"slide-caption__author\">Katsushika Hokusai</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/0/0d/Great_Wave_off_Kanagawa2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-2": {
+      "src": "/assets/images/deck-media/782142ae2d4ee21d.webp",
+      "alt": "An American crazy quilt from about 1880: dozens of irregular silk and velvet patches in reds and browns, stitched together into one surface.",
+      "caption_html": "<span class=\"slide-caption__title\">Crazy Quilt</span> · <span class=\"slide-caption__author\">Unknown American maker; The Metropolitan Museum of Art (photograph, CC0)</span> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/2/24/Crazy_Quilt_MET_DP171162.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-3": {
+      "src": "/assets/images/deck-media/004ceab4c9862728.webp",
+      "alt": "A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
+      "caption_html": "<span class=\"slide-caption__title\">La danse serpentine, Loïe Fuller et ses transformations</span> · <span class=\"slide-caption__author\">Unknown author (before 1900)</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg/1920px-La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-4": {
+      "src": "/assets/images/deck-media/d060360f6f4adce1.webp",
+      "alt": "A quiet Hammershoi interior: pale walls, a wooden floor, and a solitary figure turned away in a nearly empty room.",
+      "caption_html": "<span class=\"slide-caption__title\">Interior from Strandgade 30</span> · <span class=\"slide-caption__author\">Vilhelm Hammershoi</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/1/19/Vilhelm_Hammersh%C3%B8i%2C_Interi%C3%B8r_fra_Strandgade_30%2C_1900.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-5": {
+      "src": "/assets/images/deck-media/8b4874486cda623c.webp",
+      "alt": "An early-19th-century design sheet with six chairs in two rows, each a different frame and back, all sharing the same scarlet upholstery.",
+      "caption_html": "<span class=\"slide-caption__title\">Design for Six Chairs with Scarlet Upholstery</span> · <span class=\"slide-caption__author\">Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0)</span> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg/1920px-Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-6": {
+      "src": "/assets/images/deck-media/dffad12293f6e8ea.webp",
+      "alt": "Photograph of adults seated around tables in a workshop classroom.",
+      "caption_html": "<span class=\"slide-caption__title\">People in workshop class</span> · <span class=\"slide-caption__author\">Harless Todd (U.S. Fish and Wildlife Service)</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/a/a0/People_in_workshop_class.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    }
+  },
+  "imagination-chekhov-body": {
+    "cover": {
+      "src": "/assets/images/deck-media/004ceab4c9862728.webp",
+      "alt": "A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
+      "caption_html": "<span class=\"slide-caption__title\">La danse serpentine, Loïe Fuller et ses transformations</span> · <span class=\"slide-caption__author\">Unknown author (before 1900)</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg/1920px-La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "analysis-model": {
+      "src": "/assets/images/deck-media/1e199b72324443bc.webp",
+      "alt": "Chalk drawing by Michelangelo: a large, carefully modelled study of a bent leg and torso, with two small quick sketches of a seated figure in the corners.",
+      "caption_html": "<span class=\"slide-caption__title\">Studies for the Libyan Sibyl</span> · <span class=\"slide-caption__author\">Michelangelo Buonarroti</span> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Studies_for_the_Libyan_Sibyl_%28recto%29%3B_Studies_for_the_Libyan_Sibyl_and_a_small_Sketch_for_a_Seated_Figure_%28verso%29_MET_DP807402.jpg/1920px-Studies_for_the_Libyan_Sibyl_%28recto%29%3B_Studies_for_the_Libyan_Sibyl_and_a_small_Sketch_for_a_Seated_Figure_%28verso%29_MET_DP807402.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-1": {
+      "src": "/assets/images/deck-media/602b24d382784822.webp",
+      "alt": "Pen-and-ink sheet by Leonardo da Vinci with two studies of the Virgin holding the Christ Child and a cat, and three smaller studies of the Child with the cat, each pose tried differently.",
+      "caption_html": "<span class=\"slide-caption__title\">Two studies of the Virgin and Child with a cat and three studies of the Child with a cat</span> · <span class=\"slide-caption__author\">Leonardo da Vinci</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/b/bc/Leonardo_da_Vinci_-_1860%2C0616.98%2C_Two_studies_of_the_Virgin_and_Child_with_a_cat_and_three_studies_of_the_Child_with_a_cat.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-2": {
+      "src": "/assets/images/deck-media/32b9a38346ca2656.webp",
+      "alt": "An early-19th-century watercolour design sheet showing three chairs side by side, each with a differently curved back and patterned seat.",
+      "caption_html": "<span class=\"slide-caption__title\">Design for Three Chairs with Curved Backs</span> · <span class=\"slide-caption__author\">Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0)</span> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Design_for_Three_Chairs_with_Curved_Backs_%28verso-_Sketch_for_a_Sideboard%29_MET_DP807145.jpg/1920px-Design_for_Three_Chairs_with_Curved_Backs_%28verso-_Sketch_for_a_Sideboard%29_MET_DP807145.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-3": {
+      "src": "/assets/images/deck-media/6bf5e63d3bbb1b00.webp",
+      "alt": "Rodin's bronze The Thinker: a seated nude man leans forward, chin resting on his hand, absorbed in thought before acting.",
+      "caption_html": "<span class=\"slide-caption__title\">The Thinker</span> · <span class=\"slide-caption__author\">Auguste Rodin (sculpture); Cleveland Museum of Art (photograph, CC0)</span> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Auguste_Rodin_-_The_Thinker_-_1917.42_-_Cleveland_Museum_of_Art.tif/lossy-page1-1920px-Auguste_Rodin_-_The_Thinker_-_1917.42_-_Cleveland_Museum_of_Art.tif.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-4": {
+      "src": "/assets/images/deck-media/d9e20550857c9897.webp",
+      "alt": "Pen drawing of Leonardo's flying machine design.",
+      "caption_html": "<span class=\"slide-caption__title\">Leonardo Design for a Flying Machine, c. 1488</span> · <span class=\"slide-caption__author\">Leonardo da Vinci</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/c/c5/Leonardo_Design_for_a_Flying_Machine%2C_c._1488.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-5": {
+      "src": "/assets/images/deck-media/8b4874486cda623c.webp",
+      "alt": "An early-19th-century design sheet with six chairs in two rows, each a different frame and back, all sharing the same scarlet upholstery.",
+      "caption_html": "<span class=\"slide-caption__title\">Design for Six Chairs with Scarlet Upholstery</span> · <span class=\"slide-caption__author\">Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0)</span> · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg/1920px-Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-6": {
+      "src": "/assets/images/deck-media/dffad12293f6e8ea.webp",
+      "alt": "Photograph of adults seated around tables in a workshop classroom.",
+      "caption_html": "<span class=\"slide-caption__title\">People in workshop class</span> · <span class=\"slide-caption__author\">Harless Todd (U.S. Fish and Wildlife Service)</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/a/a0/People_in_workshop_class.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    }
+  },
   "self-creativity-attention": {
     "cover": {
       "src": "/assets/images/deck-media/2ef7976e52c1675b.webp",

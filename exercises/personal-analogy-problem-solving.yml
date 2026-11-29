@@ -1,0 +1,55 @@
+id: personal-analogy-problem-solving
+title: Personal Analogy for Problem Solving
+urn: urn:in-practice:exercise:55588c96e3cf5dfd5bbd990f
+technique_id: synectics-excursion
+status: pilot
+categories:
+- urn:in-practice:concept:association
+- family:generation
+fieldlex:
+- ct:embodiedImagination
+units:
+- U2
+- U3
+summary: Become one part of the problem for a moment, then translate what that embodied shift reveals back into the design situation.
+time_min: 20
+group: individual, then pair share
+materials:
+- one brief or object sketch
+- paper or notes app
+- timer
+requirements:
+- Choose one component, material, or user touchpoint rather than a whole system.
+- Keep the exercise fictional and descriptive; do not imitate another person's body, disability, or identity.
+- End by translating the analogy back into one concrete design move.
+accessibility: The personal analogy can be written in first person rather than acted. Students may speak, draw, or type the object's point of view.
+steps:
+- Name one stubborn part of the problem: hinge, handle, seam, fold, edge, warning, waiting line, or interface element.
+- Write three first-person sentences as if you were that part inside the situation.
+- Add what pressures, frictions, or desires you feel from within the problem.
+- Translate those notes back into one practical design change.
+- Pair-share the translated change and say where the analogy helped and where it became misleading.
+adaptation: The classroom version compresses Michalko's personal analogy into a short embodied-writing exercise for design students and adds an explicit ethics boundary against role-playing real identities.
+quote:
+  chicago: (Michalko 2010, 281)
+  verbatim: "This analogy involves identifying with some part of your problem and trying to see the challenge from its perspective. Imagine that you are trying to design a new clock. Ask yourself what it would be like to be the hands of a clock. […] The personal analogy demands that you lose yourself in the object of the challenge. Wear the problem's clothes, talk its language, eat its food, sing its songs, recite its slogan and mottos. Become a kind of blood-brother with the object."
+  ref_key: michalko-2010
+portfolio_trace: Three first-person object sentences; one translated design change; one boundary note on where the analogy stopped being useful.
+judged_by: Portfolio rubric — creative fluency, flexibility, and originality
+graphic:
+  kind: backtalk-loop
+  alt: A design problem is entered from inside one chosen part, which speaks back and is then translated into a changed design move.
+  caption: Enter the problem from inside one part, listen to what it says, then translate that pressure back into a concrete change.
+  labels: [Chosen part, Become it, It speaks back, Changed move]
+ahmes:
+  document_coat: 2fa7eabe
+  vault_slug: michalko_michael_thinkertoys_a_handbook_of_creative_thinking_techniques_2010_ten_speed_press_2fa7eabe
+  nodes:
+  - node_id: 7755d188-3a66-50a2-b1b0-510b3c8bacf6
+    page_index: 281
+    chicago: (Michalko 2010, 281)
+    role: quote
+  - node_id: 0f86e872-46a2-5aa8-8f51-97c2636d4561
+    page_index: 281
+    chicago: (Michalko 2010, 281)
+    role: quote

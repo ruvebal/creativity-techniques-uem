@@ -10,9 +10,162 @@ layout: null
     "unit_id": "ML-IM-BA",
     "project_id": "tc",
     "strategy": "slide-bound",
-    "description": "Content slides use the course diagram until Commons rights are cleared; structural slides stay geometrical."
+    "description": "Each image is bound to one named slide by asset_id; structural slides stay geometrical."
   },
-  "assets": [],
+  "assets": [
+    {
+      "media_slot_id": "ML-IM-BA.cover",
+      "asset_id": "wikimedia:File:Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/f8cc52faf8b35357.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jean_Sim%C3%A9on_Chardin%2C_The_House_of_Cards%2C_probably_1737%2C_NGA_97.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Jean_Sim%C3%A9on_Chardin,_The_House_of_Cards,_probably_1737,_NGA_97.jpg",
+      "title": "Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97",
+      "alt_text": "Chardin painting of a boy building a house of cards.",
+      "author": "Jean-Baptiste-Siméon Chardin",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Jean-Baptiste-Siméon Chardin · Wikimedia Commons",
+      "author_death_year": 1779,
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1779; NGA CC0.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.analysis-model",
+      "asset_id": "wikimedia:File:Maqueta polifunicular.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/db042aadda24d26b.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Maqueta_polifunicular.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Maqueta_polifunicular.jpg",
+      "title": "Maqueta polifunicular",
+      "alt_text": "Early-1900s photograph of Gaudí's hanging model for the Colonia Güell church: strings loaded with small sacks of weight hang from the ceiling, with paper draped over them to show the inverted form.",
+      "author": "Unknown photographer (Gaudí workshop, c. 1908)",
+      "licence": "PD-EU",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Unknown photographer (Gaudí workshop, c. 1908) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "anonymous photograph c. 1898–1908; model by Antoni Gaudí (d. 1926)",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.masterclass-1",
+      "asset_id": "wikimedia:File:Great Wave off Kanagawa2.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/9b6542002f1f1eb1.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Great_Wave_off_Kanagawa2.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg",
+      "title": "The Great Wave off Kanagawa",
+      "alt_text": "Hokusai's Great Wave rises above three boats, its clawed foam almost echoing Mount Fuji in the far distance.",
+      "author": "Katsushika Hokusai",
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Katsushika Hokusai · Wikimedia Commons",
+      "author_death_year": 1849,
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1849; 1849+70 < 2026: public domain in the EU.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.masterclass-2",
+      "asset_id": "wikimedia:File:Crazy Quilt MET DP171162.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/782142ae2d4ee21d.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Crazy_Quilt_MET_DP171162.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Crazy_Quilt_MET_DP171162.jpg",
+      "title": "Crazy Quilt",
+      "alt_text": "An American crazy quilt from about 1880: dozens of irregular silk and velvet patches in reds and browns, stitched together into one surface.",
+      "author": "Unknown American maker; The Metropolitan Museum of Art (photograph, CC0)",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Unknown American maker; The Metropolitan Museum of Art (photograph, CC0) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "CC0 dedication by the rights holder (The Metropolitan Museum of Art, file page). Underlying work: textile, about 1880.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.masterclass-3",
+      "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/004ceab4c9862728.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg/1920px-La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:La_danse_serpentine,_Lo%C3%AFe_Fuller_et_ses_transformations.jpg",
+      "title": "La danse serpentine, Loïe Fuller et ses transformations",
+      "alt_text": "A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
+      "author": "Unknown author (before 1900)",
+      "licence": "PD-EU",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Unknown author (before 1900) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "anonymous image before 1900",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.masterclass-4",
+      "asset_id": "wikimedia:File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/d060360f6f4adce1.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Vilhelm_Hammersh%C3%B8i%2C_Interi%C3%B8r_fra_Strandgade_30%2C_1900.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Interi%C3%B8r_fra_Strandgade_30,_1900.jpg",
+      "title": "Interior from Strandgade 30",
+      "alt_text": "A quiet Hammershoi interior: pale walls, a wooden floor, and a solitary figure turned away in a nearly empty room.",
+      "author": "Vilhelm Hammershoi",
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Vilhelm Hammershoi · Wikimedia Commons",
+      "author_death_year": 1916,
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1916; 1916+70 < 2026: public domain in the EU.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.masterclass-5",
+      "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/8b4874486cda623c.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg/1920px-Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Design_for_Six_Chairs_with_Scarlet_Upholstery_(verso-_Sketch_for_Sofa)_MET_DP807166.jpg",
+      "title": "Design for Six Chairs with Scarlet Upholstery",
+      "alt_text": "An early-19th-century design sheet with six chairs in two rows, each a different frame and back, all sharing the same scarlet upholstery.",
+      "author": "Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0)",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "CC0 dedication by the rights holder (file page). anonymous 19th-century drawing; Met Open Access CC0",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-BA.masterclass-6",
+      "asset_id": "wikimedia:File:People in workshop class.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/dffad12293f6e8ea.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/People_in_workshop_class.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:People_in_workshop_class.jpg",
+      "title": "People in workshop class",
+      "alt_text": "Photograph of adults seated around tables in a workshop classroom.",
+      "author": "Harless Todd (U.S. Fish and Wildlife Service)",
+      "licence": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Harless Todd (U.S. Fish and Wildlife Service) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "US federal government work; public domain.",
+      "rights_status": "ok",
+      "cropped": false
+    }
+  ],
   "slides": [
     {
       "slide_id": "cover",
@@ -47,9 +200,11 @@ layout: null
           "cite": "Bachelard 2002, 13"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "Hard and soft forces meeting on one material block that splits into two design paths.",
-      "notes": "- Philosophy class for designers: keep claims inside verified pages.\n- Bridge from Chekhov: qualities of action → resistance of matter.\nSource: (Bachelard 2002, 13)\nAsk: What material has already said “no” to your current brief?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
+      "image_brief": "Course-selected comparison: a precarious shelter-image where material balance and collapse are already in tension.",
+      "notes": "- Philosophy class for designers: keep claims inside verified pages.\n- Bridge from Chekhov: qualities of action → resistance of matter.\nSource: (Bachelard 2002, 13)\nAsk: What material has already said “no” to your current brief?",
+      "media_slot_id": "ML-IM-BA.cover"
     },
     {
       "slide_id": "analysis-opener",
@@ -64,9 +219,11 @@ layout: null
       "slide_role": "analysis_model",
       "heading": "Language · medium · support",
       "sentence": "Language: hard/soft, against/in. Medium: poetry vs product brief. Support: paper, stone, screen — each resists differently.",
-      "background_kind": "diagram",
-      "image_brief": "Three carriers — paper fold, stone, phone glass — under the same poetic label “shelter.”",
-      "notes": "- Keep poetic image ≠ user test.\n- Circulation: when the metaphor is published as a campaign claim.\n- Critical (C2): whose labour extracts or finishes the material you romanticise?\nAsk: Who paid the cost of the “soft” experience you are selling?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Maqueta polifunicular.jpg",
+      "image_brief": "Course-selected comparison: a hanging model where support, gravity, and material response can be named before metaphor hardens into form.",
+      "notes": "- Keep poetic image ≠ user test.\n- Circulation: when the metaphor is published as a campaign claim.\n- Critical (C2): whose labour extracts or finishes the material you romanticise?\nAsk: Who paid the cost of the “soft” experience you are selling?",
+      "media_slot_id": "ML-IM-BA.analysis-model"
     },
     {
       "slide_id": "masterclass-1",
@@ -94,8 +251,10 @@ layout: null
           "dcterms:type=Text"
         ]
       },
-      "background_kind": "diagram",
-      "image_brief": "One seed image branching into unexpected further images — change, not photocopy.",
+      "background_kind": "curated",
+      "media_slot_id": "ML-IM-BA.masterclass-1",
+      "asset_id": "wikimedia:File:Great Wave off Kanagawa2.jpg",
+      "image_brief": "Course-selected comparison: a wave-image where matter is not backdrop but force, useful for entering Bachelard through motion, pressure, and transformed scale.",
       "notes": "- Page-verified French introduction held; student slide uses Tao invent rather than broken OCR French.\n- Lesson body cites (Bachelard 1943, introduction) for the philosophical claim.\n- Course analogy only: transform a visual, then test the design against the brief.\nAsk: Did your last “new” image only rearrange the first one?"
     },
     {
@@ -131,9 +290,11 @@ layout: null
           "cite": "Bachelard 2002, 13"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "A split material field: one half crystalline, one half yielding, both labelled as imagined resistance.",
-      "notes": "- Printed 13–14 verified against Dallas Institute scan folios.\n- Not a materials-science experiment.\nSource: (Bachelard 2002, 13–14)\nAsk: Which hardness in your brief is metaphorical, and which you can measure?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Crazy Quilt MET DP171162.jpg",
+      "image_brief": "Course-selected comparison: stitched softness and density on one surface for discussing invitation, exclusion, and tactile value.",
+      "notes": "- Printed 13–14 verified against Dallas Institute scan folios.\n- Not a materials-science experiment.\nSource: (Bachelard 2002, 13–14)\nAsk: Which hardness in your brief is metaphorical, and which you can measure?",
+      "media_slot_id": "ML-IM-BA.masterclass-2"
     },
     {
       "slide_id": "masterclass-3",
@@ -168,9 +329,11 @@ layout: null
           "cite": "Bachelard 2002, 14"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "A hand tool meeting a resistant block; force arrows change with the imagined hardness.",
-      "notes": "- Keep the claim as a philosophy of images, not a studio safety manual.\nSource: (Bachelard 2002, 14)\nAsk: Where does your prototype fight back — and who feels that fight in production?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
+      "image_brief": "Course-selected comparison: silk, light, and drag as a way to talk about material resistance without claiming Bachelard discussed Fuller.",
+      "notes": "- Keep the claim as a philosophy of images, not a studio safety manual.\nSource: (Bachelard 2002, 14)\nAsk: Where does your prototype fight back — and who feels that fight in production?",
+      "media_slot_id": "ML-IM-BA.masterclass-3"
     },
     {
       "slide_id": "masterclass-4",
@@ -206,8 +369,10 @@ layout: null
           "cite": "Bachelard 2011, 2"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "One shelter outline with an outer push (against) and an inner spiral (within).",
+      "background_kind": "curated",
+      "media_slot_id": "ML-IM-BA.masterclass-4",
+      "asset_id": "wikimedia:File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
+      "image_brief": "Course-selected comparison: a room that can feel protective or excluding at once, useful for discussing Bachelard's tension between against and within without pretending the painting illustrates his text directly.",
       "notes": "- Printed folio 2 verified.\n- Course analogy: a garment or UI can protect and confine at once.\nSource: (Bachelard 2011, 2)\nAsk: For whom is your shelter an interior — and for whom a wall?"
     },
     {
@@ -243,9 +408,11 @@ layout: null
           "cite": "Bachelard 2002, 13"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "Two labels swapped: a soft blob marked “hostile” and a hard edge marked “welcome.”",
-      "notes": "- Same page as the hard/soft opening — ambivalence is Bachelard’s point.\nSource: (Bachelard 2002, 13)\nAsk: Which of your brand adjectives would reverse under another user’s body?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
+      "image_brief": "Course-selected comparison: one furniture type shifting value across form variants, useful for discussing poetic inversion.",
+      "notes": "- Same page as the hard/soft opening — ambivalence is Bachelard’s point.\nSource: (Bachelard 2002, 13)\nAsk: Which of your brand adjectives would reverse under another user’s body?",
+      "media_slot_id": "ML-IM-BA.masterclass-5"
     },
     {
       "slide_id": "masterclass-6",
@@ -280,9 +447,11 @@ layout: null
           "cite": "Bachelard 2011, 3"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "A dreamlike interior sketch beside a clipboard checklist — two different jobs.",
-      "notes": "- Printed folio 3 verified.\n- Course ethics: accessibility and usability are not proven by poetic success.\n- Critical (C1/C2): whose “home” image is treated as universal?\nSource: (Bachelard 2011, 3)\nAsk: What did your metaphor hide about maintenance, cost, or access?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:People in workshop class.jpg",
+      "image_brief": "Course-selected comparison: a real room of users and peers that reminds students reverie must still meet public testing and critique.",
+      "notes": "- Printed folio 3 verified.\n- Course ethics: accessibility and usability are not proven by poetic success.\n- Critical (C1/C2): whose “home” image is treated as universal?\nSource: (Bachelard 2011, 3)\nAsk: What did your metaphor hide about maintenance, cost, or access?",
+      "media_slot_id": "ML-IM-BA.masterclass-6"
     },
     {
       "slide_id": "retrieval",
@@ -305,7 +474,7 @@ layout: null
       "slide_role": "lab_opener",
       "background_kind": "geometrical",
       "heading": "Lab held",
-      "sentence": "No two distinct, cite-safe catalogue procedures cleared the no-repeat audit for this theme yet.",
+      "sentence": "Pilot route published: Personal Analogy for Problem Solving. Use the datasheet, then say where becoming the object clarified the image and where it misled you.",
       "background_url": "/assets/images/fractal-pass-track/ct-pass-03-branching-e18a0dc7.svg"
     },
     {

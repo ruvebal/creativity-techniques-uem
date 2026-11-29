@@ -91,9 +91,12 @@ Touch or name one material (paper, fabric, glass, clay). Before theory, say whet
 
 **Critical hook (C1 / C2):** “home” and “softness” are not universal. Ask who cleans, mines, sews or maintains the material you romanticise.
 
-<figure>
-<img src="{{ '/assets/images/lesson-figures/imagination-series/material-reverie.svg' | relative_url }}" alt="A resistant material metaphor branches into two ideas, each returning to a practical test." loading="lazy" decoding="async">
-<figcaption>Course diagram (original): material metaphor → branching images → return to a practical check.</figcaption>
+<figure class="lesson-figure" id="figure-image-change">
+<img src="{{ '/assets/images/deck-media/0ff772256ce4a766.webp' | relative_url }}" alt="A page of Hokusai's sketchbook Manga: travellers under wide straw umbrellas, a porter with a pole and a rider on a horse, drawn in quick, sure lines." loading="lazy" decoding="async">
+<figcaption>
+{% include lesson-figure.html deck="imagination-bachelard-matter" slide="masterclass-1" %}
+<p>Course-selected comparison: the page is used to discuss image-change and serial variation, not as evidence that Bachelard wrote about this particular print.</p>
+</figcaption>
 </figure>
 
 ## Session plan · 120 minutes
@@ -139,9 +142,12 @@ Bachelard writes that the **imagined resistance** we attribute to things first c
 
 After a study marked by the preposition **against**, Bachelard turns to images marked by **in** [(Bachelard 2011, 2)](#ref-bachelard-2011). Resistance and interiority can coexist; they are not a clean either/or.
 
-<figure>
-<img src="{{ '/assets/images/lesson-figures/imagination-series/against-within.svg' | relative_url }}" alt="A house outline with an outer coral arrow labelled against and an inner teal spiral labelled within." loading="lazy" decoding="async">
-<figcaption>Course diagram (original): the same shelter form can push back and enclose.</figcaption>
+<figure class="lesson-figure" id="figure-hard-soft">
+<img src="{{ '/assets/images/deck-media/782142ae2d4ee21d.webp' | relative_url }}" alt="An American crazy quilt from about 1880: dozens of irregular silk and velvet patches in reds and browns, stitched together into one surface." loading="lazy" decoding="async">
+<figcaption>
+{% include lesson-figure.html deck="imagination-bachelard-matter" slide="masterclass-2" %}
+<p>Course-selected comparison: the patchwork surface gives students a bounded way to discuss softness, density, and invitation without claiming Bachelard analysed this textile.</p>
+</figcaption>
 </figure>
 
 **Course analogy:** a garment, app shell or pavilion can protect and confine at once.  
@@ -164,17 +170,20 @@ Material images may look **illusory** to rational observers; Bachelard still fol
 
 **Course rule (ethics, not Bachelard’s measured outcome):** generate with the reverie; then run separate checks for use, access, maintenance and brief fit. Poetic success ≠ usability evidence.
 
-## Lab · catalogue gate
+## Lab · provisional route
 
-No two fitting, cite-safe, non-duplicative catalogue procedures are approved for this theme.
+No two fitting, cite-safe, non-duplicative catalogue procedures are approved for this theme. A **pilot** route is now published for classroom testing:
+
+- [Personal Analogy for Problem Solving]({{ '/exercises/en/personal-analogy-problem-solving/' | relative_url }})
 
 | Candidate | Why rejected for this Lab |
 | --- | --- |
+| `personal-analogy-problem-solving` | Promoted as a **pilot datasheet** for this lesson; still needs fuller catalogue ratification beyond the source quote and classroom adaptation |
 | `analogy-transfer` / `reversal-method` | Already used on student-facing Labs (no-repeat) |
 | `ask-a-crab` | Assigned in U4; must not duplicate |
 | Bespoke “Bachelard exercise” | Not in catalogue — do not invent |
 
-Keep today’s studio try as **analysis notes**. Link public `/exercises/en/…` datasheets only after they are published.
+Keep the pilot as **trial classroom material**. End by noting where becoming the object clarified the material image, and where the analogy became too theatrical or too literal.
 
 ## Workshop
 
@@ -198,7 +207,7 @@ This lecture does not settle Bachelard’s wider philosophy of science, nor does
 ## Editorial note. Work in progress. Teaching Innovation Practice
 {: .lesson-editorial-note }
 
-Page-verified support covers hard/soft and invitation/exclusion [(Bachelard 2002, 13–14)](#ref-bachelard-2002), against/in [(Bachelard 2011, 2)](#ref-bachelard-2011), and the “illusory” warning [(Bachelard 2011, 3)](#ref-bachelard-2011). The Air and Dreams claim is cited by introduction section from the Corti French text [(Bachelard 1943, introduction)](#ref-bachelard-1943); the slide uses a Tao invent rather than broken OCR French. A source file labelled Chimisso is Roch C. Smith’s book and is not cited under that wrong name. Lab incomplete. Hokusai and Hammershøi images were visually inspected but not rights-cleared for binding; original course diagrams carry the lesson.
+Page-verified support covers hard/soft and invitation/exclusion [(Bachelard 2002, 13–14)](#ref-bachelard-2002), against/in [(Bachelard 2011, 2)](#ref-bachelard-2011), and the “illusory” warning [(Bachelard 2011, 3)](#ref-bachelard-2011). The Air and Dreams claim is cited by introduction section from the Corti French text [(Bachelard 1943, introduction)](#ref-bachelard-1943); the slide uses a Tao invent rather than broken OCR French. A source file labelled Chimisso is Roch C. Smith’s book and is not cited under that wrong name. A pilot Lab datasheet is now linked for classroom testing, but the wider catalogue approval gap remains open. The lesson now binds only cleared local deck-media comparisons; the previously inspected Hammershøi candidate still stays out because it was not completed as a registry-bound publication asset.
 
 ## AI-assisted authorship
 

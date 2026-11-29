@@ -10,9 +10,162 @@ layout: null
     "unit_id": "ML-IM-CH",
     "project_id": "tc",
     "strategy": "slide-bound",
-    "description": "Content slides use the course diagram until Commons rights are cleared; structural slides stay geometrical."
+    "description": "Each image is bound to one named slide by asset_id; structural slides stay geometrical."
   },
-  "assets": [],
+  "assets": [
+    {
+      "media_slot_id": "ML-IM-CH.cover",
+      "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/004ceab4c9862728.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg/1920px-La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:La_danse_serpentine,_Lo%C3%AFe_Fuller_et_ses_transformations.jpg",
+      "title": "La danse serpentine, Loïe Fuller et ses transformations",
+      "alt_text": "A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
+      "author": "Unknown author (before 1900)",
+      "licence": "PD-EU",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Unknown author (before 1900) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "anonymous image before 1900",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.analysis-model",
+      "asset_id": "wikimedia:File:Studies for the Libyan Sibyl (recto); Studies for the Libyan Sibyl and a small Sketch for a Seated Figure (verso) MET DP807402.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/1e199b72324443bc.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Studies_for_the_Libyan_Sibyl_%28recto%29%3B_Studies_for_the_Libyan_Sibyl_and_a_small_Sketch_for_a_Seated_Figure_%28verso%29_MET_DP807402.jpg/1920px-Studies_for_the_Libyan_Sibyl_%28recto%29%3B_Studies_for_the_Libyan_Sibyl_and_a_small_Sketch_for_a_Seated_Figure_%28verso%29_MET_DP807402.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Studies_for_the_Libyan_Sibyl_(recto);_Studies_for_the_Libyan_Sibyl_and_a_small_Sketch_for_a_Seated_Figure_(verso)_MET_DP807402.jpg",
+      "title": "Studies for the Libyan Sibyl",
+      "alt_text": "Chalk drawing by Michelangelo: a large, carefully modelled study of a bent leg and torso, with two small quick sketches of a seated figure in the corners.",
+      "author": "Michelangelo Buonarroti",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Michelangelo Buonarroti · Wikimedia Commons",
+      "author_death_year": 1564,
+      "eu_term_ok": true,
+      "eu_term_reason": "CC0 dedication by the rights holder (file page). Underlying work: author died 1564.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.masterclass-1",
+      "asset_id": "wikimedia:File:Leonardo da Vinci - 1860,0616.98, Two studies of the Virgin and Child with a cat and three studies of the Child with a cat.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/602b24d382784822.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Leonardo_da_Vinci_-_1860%2C0616.98%2C_Two_studies_of_the_Virgin_and_Child_with_a_cat_and_three_studies_of_the_Child_with_a_cat.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_1860,0616.98,_Two_studies_of_the_Virgin_and_Child_with_a_cat_and_three_studies_of_the_Child_with_a_cat.jpg",
+      "title": "Two studies of the Virgin and Child with a cat and three studies of the Child with a cat",
+      "alt_text": "Pen-and-ink sheet by Leonardo da Vinci with two studies of the Virgin holding the Christ Child and a cat, and three smaller studies of the Child with the cat, each pose tried differently.",
+      "author": "Leonardo da Vinci",
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Leonardo da Vinci · Wikimedia Commons",
+      "author_death_year": 1519,
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1519; 1519+70 < 2026: public domain in the EU.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.masterclass-2",
+      "asset_id": "wikimedia:File:Design for Three Chairs with Curved Backs (verso- Sketch for a Sideboard) MET DP807145.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/32b9a38346ca2656.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Design_for_Three_Chairs_with_Curved_Backs_%28verso-_Sketch_for_a_Sideboard%29_MET_DP807145.jpg/1920px-Design_for_Three_Chairs_with_Curved_Backs_%28verso-_Sketch_for_a_Sideboard%29_MET_DP807145.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Design_for_Three_Chairs_with_Curved_Backs_(verso-_Sketch_for_a_Sideboard)_MET_DP807145.jpg",
+      "title": "Design for Three Chairs with Curved Backs",
+      "alt_text": "An early-19th-century watercolour design sheet showing three chairs side by side, each with a differently curved back and patterned seat.",
+      "author": "Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0)",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "CC0 dedication by the rights holder (file page). anonymous 19th-century drawing; Met Open Access CC0",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.masterclass-3",
+      "asset_id": "wikimedia:File:Auguste Rodin - The Thinker - 1917.42 - Cleveland Museum of Art.tif",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/6bf5e63d3bbb1b00.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Auguste_Rodin_-_The_Thinker_-_1917.42_-_Cleveland_Museum_of_Art.tif/lossy-page1-1920px-Auguste_Rodin_-_The_Thinker_-_1917.42_-_Cleveland_Museum_of_Art.tif.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Auguste_Rodin_-_The_Thinker_-_1917.42_-_Cleveland_Museum_of_Art.tif",
+      "title": "The Thinker",
+      "alt_text": "Rodin's bronze The Thinker: a seated nude man leans forward, chin resting on his hand, absorbed in thought before acting.",
+      "author": "Auguste Rodin (sculpture); Cleveland Museum of Art (photograph, CC0)",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Auguste Rodin (sculpture); Cleveland Museum of Art (photograph, CC0) · Wikimedia Commons",
+      "author_death_year": 1917,
+      "eu_term_ok": true,
+      "eu_term_reason": "CC0 dedication by the rights holder (file page). Underlying work: author died 1917.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.masterclass-4",
+      "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1488.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/d9e20550857c9897.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Leonardo_Design_for_a_Flying_Machine%2C_c._1488.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_Design_for_a_Flying_Machine,_c._1488.jpg",
+      "title": "Leonardo Design for a Flying Machine, c. 1488",
+      "alt_text": "Pen drawing of Leonardo's flying machine design.",
+      "author": "Leonardo da Vinci",
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Leonardo da Vinci · Wikimedia Commons",
+      "author_death_year": 1519,
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1519; public domain in the EU.",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.masterclass-5",
+      "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/8b4874486cda623c.webp",
+      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg/1920px-Design_for_Six_Chairs_with_Scarlet_Upholstery_%28verso-_Sketch_for_Sofa%29_MET_DP807166.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Design_for_Six_Chairs_with_Scarlet_Upholstery_(verso-_Sketch_for_Sofa)_MET_DP807166.jpg",
+      "title": "Design for Six Chairs with Scarlet Upholstery",
+      "alt_text": "An early-19th-century design sheet with six chairs in two rows, each a different frame and back, all sharing the same scarlet upholstery.",
+      "author": "Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0)",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Anonymous designer (early 19th century); The Metropolitan Museum of Art (CC0) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "CC0 dedication by the rights holder (file page). anonymous 19th-century drawing; Met Open Access CC0",
+      "rights_status": "ok",
+      "cropped": false
+    },
+    {
+      "media_slot_id": "ML-IM-CH.masterclass-6",
+      "asset_id": "wikimedia:File:People in workshop class.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/dffad12293f6e8ea.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/People_in_workshop_class.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:People_in_workshop_class.jpg",
+      "title": "People in workshop class",
+      "alt_text": "Photograph of adults seated around tables in a workshop classroom.",
+      "author": "Harless Todd (U.S. Fish and Wildlife Service)",
+      "licence": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "provider": "Wikimedia Commons",
+      "credit_line": "Harless Todd (U.S. Fish and Wildlife Service) · Wikimedia Commons",
+      "author_death_year": null,
+      "eu_term_ok": true,
+      "eu_term_reason": "US federal government work; public domain.",
+      "rights_status": "ok",
+      "cropped": false
+    }
+  ],
   "slides": [
     {
       "slide_id": "cover",
@@ -47,9 +200,11 @@ layout: null
           "cite": "Chekhov 1991, 99"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "Course diagram of a silhouette whose centre redirects movement into a new outline — the imagined body before the design mark.",
-      "notes": "- Locate the source in acting, not industrial design.\n- Series bridge: imagined qualities today; material resistance next Monday.\nSource: (Chekhov 1991, 99)\nAsk: What would change if your first sketch started from a body’s centre, not from a logo box?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
+      "image_brief": "Course-selected comparison: Loïe Fuller’s transformed dance silhouettes as a public image of moving qualities and atmosphere.",
+      "notes": "- Locate the source in acting, not industrial design.\n- Series bridge: imagined qualities today; material resistance next Monday.\nSource: (Chekhov 1991, 99)\nAsk: What would change if your first sketch started from a body’s centre, not from a logo box?",
+      "media_slot_id": "ML-IM-CH.cover"
     },
     {
       "slide_id": "analysis-opener",
@@ -64,9 +219,11 @@ layout: null
       "slide_role": "analysis_model",
       "heading": "Language · medium · support",
       "sentence": "Language: imagined centre and quality. Medium: acting studio vs design studio. Support: body, sketch, screen — each changes who can read the move.",
-      "background_kind": "diagram",
-      "image_brief": "A triad sketch: body as support, gesture as language, critique wall as medium of circulation.",
-      "notes": "- Language / medium / support before any design analogy.\n- Circulation moment: when the sketch leaves the notebook for critique.\n- Critical hook (C1): whose body is treated as the default “neutral” instrument?\nAsk: Who gets credited when a gesture becomes a product silhouette?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Studies for the Libyan Sibyl (recto); Studies for the Libyan Sibyl and a small Sketch for a Seated Figure (verso) MET DP807402.jpg",
+      "image_brief": "Course-selected comparison: a body-study sheet where posture, weight, and support can be named before any finished figure is resolved.",
+      "notes": "- Language / medium / support before any design analogy.\n- Circulation moment: when the sketch leaves the notebook for critique.\n- Critical hook (C1): whose body is treated as the default “neutral” instrument?\nAsk: Who gets credited when a gesture becomes a product silhouette?",
+      "media_slot_id": "ML-IM-CH.analysis-model"
     },
     {
       "slide_id": "masterclass-1",
@@ -100,9 +257,11 @@ layout: null
           "cite": "Chekhov 1991, 99"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "Two overlapping silhouettes: the actor’s body and a taller, thinner imaginary outline sharing one floor mark.",
-      "notes": "- This is characterisation technique, not a design method claim.\n- Course analogy: start a product study from an imagined centre and reach.\nSource: (Chekhov 1991, 99–100)\nAsk: What parts of a chair “body” would you invent before drawing legs?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Leonardo da Vinci - 1860,0616.98, Two studies of the Virgin and Child with a cat and three studies of the Child with a cat.jpg",
+      "image_brief": "Course-selected comparison: one sheet holding multiple body trials before one relation is carried through.",
+      "notes": "- This is characterisation technique, not a design method claim.\n- Course analogy: start a product study from an imagined centre and reach.\nSource: (Chekhov 1991, 99–100)\nAsk: What parts of a chair “body” would you invent before drawing legs?",
+      "media_slot_id": "ML-IM-CH.masterclass-1"
     },
     {
       "slide_id": "masterclass-2",
@@ -137,9 +296,11 @@ layout: null
           "cite": "Chekhov 1991, 100"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "An arm path drawn twice: once as imagined long lean line, once as the real arm following it.",
-      "notes": "- Follow the imagined outline with the real limb.\n- Consent: no imitating another person’s body or disability.\nSource: (Chekhov 1991, 100)\nAsk: Where does your studio analogy stop being ethical?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Design for Three Chairs with Curved Backs (verso- Sketch for a Sideboard) MET DP807145.jpg",
+      "image_brief": "Course-selected comparison: several chair backs show how one imagined line of action can produce distinct silhouettes.",
+      "notes": "- Follow the imagined outline with the real limb.\n- Consent: no imitating another person’s body or disability.\nSource: (Chekhov 1991, 100)\nAsk: Where does your studio analogy stop being ethical?",
+      "media_slot_id": "ML-IM-CH.masterclass-2"
     },
     {
       "slide_id": "masterclass-3",
@@ -174,9 +335,11 @@ layout: null
           "cite": "Chekhov 1991, 100"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "A chest-centred point with radiating lines that pull a silhouette into one organised stance.",
-      "notes": "- Ideal body here is Chekhov’s acting vocabulary — critique it in class.\n- Design analogy: pick one gravity centre for an object and redraw from there.\nSource: (Chekhov 1991, 100)\nAsk: What “ideal” body does a brand silhouette silently assume?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Auguste Rodin - The Thinker - 1917.42 - Cleveland Museum of Art.tif",
+      "image_brief": "Course-selected comparison: a single centred pose organising the whole figure’s balance and tension.",
+      "notes": "- Ideal body here is Chekhov’s acting vocabulary — critique it in class.\n- Design analogy: pick one gravity centre for an object and redraw from there.\nSource: (Chekhov 1991, 100)\nAsk: What “ideal” body does a brand silhouette silently assume?",
+      "media_slot_id": "ML-IM-CH.masterclass-3"
     },
     {
       "slide_id": "masterclass-4",
@@ -210,9 +373,11 @@ layout: null
           "cite": "Chekhov 1991, 61"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "A single directed gesture arrow that organises scattered image fragments into one line of action.",
-      "notes": "- Chapter opens at printed 58; guiding line verified on 61.\n- Course analogy: one verb for the object — gather, pierce, cradle — then draw only that.\nSource: (Chekhov 1991, 58–61)\nAsk: Which one verb would change your current prototype?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1488.jpg",
+      "image_brief": "Course-selected comparison: a directional study where one governing gesture organises the whole invention.",
+      "notes": "- Chapter opens at printed 58; guiding line verified on 61.\n- Course analogy: one verb for the object — gather, pierce, cradle — then draw only that.\nSource: (Chekhov 1991, 58–61)\nAsk: Which one verb would change your current prototype?",
+      "media_slot_id": "ML-IM-CH.masterclass-4"
     },
     {
       "slide_id": "masterclass-5",
@@ -247,9 +412,11 @@ layout: null
           "cite": "Chekhov 1991, Preface"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "The same gesture drawn three times with different stroke qualities: sharp, soft, hesitant.",
-      "notes": "- Locator: Preface chart summary (roman pages); no arabic folio on that sheet.\n- Design analogy: change only the quality of a line and watch the product mood shift.\nSource: (Chekhov 1991, Preface)\nAsk: What quality would make a door handle refuse a hurried hand?"
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
+      "image_brief": "Course-selected comparison: one recurring furniture type shifts mood through small changes of back, curve, and upholstery.",
+      "notes": "- Locator: Preface chart summary (roman pages); no arabic folio on that sheet.\n- Design analogy: change only the quality of a line and watch the product mood shift.\nSource: (Chekhov 1991, Preface)\nAsk: What quality would make a door handle refuse a hurried hand?",
+      "media_slot_id": "ML-IM-CH.masterclass-5"
     },
     {
       "slide_id": "masterclass-6",
@@ -284,9 +451,11 @@ layout: null
           "cite": "Chekhov 1991, 26"
         }
       ],
-      "background_kind": "diagram",
-      "image_brief": "An empty room outline filled with soft concentric waves that touch every object and figure.",
-      "notes": "- Printed folio 26 verified on the PDF sheet (not pdf_order 69).\n- Circulation: atmosphere becomes legible when the work is put in a real room, feed, or shop.\n- Critical (C2): who labours to build that atmosphere — cleaner, lighting tech, unpaid mood-board intern?\nSource: (Chekhov 1991, 26)\nAsk: Name one atmosphere your portfolio photographs fake."
+      "background_kind": "curated",
+      "asset_id": "wikimedia:File:People in workshop class.jpg",
+      "image_brief": "Course-selected comparison: atmosphere made visible as a shared classroom situation rather than an empty neutral room.",
+      "notes": "- Printed folio 26 verified on the PDF sheet (not pdf_order 69).\n- Circulation: atmosphere becomes legible when the work is put in a real room, feed, or shop.\n- Critical (C2): who labours to build that atmosphere — cleaner, lighting tech, unpaid mood-board intern?\nSource: (Chekhov 1991, 26)\nAsk: Name one atmosphere your portfolio photographs fake.",
+      "media_slot_id": "ML-IM-CH.masterclass-6"
     },
     {
       "slide_id": "retrieval",
@@ -309,7 +478,7 @@ layout: null
       "slide_role": "lab_opener",
       "background_kind": "geometrical",
       "heading": "Lab held",
-      "sentence": "Two catalogue-backed exercises are not yet approved for this theme. Keep today’s traces as analysis notes until datasheets ship.",
+      "sentence": "Pilot route published: Imagining for Another Artist. Use the datasheet, then note where the acting analogy helped and where it stopped travelling.",
       "background_url": "/assets/images/fractal-pass-track/ct-pass-03-branching-e18a0dc7.svg"
     },
     {

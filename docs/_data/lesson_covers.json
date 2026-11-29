@@ -118,5 +118,25 @@
     "master_idea": "Who creates, who owns, who scales?",
     "alt_en": "Ornamental geometric band (placeholder \u2014 not a semantic plate) for Who Creates cycle rationale; abstract, no people.",
     "semantic": false
+  },
+  "imagination-chekhov-body": {
+    "asset": "ct-u2-threshold",
+    "course": "CT",
+    "index": 14,
+    "family": "ct",
+    "mode": "hexaform",
+    "master_idea": "Imagine a body before you draw the move",
+    "alt_en": "Ornamental geometric band (placeholder \u2014 not a semantic plate) for The Imagined Body master lecture; abstract, no people.",
+    "semantic": false
+  },
+  "imagination-bachelard-matter": {
+    "asset": "ct-u3-branching",
+    "course": "CT",
+    "index": 15,
+    "family": "ct",
+    "mode": "hexaform",
+    "master_idea": "Material images change when matter resists",
+    "alt_en": "Ornamental geometric band (placeholder \u2014 not a semantic plate) for Material Imagination master lecture; abstract, no people.",
+    "semantic": false
   }
 }

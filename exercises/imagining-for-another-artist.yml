@@ -1,0 +1,59 @@
+id: imagining-for-another-artist
+title: Imagining for Another Artist
+urn: urn:in-practice:exercise:10b839ef4bddaef81c8d4e7d
+technique_id: synectics-excursion
+status: pilot
+categories:
+- urn:in-practice:concept:association
+- family:generation
+fieldlex:
+- ct:embodiedImagination
+units:
+- U2
+- U3
+summary: Borrow another artist's wheelhouse for one short pass, then translate what it unlocks back into your own design brief.
+time_min: 20
+group: individual or pairs
+materials:
+- one current brief or sketch
+- notebook or digital canvas
+- timer
+requirements:
+- Start from a brief you already understand.
+- Name the chosen artist before you begin.
+- Keep the adaptation at the level of tone, pacing, and formal decisions; do not imitate identity markers or copyrighted signatures.
+accessibility: The exercise can be written, spoken, sketched, or storyboarded. Students may choose a designer, musician, filmmaker, or painter as the comparison artist.
+steps:
+- Write your brief in one sentence.
+- Choose one artist whose tone, pacing, or material decisions feel unlike your usual habits.
+- Spend three minutes listing what that artist would probably emphasise: scale, silence, density, colour, rhythm, texture, restraint, or excess.
+- Make one fast response to your brief as if you were preparing a piece for that artist.
+- Mark what became clearer in the borrowed version and what should return to your own voice.
+adaptation: This pilot exercise translates Rubin's music-writing prompt into a third-year design studio exercise. The class version asks for one timed design response plus one boundary note on what should not be borrowed literally.
+quote:
+  chicago: (Rubin 2023, 59)
+  verbatim: "In the case of a musician who typically writes their own material, I'll suggest, 'Imagine that a favorite artist asked you to write a song for their next album. What would that song sound like?' [...] By creating something you'd be excited to hear your favorite artist perform, it depersonalizes the process and can allow the writer to break free of themself. [...] Like the other exercises, this can be applied to any craft. If you're a painter, creating an original new work by your favorite artist can open a channel and lead to interesting results. Many artists have a perceived idea of what's in their wheelhouse, and that's ultimately a limitation. So it's helpful to step out of yourself and into someone else's wheelhouse."
+  ref_key: rubin-2023
+portfolio_trace: One borrowed-version response; one note on what changed; one sentence on what returns to your own brief.
+judged_by: Portfolio rubric — creative fluency, flexibility, and originality
+graphic:
+  kind: image-web
+  alt: A current brief is rerouted through a chosen artist's wheelhouse, producing several associations and one translated design move.
+  caption: Borrow the other artist's wheelhouse to force a new route, then translate only the useful move back to your own brief.
+  labels: [Current brief, Chosen artist, Tone, Material, Rhythm, Translated move, Keep / drop]
+ahmes:
+  document_coat: 574691eb
+  vault_slug: rick_rubin_the_creative_act_a_way_of_being_penguin_publishing_group_2023_574691eb
+  nodes:
+  - node_id: 214f6c86-e3b0-5cc9-8e98-3888a13bc46c
+    page_index: 59
+    chicago: (Rubin 2023, 59)
+    role: quote
+  - node_id: 184b1674-75a3-5ebb-b269-c0335bb69a93
+    page_index: 59
+    chicago: (Rubin 2023, 59)
+    role: quote
+  - node_id: 037ef060-262e-58e4-9374-aae564fac1d5
+    page_index: 59
+    chicago: (Rubin 2023, 59)
+    role: quote

@@ -90,9 +90,12 @@ Then place the same object in the triad:
 
 **Critical hook (C1):** design schools often treat one able, young, fashion-thin body as the silent default instrument. Chekhov’s “ideal body” language is historically specific; do not import it as a universal user.
 
-<figure>
-<img src="{{ '/assets/images/lesson-figures/imagination-series/imagined-body.svg' | relative_url }}" alt="Three outlined silhouettes: imagine a body's centre, move through its quality, redraw what the gesture suggests." loading="lazy" decoding="async">
-<figcaption>Course diagram (original): imagined centre → quality of movement → design silhouette. Not a Chekhov illustration from the book.</figcaption>
+<figure class="lesson-figure" id="figure-analysis-model">
+<img src="{{ '/assets/images/deck-media/1e199b72324443bc.webp' | relative_url }}" alt="Chalk drawing by Michelangelo: a large, carefully modelled study of a bent leg and torso, with two small quick sketches of a seated figure in the corners." loading="lazy" decoding="async">
+<figcaption>
+{% include lesson-figure.html deck="imagination-chekhov-body" slide="analysis-model" %}
+<p>Course-selected comparison: a body study sheet lets students see how an imagined stance can reorganise form before any finished artefact appears.</p>
+</figcaption>
 </figure>
 
 ## Session plan · 120 minutes
@@ -141,9 +144,12 @@ As images multiply, Chekhov offers a guiding principle: the **Psychological Gest
 **Course analogy:** choose one verb for the artefact; generate only options that obey that verb.  
 **Limit:** a studio verb is a classroom constraint, not Chekhov’s subconscious technique transplanted wholesale.
 
-<figure>
-<img src="{{ '/assets/images/lesson-figures/imagination-series/gesture-quality.svg' | relative_url }}" alt="A reaching gesture, the same gesture with a soft quality, and a resulting product silhouette." loading="lazy" decoding="async">
-<figcaption>Course diagram (original): gesture → quality → form decision.</figcaption>
+<figure class="lesson-figure" id="figure-atmosphere-comparison">
+<img src="{{ '/assets/images/deck-media/004ceab4c9862728.webp' | relative_url }}" alt="A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies." loading="lazy" decoding="async">
+<figcaption>
+{% include lesson-figure.html deck="imagination-chekhov-body" slide="cover" %}
+<p>Course-selected comparison: this engraving is used to discuss shifting movement qualities and atmosphere in public performance, not as evidence that Chekhov analysed Loïe Fuller.</p>
+</figcaption>
 </figure>
 
 ### 5 · Quality changes the move
@@ -164,17 +170,19 @@ Other actors know the stage is never empty: it is filled with **Atmospheres** �
 **Course analogy:** design the room, feed, or retail context that will hold the object — not only the object.  
 **Critical hook (C2):** who labours to build that atmosphere — cleaner, lighting crew, unpaid intern assembling the mood board?
 
-## Lab · catalogue gate
+## Lab · provisional route
 
-The private catalogue does **not** yet supply two approved, distinct, class-ready datasheets for this theme.
+The catalogue still does **not** supply two approved, distinct, class-ready datasheets for this theme. A **pilot** route is now published for classroom testing:
+
+- [Imagining for Another Artist]({{ '/exercises/en/imagining-for-another-artist/' | relative_url }})
 
 | Candidate | URN | Why held |
 | --- | --- | --- |
 | Personal Analogy for Problem Solving | `urn:in-practice:exercise:55588c96e3cf5dfd5bbd990f` | `needs-review`; verdict rejects procedure (no concrete steps/ending) |
-| Imagining for Another Artist | `urn:in-practice:exercise:10b839ef4bddaef81c8d4e7d` | Candidate with Rubin evidence, but not Chekhov; lacks steps/ending; not shortlisted |
+| Imagining for Another Artist | `urn:in-practice:exercise:10b839ef4bddaef81c8d4e7d` | Promoted as a **pilot datasheet** for this lesson; still a course adaptation from Rubin rather than a Chekhov-specific source procedure |
 | Reversal / analogy-transfer | canonical ids | Already used on student-facing Labs or reserved — **no-repeat** |
 
-Until public `/exercises/en/…` datasheets exist, treat the studio try as **analysis notes**, not portfolio Lab credit. Do not invent an unsourced “Chekhov exercise.”
+Treat the pilot as **trial classroom material**, not settled catalogue evidence. Keep one note on where the acting analogy helped and one note on where it stopped travelling.
 
 ## Workshop
 
@@ -198,7 +206,7 @@ This lecture does not close whether an acting centre can become a reliable desig
 ## Editorial note. Work in progress. Teaching Innovation Practice
 {: .lesson-editorial-note }
 
-Page-verified support covers Imaginary Body and Centre [(Chekhov 1991, 99–100)](#ref-chekhov-1991), Psychological Gesture [(Chekhov 1991, 58–61)](#ref-chekhov-1991), Qualities in the Preface chart [(Chekhov 1991, Preface)](#ref-chekhov-1991), and Atmosphere [(Chekhov 1991, 26)](#ref-chekhov-1991). Earlier draft pins that used PDF order as if they were printed pages (36; 69) were discarded. Design translations are course analogies only. Lab remains incomplete pending catalogue approval and a no-repeat clear. Photographic candidates (including a Loïe Fuller image with unresolved EU rights) are not bound; lessons use original course diagrams.
+Page-verified support covers Imaginary Body and Centre [(Chekhov 1991, 99–100)](#ref-chekhov-1991), Psychological Gesture [(Chekhov 1991, 58–61)](#ref-chekhov-1991), Qualities in the Preface chart [(Chekhov 1991, Preface)](#ref-chekhov-1991), and Atmosphere [(Chekhov 1991, 26)](#ref-chekhov-1991). Earlier draft pins that used PDF order as if they were printed pages (36; 69) were discarded. Design translations are course analogies only. A pilot Lab datasheet is now linked for classroom testing, but the wider catalogue gap and no-repeat audit are not fully closed. The page now binds only course-selected comparison images with cleared local deck-media records; the unresolved Toulouse-Lautrec / museum-photo Loïe Fuller candidate remains excluded.
 
 ## AI-assisted authorship
 
