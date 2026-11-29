@@ -1,0 +1,62 @@
+[
+  {
+    "db": "/Users/ruvebal/ahmes-library/scholar/documents/michalko_michael_thinkertoys_a_handbook_of_creative_thinking_techniques_2010_ten_speed_press_2fa7eabe/extract/extraction.db",
+    "node": {
+      "node_id": "0f86e872-46a2-5aa8-8f51-97c2636d4561",
+      "document_id": "620315d7-1191-5246-9d88-9592271ad24d",
+      "markdown_content": "The\tpersonal\tanalogy\tdemands\tthat\tyou\tlose\tyourself\tin\tthe\tobject\tof the\tchallenge.\tWear\tthe\tproblems'\tclothes,\ttalk\tits\tlanguage,\teat\tits\tfood, sing\t its\t songs,\t recite\t its\t slogan\t and\t mottos.\t Become\t a\t kind\t of\t bloodhyphen\twith\tthe\tobject.",
+      "original_hash": "368fd235ffb5687bd0098027fd901d34391765bce2dfdc2bbf6a3bb12612b413",
+      "block_type": "text",
+      "block_subtype": null,
+      "original_content": null,
+      "image_ref": null,
+      "lang_code": null,
+      "created_at": "2026-09-21T18:08:50Z"
+    }
+  },
+  {
+    "db": "/Users/ruvebal/ahmes-library/scholar/documents/rick_rubin_the_creative_act_a_way_of_being_penguin_publishing_group_2023_574691eb/extract/extraction.db",
+    "node": {
+      "node_id": "214f6c86-e3b0-5cc9-8e98-3888a13bc46c",
+      "document_id": "70d22782-f14d-5f48-8ab5-f822be8adf19",
+      "markdown_content": "In the case of a musician who typically writes their own material, I\u2019ll suggest, \u201cImagine that a favorite artist asked you to write a song for their next album. What would that song sound like?\u201d",
+      "original_hash": "b7f8c7e641ff5bb8bc15197777019901f975936c12824f2b50fc32194f7bda52",
+      "block_type": "text",
+      "block_subtype": null,
+      "original_content": null,
+      "image_ref": null,
+      "lang_code": null,
+      "created_at": "2026-09-10T03:58:00Z"
+    }
+  },
+  {
+    "db": "/Users/ruvebal/ahmes-library/scholar/documents/de_bono_edward_lateral_thinking_a_textbook_of_creativity_1970_viking_penguin_books_bb5aec96/extract/extraction.db",
+    "node": {
+      "node_id": "51561c20-5033-599b-98f3-ae3aed5686fd",
+      "document_id": "946d77c9-a555-5ab8-bb5f-8ed4fbd377c1",
+      "markdown_content": "Analogies are used to provide movement The problem under consideration is related to the analogy and then the analogy is developed along its own lines of development. At each stage the development is transferred back to the original problem. Thus the problem is carried along with the analogy. In mathematics one translates things into symbols and then deals with these symbols by means of various mathematical operations. One forgets all about the real meaning of the symbols. At the end the symbols are translated back and one finds out what has become of the original situation. The mathematical operation is a channel which directs the development of the original problem.",
+      "original_hash": "d0b375ed2aca0cdfc0fbed1b6e9943e03cd03c47ec31992e403833bdeb5b16b5",
+      "block_type": "text",
+      "block_subtype": null,
+      "original_content": null,
+      "image_ref": null,
+      "lang_code": null,
+      "created_at": "2026-09-21T18:42:40Z"
+    }
+  },
+  {
+    "db": "/Users/ruvebal/ahmes-library/scholar/documents/de_bono_edward_lateral_thinking_a_textbook_of_creativity_1970_viking_penguin_books_bb5aec96/extract/extraction.db",
+    "node": {
+      "node_id": "89728c25-3d00-5e16-a906-a2cbb0f35148",
+      "document_id": "946d77c9-a555-5ab8-bb5f-8ed4fbd377c1",
+      "markdown_content": "Which of these reversals is the better one? Either will do. It is impossible to say which arrangement will be the more useful until it has proved so. It is not a matter of choosing the more reasonable reversal or the more unreasonable one. One is searching for alternatives, for change, for provocative arrangements of information.",
+      "original_hash": "a5604a092199a4db2b6fafe70c182811778f805ab9e80877afcd59c5d4265078",
+      "block_type": "text",
+      "block_subtype": null,
+      "original_content": null,
+      "image_ref": null,
+      "lang_code": null,
+      "created_at": "2026-09-21T18:41:51Z"
+    }
+  }
+]

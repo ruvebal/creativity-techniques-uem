@@ -1,0 +1,1568 @@
+[
+  {
+    "knowledge_id": "92e457a1-5040-5f42-81a1-40c682de9764",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "79f3f18c-d9b3-5de6-b3d1-97c90e899ede#page=72",
+    "content": "In  Theatre,  Imagination  is  practised,  honoured,  respected,  experienced  and",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6695364971734657,
+    "metadata": {
+      "node_id": "92e457a1-5040-5f42-81a1-40c682de9764",
+      "document_id": "79f3f18c-d9b3-5de6-b3d1-97c90e899ede",
+      "document_title": "Creativity Across the Primary Curriculum",
+      "file_name": "Anna Craft - Creativity Across The Primary Curriculum_ Framing and Developing Pratice.pdf",
+      "source_hash": "061d6093c678b4d3deea13448ef5c94c6f58cb8b6325fdecaa973de1c67785cc",
+      "library": "scholar",
+      "page_index": 72,
+      "document_metadata": {
+        "date": {
+          "value": 2003,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780203457283,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2003,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Creativity Across the Primary Curriculum",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Anna",
+              "family": "Craft"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780203457283",
+            "9780203765524",
+            "9780415200943",
+            "9780415200950"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "creativity",
+            "primary education",
+            "professional development",
+            "National Curriculum",
+            "play",
+            "education",
+            "twenty-first century",
+            "learning"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Taylor & Francis Group",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "138fa6fd0f0cb338c9f3db4d8527493b3676c57ea8b597c57dd667296578bf83",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "7d2eb367-09ea-5e38-a157-14a6f36c39c1",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174#page=38",
+    "content": "This section affords a perspective on intermedial theatre practices through the lens of corporeal literacy. It proposes that theatre practices create situations in which communication happens through several sensory modalities at once. The perspective brings out the performative character of processes of perception and cognition, focusing particularly on the corporeal dimension of these practices. Accordingly, it draws attention to how perception is performed and also to how theatre performance involves complex processes of selection and combination of sensory input.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6687525662363818,
+    "metadata": {
+      "node_id": "7d2eb367-09ea-5e38-a157-14a6f36c39c1",
+      "document_id": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174",
+      "document_title": "Mapping Intermediality in Performance",
+      "file_name": "Sarah_Bay-Cheng_Chiel_Kattenbelt_Andy_Lavender_Robin_Nelson_-_Mapping_Intermediality_in_Performance_Amsterdam_University.pdf",
+      "source_hash": "a3fe90ae1e941b5f74652c8f14715c33b196c5ea5bb800074f33165f7798321a",
+      "library": "scholar",
+      "page_index": 38,
+      "document_metadata": {
+        "date": {
+          "value": "2010-01-01",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "title": {
+          "value": "Mapping Intermediality in Performance",
+          "confidence": 0.85,
+          "provenance": "heading"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "name": "Bay-Cheng, Sarah",
+              "role": "author",
+              "given": "Sarah",
+              "family": "Bay-Cheng"
+            },
+            {
+              "kind": "person",
+              "name": "Kattenbelt, Chiel",
+              "role": "author",
+              "given": "Chiel",
+              "family": "Kattenbelt"
+            },
+            {
+              "kind": "person",
+              "name": "Lavender, Andy",
+              "role": "author",
+              "given": "Andy",
+              "family": "Lavender"
+            },
+            {
+              "kind": "person",
+              "name": "Nelson, Robin",
+              "role": "author",
+              "given": "Robin",
+              "family": "Nelson"
+            }
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "keywords": {
+          "value": [
+            "performance",
+            "intermediality",
+            "media",
+            "digital humanities",
+            "screen media",
+            "network",
+            "mapping",
+            "dialogue",
+            "theory"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "container_title": {
+          "value": "Amsterdam University Press",
+          "confidence": 0.7,
+          "provenance": "llm"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "f8dca09d-b0ff-53e5-bf23-907022b87e3b",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174#page=162",
+    "content": "on theatre. The result is a form that occasionally calls attention to itself, inviting audience members ' eyes to lift from the screen and observe the live space. This movement between the theatre space and the screen suggests a complex dynamic is at work bounded only by our ability to suture the fragmented images ( ! terms: presence; displacement ).",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6626549763728807,
+    "metadata": {
+      "node_id": "f8dca09d-b0ff-53e5-bf23-907022b87e3b",
+      "document_id": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174",
+      "document_title": "Mapping Intermediality in Performance",
+      "file_name": "Sarah_Bay-Cheng_Chiel_Kattenbelt_Andy_Lavender_Robin_Nelson_-_Mapping_Intermediality_in_Performance_Amsterdam_University.pdf",
+      "source_hash": "a3fe90ae1e941b5f74652c8f14715c33b196c5ea5bb800074f33165f7798321a",
+      "library": "scholar",
+      "page_index": 162,
+      "document_metadata": {
+        "date": {
+          "value": "2010-01-01",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "title": {
+          "value": "Mapping Intermediality in Performance",
+          "confidence": 0.85,
+          "provenance": "heading"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "name": "Bay-Cheng, Sarah",
+              "role": "author",
+              "given": "Sarah",
+              "family": "Bay-Cheng"
+            },
+            {
+              "kind": "person",
+              "name": "Kattenbelt, Chiel",
+              "role": "author",
+              "given": "Chiel",
+              "family": "Kattenbelt"
+            },
+            {
+              "kind": "person",
+              "name": "Lavender, Andy",
+              "role": "author",
+              "given": "Andy",
+              "family": "Lavender"
+            },
+            {
+              "kind": "person",
+              "name": "Nelson, Robin",
+              "role": "author",
+              "given": "Robin",
+              "family": "Nelson"
+            }
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "keywords": {
+          "value": [
+            "performance",
+            "intermediality",
+            "media",
+            "digital humanities",
+            "screen media",
+            "network",
+            "mapping",
+            "dialogue",
+            "theory"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "container_title": {
+          "value": "Amsterdam University Press",
+          "confidence": 0.7,
+          "provenance": "llm"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "c6baf54e-eef9-54cc-a503-0c8381ece446",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174#page=250",
+    "content": "meant depicting movement by the unmoving, static medium of the picture, mobile perspective and ultimately non-representational painting; in literature, it meant working on a poetic language, the words of which would cast off their worn-out meanings -as in Chlebnikov ' s invention of the language ' zaum ' , which he saw as going ' beyond reason ' ; and in theatre, it meant turning away from decorated literary texts, and instead telling stories through -and ultimately involving the audience in -the staging of space, light and construction.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6616207945175527,
+    "metadata": {
+      "node_id": "c6baf54e-eef9-54cc-a503-0c8381ece446",
+      "document_id": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174",
+      "document_title": "Mapping Intermediality in Performance",
+      "file_name": "Sarah_Bay-Cheng_Chiel_Kattenbelt_Andy_Lavender_Robin_Nelson_-_Mapping_Intermediality_in_Performance_Amsterdam_University.pdf",
+      "source_hash": "a3fe90ae1e941b5f74652c8f14715c33b196c5ea5bb800074f33165f7798321a",
+      "library": "scholar",
+      "page_index": 250,
+      "document_metadata": {
+        "date": {
+          "value": "2010-01-01",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "title": {
+          "value": "Mapping Intermediality in Performance",
+          "confidence": 0.85,
+          "provenance": "heading"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "name": "Bay-Cheng, Sarah",
+              "role": "author",
+              "given": "Sarah",
+              "family": "Bay-Cheng"
+            },
+            {
+              "kind": "person",
+              "name": "Kattenbelt, Chiel",
+              "role": "author",
+              "given": "Chiel",
+              "family": "Kattenbelt"
+            },
+            {
+              "kind": "person",
+              "name": "Lavender, Andy",
+              "role": "author",
+              "given": "Andy",
+              "family": "Lavender"
+            },
+            {
+              "kind": "person",
+              "name": "Nelson, Robin",
+              "role": "author",
+              "given": "Robin",
+              "family": "Nelson"
+            }
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "keywords": {
+          "value": [
+            "performance",
+            "intermediality",
+            "media",
+            "digital humanities",
+            "screen media",
+            "network",
+            "mapping",
+            "dialogue",
+            "theory"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "container_title": {
+          "value": "Amsterdam University Press",
+          "confidence": 0.7,
+          "provenance": "llm"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "f2835b42-b06e-5198-8e7c-2c784198d2bb",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174#page=79",
+    "content": "Rimini Protokoll turns the process of copying into an artistic process. Along with the special features the experts bring to the performance, the architectural, historical and anecdotal meaning of a particular space is central as a ' starting point and as structuring factor ' (Matzke in Dreysse and Malzacher 2007, 105). Simulation allows both the ' theatricalisation ' of a non-dramatic process and compression to a manageable level. While talking about Switzerland, the country is produced, in front of the audience, as both a demonstration object and a theatre set, standing in for the aspects of the real thing that have been chosen as the topic of the production. Stefan Kaegi, who is mainly responsible for Mnemopark ' s concept and direction, talks of the Swiss landscape looking like a film set when travelling through it by (real-sized) train, raising the sense in the traveller that the idyll is constructed and arranged in this ' extremely concentrated form of naturalness ' (in Rathmanner 2005).",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6612751065158091,
+    "metadata": {
+      "node_id": "f2835b42-b06e-5198-8e7c-2c784198d2bb",
+      "document_id": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174",
+      "document_title": "Mapping Intermediality in Performance",
+      "file_name": "Sarah_Bay-Cheng_Chiel_Kattenbelt_Andy_Lavender_Robin_Nelson_-_Mapping_Intermediality_in_Performance_Amsterdam_University.pdf",
+      "source_hash": "a3fe90ae1e941b5f74652c8f14715c33b196c5ea5bb800074f33165f7798321a",
+      "library": "scholar",
+      "page_index": 79,
+      "document_metadata": {
+        "date": {
+          "value": "2010-01-01",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "title": {
+          "value": "Mapping Intermediality in Performance",
+          "confidence": 0.85,
+          "provenance": "heading"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "name": "Bay-Cheng, Sarah",
+              "role": "author",
+              "given": "Sarah",
+              "family": "Bay-Cheng"
+            },
+            {
+              "kind": "person",
+              "name": "Kattenbelt, Chiel",
+              "role": "author",
+              "given": "Chiel",
+              "family": "Kattenbelt"
+            },
+            {
+              "kind": "person",
+              "name": "Lavender, Andy",
+              "role": "author",
+              "given": "Andy",
+              "family": "Lavender"
+            },
+            {
+              "kind": "person",
+              "name": "Nelson, Robin",
+              "role": "author",
+              "given": "Robin",
+              "family": "Nelson"
+            }
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "keywords": {
+          "value": [
+            "performance",
+            "intermediality",
+            "media",
+            "digital humanities",
+            "screen media",
+            "network",
+            "mapping",
+            "dialogue",
+            "theory"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "container_title": {
+          "value": "Amsterdam University Press",
+          "confidence": 0.7,
+          "provenance": "llm"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "7819384d-e677-5dc6-ba02-9b6891298a11",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "a6eba484-5ea8-5a4a-83cf-01f82228b204#page=75",
+    "content": "Social interaction, such as an encounter between two persons, requires an  imaginative  framework  in  which  those  who  appear  are  qualifi  ed  as actors. It requires an assemblage of things, such as the architecture of a dining room, the language patterns of conversation, or even the food that we prepare for our guests. The imagination invested and exchanged within a social network creates the basis for a symbolic order of things and makes it possible to change this order. This is the alternative concept of imagination proposed by Kant in his Anthropology . 1  Imagination structures our acting and yet is not simply a capacity or a given order, but is being put into play in each moment, in which a doing is to count as an action. Because action always bears a trait of unexpectedness, an event-like quality, every move, every performance modifi  es the imaginative framing in which it is to take place and from which it distinguishes itself.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6608339854172628,
+    "metadata": {
+      "node_id": "7819384d-e677-5dc6-ba02-9b6891298a11",
+      "document_id": "a6eba484-5ea8-5a4a-83cf-01f82228b204",
+      "document_title": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+      "file_name": "(Routledge Research in Cultural and Media Studies) Bernd Huppauf, Christoph Wulf-The Dynamics and Performativity of Imagination_ The Image between the Visible and the Invisible-Routledge (2009).pdf",
+      "source_hash": "94897108added50dd54224e41c16e865d70382876bf6133b07e0f277c629260d",
+      "library": "scholar",
+      "page_index": 75,
+      "document_metadata": {
+        "date": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780415990936,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Bernd",
+              "family": "Hüppauf"
+            },
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Christoph",
+              "family": "Wulf"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780415990936"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Dynamics",
+            "Performativity",
+            "Imagination",
+            "Media",
+            "Culture",
+            "Cultural Studies",
+            "Communication",
+            "Media Reform",
+            "Migration",
+            "Political Communication",
+            "Video",
+            "War",
+            "Diasporic Third Space",
+            "Reporting",
+            "Israeli-Arab Conflict",
+            "Satellite",
+            "Single Market",
+            "Mobile Technologies",
+            "Contemporary Comic Book",
+            "Superhero",
+            "Hegemony",
+            "Deconstruction",
+            "9/11",
+            "Autism",
+            "Representation",
+            "Writers' Houses",
+            "Memory",
+            "Film and Television",
+            "DVD",
+            "Visual Language",
+            "Fashion",
+            "News",
+            "Public Art",
+            "Communication Technology",
+            "European Public Service Television",
+            "Media Globalization",
+            "American Icons",
+            "World Cultures",
+            "Television News",
+            "Public Art",
+            "Nationwide Television Studies",
+            "Global Technology",
+            "Local Singing",
+            "Telecommunications",
+            "Media",
+            "Telecommunications to Media"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Routledge",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "74f86c70ebef44ab3182bf91d54e176fa6973ce5f930d17d7965db4a2e40dba3",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "operator seed: both editors; series heading had blocked cascade",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "8c56fbf8-c649-57a6-94ac-c208072def4f",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174#page=42",
+    "content": "Theatre, dance and performance as staged versions of such mediological acts allow for a critical experimentation with the corporeal dimensions of these acts. ( ' Mediology ' is a term introduced by Régis Debray to reframe the study of media in a manner in which not only the content but also the form of media practices is essential to an understanding of media objects.) The intermedial character of theatre and performance make it possible to intervene in synaesthetic processes of perception and to bring to conscious awareness the facilitations, affordances, restrictions, and demands played out on the body. Here one might think of synaesthetic habits such as the ways in which what is perceived as visual or auditory is actually the product of a combination of sensory input, patterns of preference in how perceptual input gets combined, but also the role played by movement and gesture in the performance of perception, a role that tends to get obscured by the alphabet ' s reductive relation to the corporeal dimension of utterance. Alphabetic writing supports an understanding of the mind or self as disconnected from the body as well as of meaning as separate from embodied materiality. Crucial to this disconnection, according to Rotman, is not only the shift from the aural to the visual observed by Ong but also how the alphabet eliminates the body ' s inner and outer gestures which extend over speech segments beyond individual words. The alphabet is a means of noting down the sounds produced by the bodily organs of speech. The visual form of the letters used to do so have no relation to the body or to how the sounds of speech are received by those hearing them. As a result, what gets lost is:",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6605400566699982,
+    "metadata": {
+      "node_id": "8c56fbf8-c649-57a6-94ac-c208072def4f",
+      "document_id": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174",
+      "document_title": "Mapping Intermediality in Performance",
+      "file_name": "Sarah_Bay-Cheng_Chiel_Kattenbelt_Andy_Lavender_Robin_Nelson_-_Mapping_Intermediality_in_Performance_Amsterdam_University.pdf",
+      "source_hash": "a3fe90ae1e941b5f74652c8f14715c33b196c5ea5bb800074f33165f7798321a",
+      "library": "scholar",
+      "page_index": 42,
+      "document_metadata": {
+        "date": {
+          "value": "2010-01-01",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "title": {
+          "value": "Mapping Intermediality in Performance",
+          "confidence": 0.85,
+          "provenance": "heading"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "name": "Bay-Cheng, Sarah",
+              "role": "author",
+              "given": "Sarah",
+              "family": "Bay-Cheng"
+            },
+            {
+              "kind": "person",
+              "name": "Kattenbelt, Chiel",
+              "role": "author",
+              "given": "Chiel",
+              "family": "Kattenbelt"
+            },
+            {
+              "kind": "person",
+              "name": "Lavender, Andy",
+              "role": "author",
+              "given": "Andy",
+              "family": "Lavender"
+            },
+            {
+              "kind": "person",
+              "name": "Nelson, Robin",
+              "role": "author",
+              "given": "Robin",
+              "family": "Nelson"
+            }
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "keywords": {
+          "value": [
+            "performance",
+            "intermediality",
+            "media",
+            "digital humanities",
+            "screen media",
+            "network",
+            "mapping",
+            "dialogue",
+            "theory"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "container_title": {
+          "value": "Amsterdam University Press",
+          "confidence": 0.7,
+          "provenance": "llm"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "24b2004b-69ce-521f-b0b9-e157ac567c26",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "a6eba484-5ea8-5a4a-83cf-01f82228b204#page=4",
+    "content": "Dynamics and Performativity of Imagination",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6595476749521281,
+    "metadata": {
+      "node_id": "24b2004b-69ce-521f-b0b9-e157ac567c26",
+      "document_id": "a6eba484-5ea8-5a4a-83cf-01f82228b204",
+      "document_title": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+      "file_name": "(Routledge Research in Cultural and Media Studies) Bernd Huppauf, Christoph Wulf-The Dynamics and Performativity of Imagination_ The Image between the Visible and the Invisible-Routledge (2009).pdf",
+      "source_hash": "94897108added50dd54224e41c16e865d70382876bf6133b07e0f277c629260d",
+      "library": "scholar",
+      "page_index": 4,
+      "document_metadata": {
+        "date": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780415990936,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Bernd",
+              "family": "Hüppauf"
+            },
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Christoph",
+              "family": "Wulf"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780415990936"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Dynamics",
+            "Performativity",
+            "Imagination",
+            "Media",
+            "Culture",
+            "Cultural Studies",
+            "Communication",
+            "Media Reform",
+            "Migration",
+            "Political Communication",
+            "Video",
+            "War",
+            "Diasporic Third Space",
+            "Reporting",
+            "Israeli-Arab Conflict",
+            "Satellite",
+            "Single Market",
+            "Mobile Technologies",
+            "Contemporary Comic Book",
+            "Superhero",
+            "Hegemony",
+            "Deconstruction",
+            "9/11",
+            "Autism",
+            "Representation",
+            "Writers' Houses",
+            "Memory",
+            "Film and Television",
+            "DVD",
+            "Visual Language",
+            "Fashion",
+            "News",
+            "Public Art",
+            "Communication Technology",
+            "European Public Service Television",
+            "Media Globalization",
+            "American Icons",
+            "World Cultures",
+            "Television News",
+            "Public Art",
+            "Nationwide Television Studies",
+            "Global Technology",
+            "Local Singing",
+            "Telecommunications",
+            "Media",
+            "Telecommunications to Media"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Routledge",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "74f86c70ebef44ab3182bf91d54e176fa6973ce5f930d17d7965db4a2e40dba3",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "operator seed: both editors; series heading had blocked cascade",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "e05b0b14-771d-55ec-850d-97dbaf86346f",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "a6eba484-5ea8-5a4a-83cf-01f82228b204#page=1",
+    "content": "Dynamics and Performativity of Imagination",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6595476749521281,
+    "metadata": {
+      "node_id": "e05b0b14-771d-55ec-850d-97dbaf86346f",
+      "document_id": "a6eba484-5ea8-5a4a-83cf-01f82228b204",
+      "document_title": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+      "file_name": "(Routledge Research in Cultural and Media Studies) Bernd Huppauf, Christoph Wulf-The Dynamics and Performativity of Imagination_ The Image between the Visible and the Invisible-Routledge (2009).pdf",
+      "source_hash": "94897108added50dd54224e41c16e865d70382876bf6133b07e0f277c629260d",
+      "library": "scholar",
+      "page_index": 1,
+      "document_metadata": {
+        "date": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780415990936,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Bernd",
+              "family": "Hüppauf"
+            },
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Christoph",
+              "family": "Wulf"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780415990936"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Dynamics",
+            "Performativity",
+            "Imagination",
+            "Media",
+            "Culture",
+            "Cultural Studies",
+            "Communication",
+            "Media Reform",
+            "Migration",
+            "Political Communication",
+            "Video",
+            "War",
+            "Diasporic Third Space",
+            "Reporting",
+            "Israeli-Arab Conflict",
+            "Satellite",
+            "Single Market",
+            "Mobile Technologies",
+            "Contemporary Comic Book",
+            "Superhero",
+            "Hegemony",
+            "Deconstruction",
+            "9/11",
+            "Autism",
+            "Representation",
+            "Writers' Houses",
+            "Memory",
+            "Film and Television",
+            "DVD",
+            "Visual Language",
+            "Fashion",
+            "News",
+            "Public Art",
+            "Communication Technology",
+            "European Public Service Television",
+            "Media Globalization",
+            "American Icons",
+            "World Cultures",
+            "Television News",
+            "Public Art",
+            "Nationwide Television Studies",
+            "Global Technology",
+            "Local Singing",
+            "Telecommunications",
+            "Media",
+            "Telecommunications to Media"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Routledge",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "74f86c70ebef44ab3182bf91d54e176fa6973ce5f930d17d7965db4a2e40dba3",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "operator seed: both editors; series heading had blocked cascade",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "90321e0b-508d-5283-93b3-6550bef0ed7b",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "a6eba484-5ea8-5a4a-83cf-01f82228b204#page=0",
+    "content": "Dynamics and Performativity of Imagination",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6595476749521281,
+    "metadata": {
+      "node_id": "90321e0b-508d-5283-93b3-6550bef0ed7b",
+      "document_id": "a6eba484-5ea8-5a4a-83cf-01f82228b204",
+      "document_title": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+      "file_name": "(Routledge Research in Cultural and Media Studies) Bernd Huppauf, Christoph Wulf-The Dynamics and Performativity of Imagination_ The Image between the Visible and the Invisible-Routledge (2009).pdf",
+      "source_hash": "94897108added50dd54224e41c16e865d70382876bf6133b07e0f277c629260d",
+      "library": "scholar",
+      "page_index": 0,
+      "document_metadata": {
+        "date": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780415990936,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Bernd",
+              "family": "Hüppauf"
+            },
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Christoph",
+              "family": "Wulf"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780415990936"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Dynamics",
+            "Performativity",
+            "Imagination",
+            "Media",
+            "Culture",
+            "Cultural Studies",
+            "Communication",
+            "Media Reform",
+            "Migration",
+            "Political Communication",
+            "Video",
+            "War",
+            "Diasporic Third Space",
+            "Reporting",
+            "Israeli-Arab Conflict",
+            "Satellite",
+            "Single Market",
+            "Mobile Technologies",
+            "Contemporary Comic Book",
+            "Superhero",
+            "Hegemony",
+            "Deconstruction",
+            "9/11",
+            "Autism",
+            "Representation",
+            "Writers' Houses",
+            "Memory",
+            "Film and Television",
+            "DVD",
+            "Visual Language",
+            "Fashion",
+            "News",
+            "Public Art",
+            "Communication Technology",
+            "European Public Service Television",
+            "Media Globalization",
+            "American Icons",
+            "World Cultures",
+            "Television News",
+            "Public Art",
+            "Nationwide Television Studies",
+            "Global Technology",
+            "Local Singing",
+            "Telecommunications",
+            "Media",
+            "Telecommunications to Media"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Routledge",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "74f86c70ebef44ab3182bf91d54e176fa6973ce5f930d17d7965db4a2e40dba3",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "operator seed: both editors; series heading had blocked cascade",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "207fca83-88e0-5e24-846b-ef8146055a50",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174#page=67",
+    "content": "chologist first swung the chair with the Boy sitting in it to the offstage camera (now hidden in the wings upstage left), so that the initial projected image was of her pointing to the audience, imploring the Boy to shoot them. She then slowly turned the chair towards the audience shifting the audience ' s focus from the screen to the Boy as he directly confronted the audience. The actor ' s switch from camera to front-on audience contact reflected the playwright ' s theme of the virtual reality/reality interface and reinforced the provocative nature of the text (see Figure 2). The audience were first confronted with the projected image of the Psychologist and Boy looking towards them, which changed to the Boy actually pointing his weapon (a full size replica of a military automatic rifle) at them. What had been a digital reality became a live reality, albeit within the context of a staged performance and underlined the playwright ' s commentary on the transference of screen violence to actual violence.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.6592167434002599,
+    "metadata": {
+      "node_id": "207fca83-88e0-5e24-846b-ef8146055a50",
+      "document_id": "9a5b4e6c-ea90-587c-a0cc-039e1fc57174",
+      "document_title": "Mapping Intermediality in Performance",
+      "file_name": "Sarah_Bay-Cheng_Chiel_Kattenbelt_Andy_Lavender_Robin_Nelson_-_Mapping_Intermediality_in_Performance_Amsterdam_University.pdf",
+      "source_hash": "a3fe90ae1e941b5f74652c8f14715c33b196c5ea5bb800074f33165f7798321a",
+      "library": "scholar",
+      "page_index": 67,
+      "document_metadata": {
+        "date": {
+          "value": "2010-01-01",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "title": {
+          "value": "Mapping Intermediality in Performance",
+          "confidence": 0.85,
+          "provenance": "heading"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "name": "Bay-Cheng, Sarah",
+              "role": "author",
+              "given": "Sarah",
+              "family": "Bay-Cheng"
+            },
+            {
+              "kind": "person",
+              "name": "Kattenbelt, Chiel",
+              "role": "author",
+              "given": "Chiel",
+              "family": "Kattenbelt"
+            },
+            {
+              "kind": "person",
+              "name": "Lavender, Andy",
+              "role": "author",
+              "given": "Andy",
+              "family": "Lavender"
+            },
+            {
+              "kind": "person",
+              "name": "Nelson, Robin",
+              "role": "author",
+              "given": "Robin",
+              "family": "Nelson"
+            }
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "keywords": {
+          "value": [
+            "performance",
+            "intermediality",
+            "media",
+            "digital humanities",
+            "screen media",
+            "network",
+            "mapping",
+            "dialogue",
+            "theory"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "container_title": {
+          "value": "Amsterdam University Press",
+          "confidence": 0.7,
+          "provenance": "llm"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "497ace69-d9d6-5426-968a-ea1bfdaedc87",
+    "collection_name": "project_4db668b5189749a49a15a1674ad66b3c",
+    "source_locator": "a6eba484-5ea8-5a4a-83cf-01f82228b204#page=75",
+    "content": "Imaginative things condition the staging which transforms presence and makes something formerly invisible visible. Kant's example is the dining table. It invites people to come together and sit around it to share a meal. It suggests set patterns of conversation and a feeling of togetherness.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-creativity-techniques",
+    "knowledge_scope": "field_prospection",
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.658691535354419,
+    "metadata": {
+      "node_id": "497ace69-d9d6-5426-968a-ea1bfdaedc87",
+      "document_id": "a6eba484-5ea8-5a4a-83cf-01f82228b204",
+      "document_title": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+      "file_name": "(Routledge Research in Cultural and Media Studies) Bernd Huppauf, Christoph Wulf-The Dynamics and Performativity of Imagination_ The Image between the Visible and the Invisible-Routledge (2009).pdf",
+      "source_hash": "94897108added50dd54224e41c16e865d70382876bf6133b07e0f277c629260d",
+      "library": "scholar",
+      "page_index": 75,
+      "document_metadata": {
+        "date": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780415990936,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2009,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Bernd",
+              "family": "Hüppauf"
+            },
+            {
+              "kind": "person",
+              "role": "editor",
+              "given": "Christoph",
+              "family": "Wulf"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780415990936"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Dynamics",
+            "Performativity",
+            "Imagination",
+            "Media",
+            "Culture",
+            "Cultural Studies",
+            "Communication",
+            "Media Reform",
+            "Migration",
+            "Political Communication",
+            "Video",
+            "War",
+            "Diasporic Third Space",
+            "Reporting",
+            "Israeli-Arab Conflict",
+            "Satellite",
+            "Single Market",
+            "Mobile Technologies",
+            "Contemporary Comic Book",
+            "Superhero",
+            "Hegemony",
+            "Deconstruction",
+            "9/11",
+            "Autism",
+            "Representation",
+            "Writers' Houses",
+            "Memory",
+            "Film and Television",
+            "DVD",
+            "Visual Language",
+            "Fashion",
+            "News",
+            "Public Art",
+            "Communication Technology",
+            "European Public Service Television",
+            "Media Globalization",
+            "American Icons",
+            "World Cultures",
+            "Television News",
+            "Public Art",
+            "Nationwide Television Studies",
+            "Global Technology",
+            "Local Singing",
+            "Telecommunications",
+            "Media",
+            "Telecommunications to Media"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Routledge",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "74f86c70ebef44ab3182bf91d54e176fa6973ce5f930d17d7965db4a2e40dba3",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "operator seed: both editors; series heading had blocked cascade",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  }
+]

@@ -399,3 +399,42 @@ nixon-2020:
   chicago: >-
     Nixon, Natalie. 2020. *The Creativity Leap: Unleash Curiosity, Improvisation, and Intuition at
     Work*. Oakland, CA: Berrett-Koehler.
+
+chekhov-1991:
+  sort: "Chekhov 1991"
+  year: 1991
+  edition_used: >-
+    Harper Perennial (ISBN 9780062730374). Printed folios verified by pdftotext against the scan:
+    Atmosphere ch. opens p. 26; Psychological Gesture ch. opens p. 58 (guiding line p. 61);
+    Imaginary Body characterisation pp. 99–100; Qualities summary in Preface (roman pages — section locator).
+    Do not cite PDF sequence numbers as printed pages.
+  chicago: >-
+    Chekhov, Michael. 1991. *On the Technique of Acting*. Edited by Mel Gordon. New York: Harper Perennial.
+
+bachelard-1943:
+  sort: "Bachelard 1943"
+  year: 1943
+  edition_used: >-
+    French José Corti text held in vault coat c80ddf73; cited by introduction section because the
+    page list is not reliable for arabic pins.
+  chicago: >-
+    Bachelard, Gaston. 1943. *L’Air et les songes: Essai sur l’imagination du mouvement*. Paris: José Corti.
+
+bachelard-2002:
+  sort: "Bachelard 2002"
+  year: 2002
+  edition_used: >-
+    Dallas Institute translation (Haltman). Printed pp. 13–14 verified on PDF sheets 28–29
+    (chapter folio “14” appears on the second sheet). Soft-hyphen OCR in Ahmes nodes normalised
+    against the printed page.
+  chicago: >-
+    Bachelard, Gaston. 2002. *Earth and Reveries of Will: An Essay on the Imagination of Matter*. Translated by Kenneth Haltman. Dallas: Dallas Institute Publications.
+
+bachelard-2011:
+  sort: "Bachelard 2011"
+  year: 2011
+  edition_used: >-
+    Dallas Institute translation (McAllester Jones). Printed foreword pp. 2–3 verified on PDF
+    sheets 20–21. Vault folder labelled Chimisso is Roch C. Smith 2016 — not this work; do not cite as Chimisso.
+  chicago: >-
+    Bachelard, Gaston. 2011. *Earth and Reveries of Repose: An Essay on Images of Interiority*. Translated and annotated by Mary McAllester Jones. Dallas: Dallas Institute Publications.

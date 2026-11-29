@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">Against and within share one shelter form</title>
+<desc id="d">A house-like outline with an outer coral arrow pushing against the wall and an inner teal spiral of enclosure. The same form can resist and invite.</desc>
+<rect width="1200" height="520" fill="#F7F2E8"/>
+<g fill="none" stroke="#1E302C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M420 400V220l180-110 180 110v180z"/>
+<path d="M540 400v-110h120v110"/>
+</g>
+<path d="M250 300l140 0m-30-30 40 30-40 30" fill="none" stroke="#C44536" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 290c40 0 70 30 70 70s-40 60-80 40-40-70 10-90 90-10 90 40" fill="none" stroke="#287668" stroke-width="7" stroke-linecap="round"/>
+<g fill="#1E302C" font-family="Arial,sans-serif" font-size="24">
+<text x="200" y="460">against</text>
+<text x="680" y="460">within</text>
+</g>
+</svg>

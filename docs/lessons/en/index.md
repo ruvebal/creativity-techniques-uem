@@ -29,6 +29,12 @@ description: 'English lesson hub for Creativity Techniques and master lectures.'
       </a>
     </li>
     <li>
+      <a href="{{ '/lessons/en/master-lectures/imagination-chekhov-body/' | relative_url }}">
+        <strong>Imagination series</strong>
+        <span>Chekhov imagined body → Bachelard material imagination · two Mondays</span>
+      </a>
+    </li>
+    <li>
       <a href="{{ '/lessons/en/master-lectures/who-creates-who-owns-who-scales/' | relative_url }}">
         <strong>Who Creates, Who Owns, Who Scales?</strong>
         <span>Cycle rationale · Edison / Fuller series</span>

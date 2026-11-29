@@ -41,9 +41,16 @@ Start the [Final Portfolio Notebook]({{ '/assignments/en/creativity-techniques-p
 
 ## Master Lectures (transversal)
 
+Full list: [Master Lectures hub]({{ '/lessons/en/master-lectures/' | relative_url }}). Also indexed on the [track page]({{ '/tracks/en/creativity-techniques/' | relative_url }}) from `tracks.yml`.
+
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
 | **Creative process analysis** | [Lesson]({{ '/lessons/en/master-lectures/creative-process-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/creative-process-analysis/' | relative_url }}) |
+| **Self & Creativity I — Attention** | [Lesson]({{ '/lessons/en/master-lectures/self-creativity-attention/' | relative_url }}) | [Deck]({{ '/master-lectures/self-creativity-attention/' | relative_url }}) |
+| **Self & Creativity II — Depth** | [Lesson]({{ '/lessons/en/master-lectures/self-creativity-depth/' | relative_url }}) | [Deck]({{ '/master-lectures/self-creativity-depth/' | relative_url }}) |
+| **Conceptual Spaces and Creative Change** | [Lesson]({{ '/lessons/en/master-lectures/conceptual-spaces-creative-change/' | relative_url }}) | [Deck]({{ '/master-lectures/conceptual-spaces-creative-change/' | relative_url }}) |
+| **Imagination I — The Imagined Body** (Chekhov) {% include wip-badge.html %} | [Lesson]({{ '/lessons/en/master-lectures/imagination-chekhov-body/' | relative_url }}) | [Deck]({{ '/master-lectures/imagination-chekhov-body/' | relative_url }}) |
+| **Imagination II — Material Imagination** (Bachelard) {% include wip-badge.html %} | [Lesson]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/' | relative_url }}) | [Deck]({{ '/master-lectures/imagination-bachelard-matter/' | relative_url }}) |
 | **Who Creates, Who Owns, Who Scales?** — cycle rationale {% include wip-badge.html %} | [Read first]({{ '/lessons/en/master-lectures/who-creates-who-owns-who-scales/' | relative_url }}) | — |
 | **Who Creates… (Edison)** | [Lesson]({{ '/lessons/en/master-lectures/who-creates-edison/' | relative_url }}) | [Deck]({{ '/master-lectures/who-creates-edison/' | relative_url }}) |
 | **Who Creates… (Fuller)** | [Lesson]({{ '/lessons/en/master-lectures/who-creates-fuller/' | relative_url }}) | [Deck]({{ '/master-lectures/who-creates-fuller/' | relative_url }}) |

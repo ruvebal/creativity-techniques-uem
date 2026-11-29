@@ -1,0 +1,1966 @@
+[
+  {
+    "knowledge_id": "827f952b-402d-50f4-9d95-e229b6c92f93",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "6fbee38a-4884-518b-8aed-0de029e19033#page=6",
+    "content": "Translating Bachelard' s Material Imagination",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.8002297538570876,
+    "metadata": {
+      "node_id": "827f952b-402d-50f4-9d95-e229b6c92f93",
+      "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+      "document_title": "Earth and Reveries of Repose",
+      "file_name": "bachelard-earth-and-reveries-of-repose-en-2011.pdf",
+      "source_hash": "639298bd5290f41691fd2c31e133c462de11574e6071b42bf9d8dfd4a1d73ca2",
+      "library": "scholar",
+      "page_index": 6,
+      "document_metadata": {
+        "date": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780911005530,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Earth and Reveries of Repose",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Gaston",
+              "family": "Bachelard"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester",
+              "family": "Jones"
+            },
+            {
+              "kind": "person",
+              "given": "cover illustration Robert",
+              "family": "Lapoujade"
+            },
+            {
+              "kind": "person",
+              "given": "Joanne H.",
+              "family": "Stroud"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester Jones - Translated from the French and",
+              "family": "annotated"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780911005530",
+            "9780911005523"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Gaston Bachelard",
+            "Earth and Reveries of Repose",
+            "Bacbelard Translation Series"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Dallas Institute Publications",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "ed961630a2034f920955b2725d594d5084b412cd39fb9f37dfbae5b339ae819c",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "3fba315f-7f53-5525-a694-2c70b821a18a",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=111",
+    "content": "The fact is, of course, that despite an aversion to immediate surface reality that they share with science, many of the reveries of the material imagination, as had been the case earlier with reveries of fire, are the very epistemological obstacles that Bachelard had tried to eliminate on the way to a rationally constructed knowledge. For both prescientific philosophy and for the contemporary imagination, the fundamental importance of matter over form betrays a naive realism in which the qualities of objects are merely reflections of an underlying substance. How like Bachelard's description of philosophical realism is his observation that, with water, 'color matters little: it only provides an adjective, only designates a variety. Material imagination moves immediately to the substantial quality' ( WD ,  117; Fr., 158). An object's color, like its shape, is a function of its appearance. These external qualities serve to describe the object, while the material imagination relates the object to prior reverie in which images of the underlying substance prevail. 'For everything of a literary nature is dreamed before being seen, even the simplest of descriptions' ( WD ,   135;  Fr.,   185).  Description belongs to science and reverie to poetry.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7878801838428299,
+    "metadata": {
+      "node_id": "3fba315f-7f53-5525-a694-2c70b821a18a",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 111,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "09dc8217-7af8-5e7f-aa2d-7dcf2436c8a8",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=126",
+    "content": "As Bachelard sees it, the most striking characteristic of earth for the imagination is its resistance to human will. He thus begins by analyzing the images that result from actively working the earth in its various forms, from rock to clay. Here the material and dynamic imaginations are closely related since it is the specific resistance of the material itself that elicits a particular action and its associated reveries. When, in the second part of the book, Bachelard shifts to images of stones, minerals, and gems, he finds that either the dynamic or, especially, the material imagination tends to take precedence separately among such 'finished' products of the earth. But, in a concluding section on the psychology of weight, he returns to the theme of falling and rising explored in Air and Dreams and he rediscovers the dynamic imagination associated with earth.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7665635282959692,
+    "metadata": {
+      "node_id": "09dc8217-7af8-5e7f-aa2d-7dcf2436c8a8",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 126,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "6b2dc6be-609a-5015-989e-c297448e6256",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=127",
+    "content": "Such reveries give dignity to work. 'Take away the dreams and you deaden the worker. . . . Without reveries of will, the will is not a human force in the true sense but mere brutality' ( ERW ,   70;   Fr.,   93). Bachelard even whimsically calls for 'a time when every trade will have its appointed dreamer, its oneiric guide, every factory its department of poetry!' ( ERW ,  70;  Fr.,  93).  Hardly the stuff of Marxism, this. For Bachelard is compelled by images rather than concepts, and such images are born of activity against a resistant matter, not of a detached intellectual perception. When they result from human resistance to earthly gravity, from the dreamed attempt to raise a mountainous mass of earth, these dynamic images translate the ' Atlas complex ' ( ERW ,  286; Fr., 372). But, whether dynamic images accompany skilled work against a resistant earth or the more grandiose Atlas Complex, they require the imagined provocation of matter. When the dynamic imagination applies to earth, it is necessarily material.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7645553023736129,
+    "metadata": {
+      "node_id": "6b2dc6be-609a-5015-989e-c297448e6256",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 127,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "38cfe9e8-4933-5885-8ea7-fc489178051d",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "6fbee38a-4884-518b-8aed-0de029e19033#page=6",
+    "content": "Bachelard provides this explanation of how imagination and the living world are coupled together, each inspiring the other: 'my response would be that the imagination is nothing other than the subject transported into things. Images bear, therefore, the mark of the subject.' Thus the images we retain carry our own special stamp. He adds:  'And this is so clear a mark that in the end  it  is  by  means  of images that the most accurate  diagnosis of the temperaments can be made' (ERR 2). When we get used to the ideas of the interconnectedness of the viewer and the viewed, one of the most surprising aspects  of  this  statement  is  the  predictive  aspect  of  material  images.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7608428084874607,
+    "metadata": {
+      "node_id": "38cfe9e8-4933-5885-8ea7-fc489178051d",
+      "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+      "document_title": "Earth and Reveries of Repose",
+      "file_name": "bachelard-earth-and-reveries-of-repose-en-2011.pdf",
+      "source_hash": "639298bd5290f41691fd2c31e133c462de11574e6071b42bf9d8dfd4a1d73ca2",
+      "library": "scholar",
+      "page_index": 6,
+      "document_metadata": {
+        "date": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780911005530,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Earth and Reveries of Repose",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Gaston",
+              "family": "Bachelard"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester",
+              "family": "Jones"
+            },
+            {
+              "kind": "person",
+              "given": "cover illustration Robert",
+              "family": "Lapoujade"
+            },
+            {
+              "kind": "person",
+              "given": "Joanne H.",
+              "family": "Stroud"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester Jones - Translated from the French and",
+              "family": "annotated"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780911005530",
+            "9780911005523"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Gaston Bachelard",
+            "Earth and Reveries of Repose",
+            "Bacbelard Translation Series"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Dallas Institute Publications",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "ed961630a2034f920955b2725d594d5084b412cd39fb9f37dfbae5b339ae819c",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "4f3e8a3f-ee92-5580-bf87-28b0f027c445",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=136",
+    "content": "When the imagination chooses to penetrate rather than to work matter, when it seeks the inner depth of things and thus assigns intimate, subjective value to matter, it yearns for an ideal repose, an ' absolute  unconscious '  ( ERR ,   4;   Fr.,   6).   But  Bachelard  insists  that,  without consciousness, there can be no material imagination, there can be only matter. Absolute  repose  is  an  unattainable  ideal  for,  no  matter  how intimate the material reverie becomes, there will always be a certain tension between the conscious, imagining subject and the imagined object. Bachelard emphasizes that 'the energy and life of images does not come from objects. . . . The imagination is first and foremost the tonalized subject ' ( ERR ,   63;  Fr.,  87).  The French ' sujet tonalisé ' suggests the  intensity,  the  ready  dynamism  of  muscle  tone.  Even  at  its  most material, when subject and object seem melded, the intensity of the toned-up subject assures that the intimate earth image will be dynamic. The conscious imagination is never content to let an imagined substance simply be.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7589010247138847,
+    "metadata": {
+      "node_id": "4f3e8a3f-ee92-5580-bf87-28b0f027c445",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 136,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "91351c44-de84-5485-8973-6ad9c579a0ce",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=137",
+    "content": "of matter. 'The imagination embarks on an ontology of struggle ' ( ERR , 55; Fr., 75) when it acquiesces in such imagery. But, whether images of interiority lead to a dynamism of tension, as in images of inner repose, or to a dynamism of struggle, as in images of hidden combat, Bachelard is particularly drawn to their ontological perspectives.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7556357096477123,
+    "metadata": {
+      "node_id": "91351c44-de84-5485-8973-6ad9c579a0ce",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 137,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "7011887c-f187-585d-8e95-dee64f0b7616",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "db1641dc-07ec-56b7-99c3-b831cb24c729#page=11",
+    "content": "That  is  the  crux  o f  it- matter  engages  our  imagination  and  sum­ mons  the  personhood  of  each  o f  us,  providing  the  will  to  action. We  are  not  allowed  to  be  passive  in  our  engagement  with  matter. Imagination  is  supercharged  by  interaction  with  the  material  world. 'Even  in  contact  with  an  element  as  strongly  material  as  the  earth, imagination  asserts its mobility,' Colette  Gaudin  explains in her Introduction to Bachelard  in  O n  Poetic Imagination and Reverie (xxv).  In his  exploration  o f  an  element,  Bachelard  not  only  extols  its  virtues but  also  includes  the  disadvantages,  the  under  or  dark,  unseen  side. He  doesn't  state  explicitly  in  this  book, but  does  elsewhere,  that imagination  depends  upon  the  flow  o f  energy  between  contrasting opposites.  He  would  agree  that  earth's  creativity  is  matched  by  an equal urge, destructive but necessary for renewal. We've always known-haven't  we?- that  Mother  Earth  not  only  births  us  but  also buries  us.  These  two  lines  o f  George  Meredith  echo  the  closeness of  the  dual  aspects- creation  and  disintegration: ' Earth  knows  no desolation./She  smells  regeneration/in  the  moist  breath  of  decay.' Bachelard  emphasizes  the  beneficial  rather  than  the  cruel  part  of",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7540938908655938,
+    "metadata": {
+      "node_id": "7011887c-f187-585d-8e95-dee64f0b7616",
+      "document_id": "db1641dc-07ec-56b7-99c3-b831cb24c729",
+      "document_title": "Earth and reveries of will",
+      "file_name": "bachelard-earth-and-reveries-of-will-en-2000.pdf",
+      "source_hash": "747fff7c02911cf8bdd9d77498cc6079bc67ac9bc482775abcc768dccc1c8ed5",
+      "library": "scholar",
+      "page_index": 11,
+      "document_metadata": {
+        "date": {
+          "value": 2002,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780911005295,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "issn": {
+          "value": "0-911005-30-7 (pbk. : alk. paper)",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "year": {
+          "value": 2002,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Earth and reveries of will",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Gaston",
+              "family": "Bachelard"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780911005295",
+            "9780911005301"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard",
+            "Earth",
+            "Imagination",
+            "Matter",
+            "Will"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Dallas Institute of Humanities and Culture",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "7ca365c9b736bd889e34716fb74a2bccc15b532df0189bbcd2b0b4ed1db9c80b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "e73fe012-2ea2-5f81-afa2-5f971217f411",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "6fbee38a-4884-518b-8aed-0de029e19033#page=9",
+    "content": "In his  'Preface  (for The Two  Companion Volumes) The Imagination in Matter  and  in Word'  quoted above,  Bachelard claims to  be  devoting his efforts  'to  defining  a  beauty  intrinsic to  material  substances,  their hidden attractions.'  He  wants  to  prove  that  'imagination  is  not  necessarily  a vagabond activity, but that, to the contrary, is most powerful when concen­ trated on a single image'  (Pref.  11). The first study of earthen imagination (Earth  and Reveries o f Will) 'marked as it was by the preposition against must now be supplemented by a  study of images that are marked  by the preposition in' (2).  In  other  words,  the  first  book  is  about  earth' s charac­ teristics that challenge us, while this one directs us inward. That is why the. first he called an 'extroverted' view of earth and the second, 'introverted.' Earth and Reveries  o f Will follows  the  dynamic  pathway,  the  demand to actively engage the will in the world. But even in the earlier book, a whole chapter is devoted to 'Soft Matter, The Valorization of M ud.'  In Earth and Reveries  o f Repose, the  more inward approach, looking inside and down deep,  he  seems  particularly  involved  with created  images.  Here he  is  con­ centrating on images of repose, refuge, and rootedness.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7509560696151927,
+    "metadata": {
+      "node_id": "e73fe012-2ea2-5f81-afa2-5f971217f411",
+      "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+      "document_title": "Earth and Reveries of Repose",
+      "file_name": "bachelard-earth-and-reveries-of-repose-en-2011.pdf",
+      "source_hash": "639298bd5290f41691fd2c31e133c462de11574e6071b42bf9d8dfd4a1d73ca2",
+      "library": "scholar",
+      "page_index": 9,
+      "document_metadata": {
+        "date": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780911005530,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Earth and Reveries of Repose",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Gaston",
+              "family": "Bachelard"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester",
+              "family": "Jones"
+            },
+            {
+              "kind": "person",
+              "given": "cover illustration Robert",
+              "family": "Lapoujade"
+            },
+            {
+              "kind": "person",
+              "given": "Joanne H.",
+              "family": "Stroud"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester Jones - Translated from the French and",
+              "family": "annotated"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780911005530",
+            "9780911005523"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Gaston Bachelard",
+            "Earth and Reveries of Repose",
+            "Bacbelard Translation Series"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Dallas Institute Publications",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "ed961630a2034f920955b2725d594d5084b412cd39fb9f37dfbae5b339ae819c",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "f84e3a88-316f-5c70-8175-f58152b0ef5b",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "6fbee38a-4884-518b-8aed-0de029e19033#page=12",
+    "content": "In Earth and Reveries of Repose, Bachelard once more stresses 'imagi­ nation's all-consuming desire to go deep into matter'  (2). He again verifies the  distinctiveness of imagination:  'The imagination is more interested  in the newness reality offers, in what matter reveals. It loves the open materi­ alism that unceasingly presents itself as opportunities for new, deep images. In its  own way, the  imagination is objective'  (40). What keeps a sight we have often experienced  before,  such as  a  glowing sunset, ever thrilling is its  imaginative  associations.  In addition, ultimately, it is similarities in the extent and power of the imagination that link us to our fellow humans and to  those  who  have  lived  before.  Bachelard  explains  this  connection:  'A certain homogeneity in human imagination spans the centuries -  proof for me that the imagination inheres in human nature itself' (Frag. 4). The imag­ ination is not an exclusive characteristic of the artist or poet; the imagination is essentially vital in everyone.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7501485736799233,
+    "metadata": {
+      "node_id": "f84e3a88-316f-5c70-8175-f58152b0ef5b",
+      "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+      "document_title": "Earth and Reveries of Repose",
+      "file_name": "bachelard-earth-and-reveries-of-repose-en-2011.pdf",
+      "source_hash": "639298bd5290f41691fd2c31e133c462de11574e6071b42bf9d8dfd4a1d73ca2",
+      "library": "scholar",
+      "page_index": 12,
+      "document_metadata": {
+        "date": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780911005530,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Earth and Reveries of Repose",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Gaston",
+              "family": "Bachelard"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester",
+              "family": "Jones"
+            },
+            {
+              "kind": "person",
+              "given": "cover illustration Robert",
+              "family": "Lapoujade"
+            },
+            {
+              "kind": "person",
+              "given": "Joanne H.",
+              "family": "Stroud"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester Jones - Translated from the French and",
+              "family": "annotated"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780911005530",
+            "9780911005523"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Gaston Bachelard",
+            "Earth and Reveries of Repose",
+            "Bacbelard Translation Series"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Dallas Institute Publications",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "ed961630a2034f920955b2725d594d5084b412cd39fb9f37dfbae5b339ae819c",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "e7970130-a697-5d2c-99b4-439a85baed96",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "6fbee38a-4884-518b-8aed-0de029e19033#page=11",
+    "content": "The imagination is always engaged in any satisfactory endeavor, because the  imagination,  for  Bachelard,  is  primary  and  precedes  any  action  or observation. Even the simplest action of walking from here to there, we can only do what we can imagine doing. Imagination then takes experience and enlarges upon it, searing it in our souls.  In the spoken or written image we encounter further resonances. In this book, the last that he finished writing on the four elements in  1944,  Bachelard  examines  after-images  or created images: 'Creative imagination is different than reiterative imagination which is ascribed to perception and memory'  (Pref. 2).",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7488931683776304,
+    "metadata": {
+      "node_id": "e7970130-a697-5d2c-99b4-439a85baed96",
+      "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+      "document_title": "Earth and Reveries of Repose",
+      "file_name": "bachelard-earth-and-reveries-of-repose-en-2011.pdf",
+      "source_hash": "639298bd5290f41691fd2c31e133c462de11574e6071b42bf9d8dfd4a1d73ca2",
+      "library": "scholar",
+      "page_index": 11,
+      "document_metadata": {
+        "date": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9780911005530,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2011,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Earth and Reveries of Repose",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Gaston",
+              "family": "Bachelard"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester",
+              "family": "Jones"
+            },
+            {
+              "kind": "person",
+              "given": "cover illustration Robert",
+              "family": "Lapoujade"
+            },
+            {
+              "kind": "person",
+              "given": "Joanne H.",
+              "family": "Stroud"
+            },
+            {
+              "kind": "person",
+              "given": "Mary McAllester Jones - Translated from the French and",
+              "family": "annotated"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9780911005530",
+            "9780911005523"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Gaston Bachelard",
+            "Earth and Reveries of Repose",
+            "Bacbelard Translation Series"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "Dallas Institute Publications",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "ed961630a2034f920955b2725d594d5084b412cd39fb9f37dfbae5b339ae819c",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "6768dd19-0d7a-5ee2-b6a0-ae609aa59db0",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=111",
+    "content": "from matter . The eye assigns them names, but only the hand truly knows them. A dynamic joy touches, moulds, and refines them. When forms, mere  perishable  forms  and  vain  images-perpetual  change  of  surfaces-are put aside, these images of matter are dreamt substantially and intimately' ( WD ,   1;   Fr.,   2).   In  the  realm  of  the  imagination,  the element and not merely the object is the source of original images. Matter, which Bachelard calls ' the unconscious of form ' ( WD ,  50;  Fr.,  70), is the hidden impulse that gives a particular image its poetic power. The object of perception is quite literally superficial; that is, it exists only as a surface and is secondary to the imagination of matter. Thus the classification of the imagination according to the four elements now becomes a four-part classification of the material imagination.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.748836640864953,
+    "metadata": {
+      "node_id": "6768dd19-0d7a-5ee2-b6a0-ae609aa59db0",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 111,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "a29bd596-894a-5281-973a-28dc020f5138",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=164",
+    "content": "When it comes to the poetic image, imagination is, of course, both necessary and sufficient. For Bachelard finally to adopt the attitude of a 'mere reader' whose reading may vary each time it is renewed 1 is for him to recognize this singular feature of the poetic image. Moreover, he can do so without having to discard the underpinnings of a philosophy that permits flexibility in order to comment authentically on the object of its inquiry. As a reader, Bachelard allows the image to exist as an autonomous and irreducible symbolic reality. He no longer makes any attempt to discover its causes, and he disregards its role within the totality of the work. Through his reading, he seeks to respond to the image as the independent product of an original consciousness. He finds receptive reading to be the best way to maintain the poet's creative reverie, the best means of keeping the poem alive, of truly communicating with the poet.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7482109152680022,
+    "metadata": {
+      "node_id": "a29bd596-894a-5281-973a-28dc020f5138",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 164,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "c83e3ed0-23c2-515a-84c2-e0a66e8ea700",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=119",
+    "content": "The element of air seems hardly suited for a consideration of the material imagination, 'for air is meager matter' ( AD ,   8;   Fr.,   15).  With writers inspired by the aerial imagination, the material imagination is one of sublimation in the physical as well as the psychological sense: in the imagination of air solid matter is lost, as when a substance 'sublimates' into a gas. As Bachelard indicates, 'the substantial imagination of air is truly active only in a dynamics of dematerialization' ( AD ,  162; Fr., 188). Thus, even when viewed from the perspective of the material imagination, air is a mobile element. Because it is ethereal it can inspire the poetic imagination only through its dynamism, although, as is the case with the sublimation of a substance, this dynamism must have  a  material  base. Air  inspires  the  imagination  of  motion,  but  it also requires the imagination of matter at its source. It provides ample justification for stressing the dynamic imagination, but it also allows Bachelard to maintain the categories of the imagination of elements set up in The Psychoanalysis of Fire .   The 'theoretical' framework is thus preserved, although this may be due more to Bachelard's sensitivity in adapting to the peculiarities of highly original writers and his use of convenient examples from lesser writers rather than to the adequacy of his theory, as such. 4 This would explain why uninspired attempts to apply Bachelard's quaternary 'law' of the imagination as an inflexible method of literary criticism seem destined to fail. 5",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7449805822090246,
+    "metadata": {
+      "node_id": "c83e3ed0-23c2-515a-84c2-e0a66e8ea700",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 119,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  },
+  {
+    "knowledge_id": "67e9eed8-a757-5be5-8112-be85e61be7d7",
+    "collection_name": "project_48aeaf296f6d424cb9b3a480993189c6",
+    "source_locator": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e#page=105",
+    "content": "Central to this almost puritanical approach to reverie is Bachelard's fundamental ambivalence toward the poetic imagination. Like burntbrandy or like fire itself, imagination is something to be enjoyed, but also  something  to  be  controlled.  Chastened  by  his  epistemological background, he approaches this new psychological reality primarily as something to be known within the constraints of rationally organized knowledge. This is evinced by his recourse to the taxonomy of the elemental imagination, which he revealingly calls 'this Physics or this Chemistry of reverie' ( PF ,   90; Fr., 148). Even when, toward the end of the book, the ground shifts from reveries, which can be known psychoanalytically, to the poetic images themselves, Bachelard continues to insist that 'it would be interesting to match the psychological study of reverie with the objective study of the images that enchant us' ( PF , 107; Fr., 175).  In  short,  having  set  out  to  examine  reveries  specifically associated with fire in order further to psychoanalyze objective knowledge, to free it from the influence of reverie, Bachelard is led to the discovery of the poetic expression of that reverie, to the particular verbal images produced by the imagination of fire.",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "project_slug": "profield-philosophy-of-imagination",
+    "knowledge_scope": null,
+    "user_slug": null,
+    "source_type": "fission_node",
+    "authority_level": "canonical",
+    "origin_system": "ahmes",
+    "similarity": 0.7444450733388209,
+    "metadata": {
+      "node_id": "67e9eed8-a757-5be5-8112-be85e61be7d7",
+      "document_id": "9b1c80c0-7c50-5c45-98df-2f2947a1ab2e",
+      "document_title": "Gaston Bachelard",
+      "file_name": "chimisso-gaston-bachelard-philosopher-of-science-and-imagination.pdf",
+      "source_hash": "d52050bb1251bbb1e52b3275d7e99a0ad12ee0adefbbb3708b6b8462c0ec11a7",
+      "library": "scholar",
+      "page_index": 105,
+      "document_metadata": {
+        "date": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn": {
+          "value": 9781438461915,
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "year": {
+          "value": 2016,
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "title": {
+          "value": "Gaston Bachelard",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "authors": {
+          "value": [
+            {
+              "kind": "person",
+              "given": "Roch Charles",
+              "family": "Smith"
+            }
+          ],
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "isbn_all": {
+          "value": [
+            "9781438461915",
+            "9782016001684",
+            "9781438461939"
+          ],
+          "confidence": 1.0,
+          "provenance": "regex"
+        },
+        "keywords": {
+          "value": [
+            "Bachelard, Gaston, 1884-1962",
+            "philosopher",
+            "science",
+            "imagination",
+            "contemporary French thought",
+            "philosophy of science",
+            "Gaston Bachelard",
+            "Roch C. Smith",
+            "State University of New York Press",
+            "SUNY series in Contemporary French Thought"
+          ],
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "language": {
+          "value": "en",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "publisher": {
+          "value": "State University of New York Press",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "document_type": {
+          "value": "book",
+          "confidence": 0.7,
+          "provenance": "llm"
+        },
+        "registry_source": {
+          "value": "openlibrary",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_raw_hash": {
+          "value": "b5d4762be79df36745de8ccaf54197ba190869e127351edd976915f3b8897c9b",
+          "confidence": 0.95,
+          "provenance": "openlibrary"
+        },
+        "registry_cache_hit": {
+          "value": false,
+          "confidence": 1.0,
+          "provenance": "cache"
+        },
+        "host_registry_match": {
+          "value": true,
+          "confidence": 0.95,
+          "provenance": "host_validator"
+        },
+        "host_title_mismatch": {
+          "value": true,
+          "confidence": 1.0,
+          "provenance": "host_guard"
+        },
+        "host_registry_reason": {
+          "value": "registry title agrees with host slug",
+          "confidence": 1.0,
+          "provenance": "host_validator"
+        }
+      }
+    }
+  }
+]

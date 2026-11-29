@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">A psychological gesture gains a quality and becomes a design move</title>
+<desc id="d">Three panels: a reaching arm gesture, the same gesture drawn with a soft flowing quality, and a resulting product silhouette. Coral marks the gesture path; teal marks the quality; ink marks the final form.</desc>
+<rect width="1200" height="520" fill="#F7F2E8"/>
+<g fill="none" stroke="#1E302C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 360c40-120 90-200 160-240"/><circle cx="320" cy="110" r="18"/>
+<path d="M520 360c70-90 140-150 250-170"/><path d="M770 190c40 20 70 70 80 140"/>
+<path d="M980 120h90v280h-90z"/><path d="M995 180h60M995 240h60M995 300h40"/>
+</g>
+<path d="M160 360c40-120 90-200 160-240" fill="none" stroke="#C44536" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+<path d="M520 360c70-90 140-150 250-170" fill="none" stroke="#287668" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+<g fill="#1E302C" font-family="Arial,sans-serif" font-size="22">
+<text x="120" y="470">gesture (will)</text>
+<text x="560" y="470">add a quality</text>
+<text x="960" y="470">form decision</text>
+</g>
+</svg>

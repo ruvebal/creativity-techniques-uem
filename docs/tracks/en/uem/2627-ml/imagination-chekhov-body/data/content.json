@@ -1,0 +1,324 @@
+---
+layout: null
+---
+{
+  "schema_version": 2,
+  "unit_label": "Master Lecture · The Imagined Body",
+  "final_event_theme": "How does an imagined quality become a form without stealing someone else’s body?",
+  "ttod_index": [],
+  "media_selection": {
+    "unit_id": "ML-IM-CH",
+    "project_id": "tc",
+    "strategy": "slide-bound",
+    "description": "Content slides use the course diagram until Commons rights are cleared; structural slides stay geometrical."
+  },
+  "assets": [],
+  "slides": [
+    {
+      "slide_id": "cover",
+      "slide_role": "unit_cover",
+      "heading": "The Imagined Body",
+      "sentence": "Chekhov’s acting practice: imagine a body, then let movement follow. Design borrows the sequence as a course analogy — not as a recipe.",
+      "quote": "create an Imaginary Body that is taller and thinner than his own.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, 99)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "imagined-body",
+          "acting-technique"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "create an Imaginary Body that is taller and thinner than his own.",
+          "cite": "Chekhov 1991, 99"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "Course diagram of a silhouette whose centre redirects movement into a new outline — the imagined body before the design mark.",
+      "notes": "- Locate the source in acting, not industrial design.\n- Series bridge: imagined qualities today; material resistance next Monday.\nSource: (Chekhov 1991, 99)\nAsk: What would change if your first sketch started from a body’s centre, not from a logo box?"
+    },
+    {
+      "slide_id": "analysis-opener",
+      "slide_role": "analysis_opener",
+      "background_kind": "geometrical",
+      "heading": "Look before you translate",
+      "sentence": "Describe one object’s weight, reach and mood — without saying what it “means.”",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-01-structure-980beb83.svg"
+    },
+    {
+      "slide_id": "analysis-model",
+      "slide_role": "analysis_model",
+      "heading": "Language · medium · support",
+      "sentence": "Language: imagined centre and quality. Medium: acting studio vs design studio. Support: body, sketch, screen — each changes who can read the move.",
+      "background_kind": "diagram",
+      "image_brief": "A triad sketch: body as support, gesture as language, critique wall as medium of circulation.",
+      "notes": "- Language / medium / support before any design analogy.\n- Circulation moment: when the sketch leaves the notebook for critique.\n- Critical hook (C1): whose body is treated as the default “neutral” instrument?\nAsk: Who gets credited when a gesture becomes a product silhouette?"
+    },
+    {
+      "slide_id": "masterclass-1",
+      "slide_role": "masterclass",
+      "heading": "Imagine the body first",
+      "sentence": "The actor visualises another body in the same space, then moves inside its shape.",
+      "quote": "create an Imaginary Body that is taller and thinner than his own.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, 99)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "imaginary-body"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "create an Imaginary Body that is taller and thinner than his own.",
+          "cite": "Chekhov 1991, 99"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "Two overlapping silhouettes: the actor’s body and a taller, thinner imaginary outline sharing one floor mark.",
+      "notes": "- This is characterisation technique, not a design method claim.\n- Course analogy: start a product study from an imagined centre and reach.\nSource: (Chekhov 1991, 99–100)\nAsk: What parts of a chair “body” would you invent before drawing legs?"
+    },
+    {
+      "slide_id": "masterclass-2",
+      "slide_role": "masterclass",
+      "heading": "Move inside the image",
+      "sentence": "The real limb moves inside the imagined outline until the gesture carries that character.",
+      "quote": "If the actor lifts up his imaginary long lean arm, he also moves his real arm within it.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, 100)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "embodiment",
+          "movement"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "If the actor lifts up his imaginary long lean arm, he also moves his real arm within it.",
+          "cite": "Chekhov 1991, 100"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "An arm path drawn twice: once as imagined long lean line, once as the real arm following it.",
+      "notes": "- Follow the imagined outline with the real limb.\n- Consent: no imitating another person’s body or disability.\nSource: (Chekhov 1991, 100)\nAsk: Where does your studio analogy stop being ethical?"
+    },
+    {
+      "slide_id": "masterclass-3",
+      "slide_role": "masterclass",
+      "heading": "A centre organises form",
+      "sentence": "An imaginary centre can reorganise the whole silhouette — characterisation, not decoration.",
+      "quote": "The imaginary Center gives the whole body a harmonious appearance because, being in the middle of the chest, it draws the character nearer to the ideal body.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, 100)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "center",
+          "characterization"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "The imaginary Center gives the whole body a harmonious appearance because, being in the middle of the chest, it draws the character nearer to the ideal body.",
+          "cite": "Chekhov 1991, 100"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "A chest-centred point with radiating lines that pull a silhouette into one organised stance.",
+      "notes": "- Ideal body here is Chekhov’s acting vocabulary — critique it in class.\n- Design analogy: pick one gravity centre for an object and redraw from there.\nSource: (Chekhov 1991, 100)\nAsk: What “ideal” body does a brand silhouette silently assume?"
+    },
+    {
+      "slide_id": "masterclass-4",
+      "slide_role": "masterclass",
+      "heading": "Gesture leads the will",
+      "sentence": "A psychological gesture guides images so intuition does not wander without direction.",
+      "quote": "Here the guiding principle can be the Psychological Gesture.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, 61)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "psychological-gesture"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "Here the guiding principle can be the Psychological Gesture.",
+          "cite": "Chekhov 1991, 61"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "A single directed gesture arrow that organises scattered image fragments into one line of action.",
+      "notes": "- Chapter opens at printed 58; guiding line verified on 61.\n- Course analogy: one verb for the object — gather, pierce, cradle — then draw only that.\nSource: (Chekhov 1991, 58–61)\nAsk: Which one verb would change your current prototype?"
+    },
+    {
+      "slide_id": "masterclass-5",
+      "slide_role": "masterclass",
+      "heading": "Quality changes the move",
+      "sentence": "Feelings are coaxed through qualities in movement — tenderness, anger, impatience — before the feeling arrives.",
+      "quote": "Feelings cannot be commanded, they can only be coaxed.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, Preface)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "qualities",
+          "sensation"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "Feelings cannot be commanded, they can only be coaxed.",
+          "cite": "Chekhov 1991, Preface"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "The same gesture drawn three times with different stroke qualities: sharp, soft, hesitant.",
+      "notes": "- Locator: Preface chart summary (roman pages); no arabic folio on that sheet.\n- Design analogy: change only the quality of a line and watch the product mood shift.\nSource: (Chekhov 1991, Preface)\nAsk: What quality would make a door handle refuse a hurried hand?"
+    },
+    {
+      "slide_id": "masterclass-6",
+      "slide_role": "masterclass",
+      "heading": "Atmosphere fills the space",
+      "sentence": "The stage is not empty: atmospheres radiate from surroundings and shape how action is felt.",
+      "quote": "The stage is always filled with Atmospheres, the source of ineffable moods and waves of feeling that emanate from one's surroundings.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Chekhov 1991, 26)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
+        "ref_key": "chekhov-1991"
+      },
+      "semantic_tags": {
+        "themes": [
+          "atmosphere",
+          "space"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "The stage is always filled with Atmospheres, the source of ineffable moods and waves of feeling that emanate from one's surroundings.",
+          "cite": "Chekhov 1991, 26"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "An empty room outline filled with soft concentric waves that touch every object and figure.",
+      "notes": "- Printed folio 26 verified on the PDF sheet (not pdf_order 69).\n- Circulation: atmosphere becomes legible when the work is put in a real room, feed, or shop.\n- Critical (C2): who labours to build that atmosphere — cleaner, lighting tech, unpaid mood-board intern?\nSource: (Chekhov 1991, 26)\nAsk: Name one atmosphere your portfolio photographs fake."
+    },
+    {
+      "slide_id": "retrieval",
+      "slide_role": "retrieval",
+      "background_kind": "geometrical",
+      "heading": "Recall check",
+      "sentence": "Alone, from memory, 3 minutes. Then compare with a partner.",
+      "questions": [
+        "What does the actor invent before moving?",
+        "What does an imaginary centre reorganise?",
+        "What guides scattered images in Chekhov?",
+        "How are feelings coaxed, not commanded?",
+        "What fills the stage beyond sets and people?"
+      ],
+      "notes": "Answers:\n- 1. An Imaginary Body (Chekhov 1991, 99).\n- 2. The whole body’s appearance / characterisation (Chekhov 1991, 100).\n- 3. The Psychological Gesture (Chekhov 1991, 61).\n- 4. Through Qualities and Sensations in movement (Chekhov 1991, Preface).\n- 5. Atmospheres (Chekhov 1991, 26).",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-05-feedback-86525d56.svg"
+    },
+    {
+      "slide_id": "lab-opener",
+      "slide_role": "lab_opener",
+      "background_kind": "geometrical",
+      "heading": "Lab held",
+      "sentence": "Two catalogue-backed exercises are not yet approved for this theme. Keep today’s traces as analysis notes until datasheets ship.",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-03-branching-e18a0dc7.svg"
+    },
+    {
+      "slide_id": "outro",
+      "slide_role": "outro",
+      "background_kind": "geometrical",
+      "heading": "Carry forward",
+      "sentence": "Next Monday: material imagination — when images meet resistance, and against meets within.",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-02-threshold-7a624a21.svg"
+    }
+  ]
+}

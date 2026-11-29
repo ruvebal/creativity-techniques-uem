@@ -1,0 +1,320 @@
+---
+layout: null
+---
+{
+  "schema_version": 2,
+  "unit_label": "Master Lecture · Material Imagination",
+  "final_event_theme": "When does a material metaphor stop being poetry and start hiding labour or access?",
+  "ttod_index": [],
+  "media_selection": {
+    "unit_id": "ML-IM-BA",
+    "project_id": "tc",
+    "strategy": "slide-bound",
+    "description": "Content slides use the course diagram until Commons rights are cleared; structural slides stay geometrical."
+  },
+  "assets": [],
+  "slides": [
+    {
+      "slide_id": "cover",
+      "slide_role": "unit_cover",
+      "heading": "Material Imagination",
+      "sentence": "Bachelard’s philosophy of poetic images — a bounded entry through matter, resistance, and against/within. Not a survey.",
+      "quote": "The dialectic of hard and soft governs every image with which we picture to ourselves the inner nature of things.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Bachelard 2002, 13)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
+        "ref_key": "bachelard-2002"
+      },
+      "semantic_tags": {
+        "themes": [
+          "material-imagination",
+          "bachelard"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "The dialectic of hard and soft governs every image with which we picture to ourselves the inner nature of things.",
+          "cite": "Bachelard 2002, 13"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "Hard and soft forces meeting on one material block that splits into two design paths.",
+      "notes": "- Philosophy class for designers: keep claims inside verified pages.\n- Bridge from Chekhov: qualities of action → resistance of matter.\nSource: (Bachelard 2002, 13)\nAsk: What material has already said “no” to your current brief?"
+    },
+    {
+      "slide_id": "analysis-opener",
+      "slide_role": "analysis_opener",
+      "background_kind": "geometrical",
+      "heading": "Touch before theory",
+      "sentence": "Hold or name one material. Is it inviting, excluding, or both — before you invent a metaphor.",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-01-structure-980beb83.svg"
+    },
+    {
+      "slide_id": "analysis-model",
+      "slide_role": "analysis_model",
+      "heading": "Language · medium · support",
+      "sentence": "Language: hard/soft, against/in. Medium: poetry vs product brief. Support: paper, stone, screen — each resists differently.",
+      "background_kind": "diagram",
+      "image_brief": "Three carriers — paper fold, stone, phone glass — under the same poetic label “shelter.”",
+      "notes": "- Keep poetic image ≠ user test.\n- Circulation: when the metaphor is published as a campaign claim.\n- Critical (C2): whose labour extracts or finishes the material you romanticise?\nAsk: Who paid the cost of the “soft” experience you are selling?"
+    },
+    {
+      "slide_id": "masterclass-1",
+      "slide_role": "masterclass",
+      "heading": "Images must change",
+      "sentence": "For Bachelard, imagination liberates us from first images by changing them — poetic, not a Photoshop tip.",
+      "quote": "Change the first image, or you are only remembering.",
+      "quote_origin": "tao_invented",
+      "citation": {
+        "label": "(Tao of Creativity)",
+        "href": "/creativity-techniques-uem/tao/"
+      },
+      "semantic_tags": {
+        "themes": [
+          "image-change",
+          "poetic-imagination"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "background_kind": "diagram",
+      "image_brief": "One seed image branching into unexpected further images — change, not photocopy.",
+      "notes": "- Page-verified French introduction held; student slide uses Tao invent rather than broken OCR French.\n- Lesson body cites (Bachelard 1943, introduction) for the philosophical claim.\n- Course analogy only: transform a visual, then test the design against the brief.\nAsk: Did your last “new” image only rearrange the first one?"
+    },
+    {
+      "slide_id": "masterclass-2",
+      "slide_role": "masterclass",
+      "heading": "Hard and soft organise matter",
+      "sentence": "Hard and soft are primary ways we imagine matter’s resistance — invitation and exclusion.",
+      "quote": "The dialectic of hard and soft governs every image with which we picture to ourselves the inner nature of things.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Bachelard 2002, 13)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
+        "ref_key": "bachelard-2002"
+      },
+      "semantic_tags": {
+        "themes": [
+          "hard-soft",
+          "resistance"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "The dialectic of hard and soft governs every image with which we picture to ourselves the inner nature of things.",
+          "cite": "Bachelard 2002, 13"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "A split material field: one half crystalline, one half yielding, both labelled as imagined resistance.",
+      "notes": "- Printed 13–14 verified against Dallas Institute scan folios.\n- Not a materials-science experiment.\nSource: (Bachelard 2002, 13–14)\nAsk: Which hardness in your brief is metaphorical, and which you can measure?"
+    },
+    {
+      "slide_id": "masterclass-3",
+      "slide_role": "masterclass",
+      "heading": "Resistance wakes the will",
+      "sentence": "Imagined resistance calibrates the force we think we must use on things — hammer or trowel in hand.",
+      "quote": "it is this imagined resistance which we attribute to things that initially calibrates the violence our will exerts against things in the universe",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Bachelard 2002, 14)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
+        "ref_key": "bachelard-2002"
+      },
+      "semantic_tags": {
+        "themes": [
+          "will",
+          "resistance"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "it is this imagined resistance which we attribute to things that initially calibrates the violence our will exerts against things in the universe",
+          "cite": "Bachelard 2002, 14"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "A hand tool meeting a resistant block; force arrows change with the imagined hardness.",
+      "notes": "- Keep the claim as a philosophy of images, not a studio safety manual.\nSource: (Bachelard 2002, 14)\nAsk: Where does your prototype fight back — and who feels that fight in production?"
+    },
+    {
+      "slide_id": "masterclass-4",
+      "slide_role": "masterclass",
+      "heading": "Against can meet within",
+      "sentence": "After images marked by “against,” Bachelard turns to images marked by “in” — resistance and interiority together.",
+      "quote": "a study of images that are marked by the preposition in.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Bachelard 2011, 2)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2011",
+        "ref_key": "bachelard-2011"
+      },
+      "semantic_tags": {
+        "themes": [
+          "against",
+          "within",
+          "interiority"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "a study of images that are marked by the preposition in.",
+          "cite": "Bachelard 2011, 2"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "One shelter outline with an outer push (against) and an inner spiral (within).",
+      "notes": "- Printed folio 2 verified.\n- Course analogy: a garment or UI can protect and confine at once.\nSource: (Bachelard 2011, 2)\nAsk: For whom is your shelter an interior — and for whom a wall?"
+    },
+    {
+      "slide_id": "masterclass-5",
+      "slide_role": "masterclass",
+      "heading": "Metaphors can invert",
+      "sentence": "Softness can turn hostile; hardness can invite. Poetic values flip — they are not fixed material personalities.",
+      "quote": "No images of matter exist outside of this dialectic of invitation and exclusion",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Bachelard 2002, 13)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
+        "ref_key": "bachelard-2002"
+      },
+      "semantic_tags": {
+        "themes": [
+          "metaphor",
+          "ambivalence"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "No images of matter exist outside of this dialectic of invitation and exclusion",
+          "cite": "Bachelard 2002, 13"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "Two labels swapped: a soft blob marked “hostile” and a hard edge marked “welcome.”",
+      "notes": "- Same page as the hard/soft opening — ambivalence is Bachelard’s point.\nSource: (Bachelard 2002, 13)\nAsk: Which of your brand adjectives would reverse under another user’s body?"
+    },
+    {
+      "slide_id": "masterclass-6",
+      "slide_role": "masterclass",
+      "heading": "A reverie is not a test",
+      "sentence": "Material images can look ill-founded to rational observers; follow them for possibility, then check use separately.",
+      "quote": "material images are regarded as illusory by rational, sensible people.",
+      "quote_origin": "page_verified",
+      "citation": {
+        "label": "(Bachelard 2011, 3)",
+        "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2011",
+        "ref_key": "bachelard-2011"
+      },
+      "semantic_tags": {
+        "themes": [
+          "reverie",
+          "limits"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "quotations"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      },
+      "claims": [
+        {
+          "text": "material images are regarded as illusory by rational, sensible people.",
+          "cite": "Bachelard 2011, 3"
+        }
+      ],
+      "background_kind": "diagram",
+      "image_brief": "A dreamlike interior sketch beside a clipboard checklist — two different jobs.",
+      "notes": "- Printed folio 3 verified.\n- Course ethics: accessibility and usability are not proven by poetic success.\n- Critical (C1/C2): whose “home” image is treated as universal?\nSource: (Bachelard 2011, 3)\nAsk: What did your metaphor hide about maintenance, cost, or access?"
+    },
+    {
+      "slide_id": "retrieval",
+      "slide_role": "retrieval",
+      "background_kind": "geometrical",
+      "heading": "Recall check",
+      "sentence": "Alone, from memory, 3 minutes. Then compare with a partner.",
+      "questions": [
+        "What must images do, for Bachelard?",
+        "Which pair first qualifies matter’s resistance?",
+        "What does imagined resistance calibrate?",
+        "Which prepositions name the two earth books?",
+        "What must still be tested after reverie?"
+      ],
+      "notes": "Answers:\n- 1. Change / deform first images (Bachelard 1943, introduction).\n- 2. Hard and soft (Bachelard 2002, 13).\n- 3. The force of the will against things (Bachelard 2002, 14).\n- 4. Against and in / within (Bachelard 2011, 2).\n- 5. Use, access, and brief fit — course rule; poetic image ≠ user research (Bachelard 2011, 3 + course ethics).",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-05-feedback-86525d56.svg"
+    },
+    {
+      "slide_id": "lab-opener",
+      "slide_role": "lab_opener",
+      "background_kind": "geometrical",
+      "heading": "Lab held",
+      "sentence": "No two distinct, cite-safe catalogue procedures cleared the no-repeat audit for this theme yet.",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-03-branching-e18a0dc7.svg"
+    },
+    {
+      "slide_id": "outro",
+      "slide_role": "outro",
+      "background_kind": "geometrical",
+      "heading": "Carry forward",
+      "sentence": "Imagined qualities shape a form; matter answers back. Keep both differences visible in your next critique.",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-06-coherence-bcb1f0e6.svg"
+    }
+  ]
+}

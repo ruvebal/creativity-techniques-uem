@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">An imagined body changes a drawn silhouette</title><desc id="d">Three outlined human silhouettes move from an imagined centre through a reaching gesture into a new design silhouette. A coral line marks the imagined body's span and a teal line marks the movement path.</desc>
+<rect width="1200" height="520" fill="#F7F2E8"/><g fill="none" stroke="#1E302C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="190" cy="123" r="32"/><path d="M190 156v117m0-82-65 38m65-38 63-54m-63 136-49 108m49-108 58 102"/>
+<circle cx="600" cy="123" r="32"/><path d="M600 156q-36 46-8 117m6-88-89 56m89-56 110-67m-110 155-68 92m68-92 96 75"/>
+<circle cx="1008" cy="123" r="32"/><path d="M1008 156q-72 52-15 117m15-92-113 65m113-65 103-86m-103 178-62 87m62-87 122 58"/></g>
+<path d="M78 370C265 422 382 47 565 75s272 323 538 63" fill="none" stroke="#287668" stroke-width="7" stroke-dasharray="4 15" stroke-linecap="round"/>
+<path d="M100 430h180m-180-13v26m180-26v26M506 430h190m-190-13v26m190-26v26M904 430h208m-208-13v26m208-26v26" fill="none" stroke="#C44536" stroke-width="4"/>
+<g fill="#1E302C" font-family="Arial,sans-serif" font-size="23"><text x="115" y="480">imagine a body's centre</text><text x="506" y="480">move through its quality</text><text x="914" y="480">redraw what the gesture suggests</text></g>
+<g fill="#C44536"><circle cx="600" cy="123" r="8"/><circle cx="190" cy="123" r="8"/><circle cx="1008" cy="123" r="8"/></g>
+</svg>
