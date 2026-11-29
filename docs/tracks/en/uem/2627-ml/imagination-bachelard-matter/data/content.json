@@ -177,7 +177,8 @@ layout: null
       "citation": {
         "label": "(Bachelard 2002, 13)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
-        "ref_key": "bachelard-2002"
+        "ref_key": "bachelard-2002",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-hard-soft"
       },
       "semantic_tags": {
         "themes": [
@@ -204,7 +205,8 @@ layout: null
       "asset_id": "wikimedia:File:Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
       "image_brief": "Course-selected comparison: a precarious shelter-image where material balance and collapse are already in tension.",
       "notes": "- Philosophy class for designers: keep claims inside verified pages.\n- Bridge from Chekhov: qualities of action → resistance of matter.\nSource: (Bachelard 2002, 13)\nAsk: What material has already said “no” to your current brief?",
-      "media_slot_id": "ML-IM-BA.cover"
+      "media_slot_id": "ML-IM-BA.cover",
+      "quote_id": "q-hard-soft"
     },
     {
       "slide_id": "analysis-opener",
@@ -234,7 +236,8 @@ layout: null
       "quote_origin": "tao_invented",
       "citation": {
         "label": "(Tao of Creativity)",
-        "href": "/creativity-techniques-uem/tao/"
+        "href": "/creativity-techniques-uem/tao/",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-image-change"
       },
       "semantic_tags": {
         "themes": [
@@ -255,7 +258,8 @@ layout: null
       "media_slot_id": "ML-IM-BA.masterclass-1",
       "asset_id": "wikimedia:File:Great Wave off Kanagawa2.jpg",
       "image_brief": "Course-selected comparison: a wave-image where matter is not backdrop but force, useful for entering Bachelard through motion, pressure, and transformed scale.",
-      "notes": "- Page-verified French introduction held; student slide uses Tao invent rather than broken OCR French.\n- Lesson body cites (Bachelard 1943, introduction) for the philosophical claim.\n- Course analogy only: transform a visual, then test the design against the brief.\nAsk: Did your last “new” image only rearrange the first one?"
+      "notes": "- Page-verified French introduction held; student slide uses Tao invent rather than broken OCR French.\n- Lesson body cites (Bachelard 1943, introduction) for the philosophical claim.\n- Course analogy only: transform a visual, then test the design against the brief.\nAsk: Did your last “new” image only rearrange the first one?",
+      "quote_id": "q-image-change"
     },
     {
       "slide_id": "masterclass-2",
@@ -267,7 +271,8 @@ layout: null
       "citation": {
         "label": "(Bachelard 2002, 13)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
-        "ref_key": "bachelard-2002"
+        "ref_key": "bachelard-2002",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-hard-soft"
       },
       "semantic_tags": {
         "themes": [
@@ -294,7 +299,8 @@ layout: null
       "asset_id": "wikimedia:File:Crazy Quilt MET DP171162.jpg",
       "image_brief": "Course-selected comparison: stitched softness and density on one surface for discussing invitation, exclusion, and tactile value.",
       "notes": "- Printed 13–14 verified against Dallas Institute scan folios.\n- Not a materials-science experiment.\nSource: (Bachelard 2002, 13–14)\nAsk: Which hardness in your brief is metaphorical, and which you can measure?",
-      "media_slot_id": "ML-IM-BA.masterclass-2"
+      "media_slot_id": "ML-IM-BA.masterclass-2",
+      "quote_id": "q-hard-soft"
     },
     {
       "slide_id": "masterclass-3",
@@ -306,7 +312,8 @@ layout: null
       "citation": {
         "label": "(Bachelard 2002, 14)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
-        "ref_key": "bachelard-2002"
+        "ref_key": "bachelard-2002",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-resistance"
       },
       "semantic_tags": {
         "themes": [
@@ -333,7 +340,8 @@ layout: null
       "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
       "image_brief": "Course-selected comparison: silk, light, and drag as a way to talk about material resistance without claiming Bachelard discussed Fuller.",
       "notes": "- Keep the claim as a philosophy of images, not a studio safety manual.\nSource: (Bachelard 2002, 14)\nAsk: Where does your prototype fight back — and who feels that fight in production?",
-      "media_slot_id": "ML-IM-BA.masterclass-3"
+      "media_slot_id": "ML-IM-BA.masterclass-3",
+      "quote_id": "q-resistance"
     },
     {
       "slide_id": "masterclass-4",
@@ -345,7 +353,8 @@ layout: null
       "citation": {
         "label": "(Bachelard 2011, 2)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2011",
-        "ref_key": "bachelard-2011"
+        "ref_key": "bachelard-2011",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-against-within"
       },
       "semantic_tags": {
         "themes": [
@@ -373,7 +382,8 @@ layout: null
       "media_slot_id": "ML-IM-BA.masterclass-4",
       "asset_id": "wikimedia:File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
       "image_brief": "Course-selected comparison: a room that can feel protective or excluding at once, useful for discussing Bachelard's tension between against and within without pretending the painting illustrates his text directly.",
-      "notes": "- Printed folio 2 verified.\n- Course analogy: a garment or UI can protect and confine at once.\nSource: (Bachelard 2011, 2)\nAsk: For whom is your shelter an interior — and for whom a wall?"
+      "notes": "- Printed folio 2 verified.\n- Course analogy: a garment or UI can protect and confine at once.\nSource: (Bachelard 2011, 2)\nAsk: For whom is your shelter an interior — and for whom a wall?",
+      "quote_id": "q-against-within"
     },
     {
       "slide_id": "masterclass-5",
@@ -385,7 +395,8 @@ layout: null
       "citation": {
         "label": "(Bachelard 2002, 13)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2002",
-        "ref_key": "bachelard-2002"
+        "ref_key": "bachelard-2002",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-metaphor-invert"
       },
       "semantic_tags": {
         "themes": [
@@ -412,7 +423,8 @@ layout: null
       "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
       "image_brief": "Course-selected comparison: one furniture type shifting value across form variants, useful for discussing poetic inversion.",
       "notes": "- Same page as the hard/soft opening — ambivalence is Bachelard’s point.\nSource: (Bachelard 2002, 13)\nAsk: Which of your brand adjectives would reverse under another user’s body?",
-      "media_slot_id": "ML-IM-BA.masterclass-5"
+      "media_slot_id": "ML-IM-BA.masterclass-5",
+      "quote_id": "q-metaphor-invert"
     },
     {
       "slide_id": "masterclass-6",
@@ -424,7 +436,8 @@ layout: null
       "citation": {
         "label": "(Bachelard 2011, 3)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/#ref-bachelard-2011",
-        "ref_key": "bachelard-2011"
+        "ref_key": "bachelard-2011",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-bachelard-matter/passages/#q-illusory"
       },
       "semantic_tags": {
         "themes": [
@@ -451,7 +464,8 @@ layout: null
       "asset_id": "wikimedia:File:People in workshop class.jpg",
       "image_brief": "Course-selected comparison: a real room of users and peers that reminds students reverie must still meet public testing and critique.",
       "notes": "- Printed folio 3 verified.\n- Course ethics: accessibility and usability are not proven by poetic success.\n- Critical (C1/C2): whose “home” image is treated as universal?\nSource: (Bachelard 2011, 3)\nAsk: What did your metaphor hide about maintenance, cost, or access?",
-      "media_slot_id": "ML-IM-BA.masterclass-6"
+      "media_slot_id": "ML-IM-BA.masterclass-6",
+      "quote_id": "q-illusory"
     },
     {
       "slide_id": "retrieval",

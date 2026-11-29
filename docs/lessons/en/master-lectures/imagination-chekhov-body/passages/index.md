@@ -62,17 +62,29 @@ These quotations are for **classroom study** under pedagogical citation. They re
 3. Only then ask what travels into a design brief — and what must stay behind.
 4. Keep consent: do not imitate another real body, disability, or identity.
 
+## Quote IDs (stable)
+
+| ID | Idea | Deck slide |
+| --- | --- | --- |
+| [`q-imaginary-body`](#q-imaginary-body) | Imagine the body before the movement | cover, masterclass-1 |
+| [`q-move-inside`](#q-move-inside) | Move inside the image | masterclass-2 |
+| [`q-center`](#q-center) | A centre organises the whole | masterclass-3 |
+| [`q-psychological-gesture`](#q-psychological-gesture) | Gesture leads the will | masterclass-4 |
+| [`q-qualities`](#q-qualities) | Quality changes the move | masterclass-5 |
+| [`q-atmosphere`](#q-atmosphere) | Atmosphere fills the space | masterclass-6 |
+
 ## 1 · Imagine the body before the movement
+
 
 Deck line: *create an Imaginary Body that is taller and thinner than his own.*
 
-<figure class="quote">
+<figure class="quote" id="q-imaginary-body">
 <blockquote>
 <p>What means can we suggest for truthfully changing our bodies as much as possible? Here again the actor has to appeal to his imagination. Let us say that he has to become, on the stage, taller and thinner than he is in reality. The first step he must take is to imagine, as it were, another body for himself, create an Imaginary Body that is taller and thinner than his own. But he must imagine this within his real, visible body, occupying the same space. He must imagine this Imaginary, or Invisible, Body many times until he gets a clear picture of it.</p>
 </blockquote>
 <figcaption>
 &mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 99</a>)
-</figcaption>
+<br>Quote ID: <code>q-imaginary-body</code></figcaption>
 </figure>
 
 **Idea to hold:** characterisation starts as an imaged second body that shares the real body’s space.
@@ -81,13 +93,13 @@ Deck line: *create an Imaginary Body that is taller and thinner than his own.*
 
 Deck line: *If the actor lifts up his imaginary long lean arm, he also moves his real arm within it.*
 
-<figure class="quote">
+<figure class="quote" id="q-move-inside">
 <blockquote>
 <p>The next step will be a careful process of putting the actor's body into the Imaginary Body, trying to move the physical body so that it will follow the characteristic movements and shape of the Imaginary one. If the actor lifts up his imaginary long lean arm, he also moves his real arm within it. Exercising in this way, the actor will find that the manner in which he moves his real arm begins to convey the impression that it is long and lean. Without yet using any outer means, he will create the impression that he has another arm by his movement alone. Thus the actor acquires other legs, another back, neck, and finally re-creates his whole body, limb by limb.</p>
 </blockquote>
 <figcaption>
 &mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 100</a>)
-</figcaption>
+<br>Quote ID: <code>q-move-inside</code></figcaption>
 </figure>
 
 **Idea to hold:** the real limb moves *inside* the imagined outline until the quality becomes readable.
@@ -96,13 +108,13 @@ Deck line: *If the actor lifts up his imaginary long lean arm, he also moves his
 
 Deck line: *The imaginary Center gives the whole body a harmonious appearance…*
 
-<figure class="quote">
+<figure class="quote" id="q-center">
 <blockquote>
 <p>The Imaginary Body can be elaborated on very finely and with many details. To this refinement the actor must add the imaginary Center about which we spoke earlier. The imaginary Center gives the whole body a harmonious appearance because, being in the middle of the chest, it draws the character nearer to the ideal body. But now we shall consider this Center from the point of view of characterization.</p>
 </blockquote>
 <figcaption>
 &mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 100</a>)
-</figcaption>
+<br>Quote ID: <code>q-center</code></figcaption>
 </figure>
 
 **Idea to hold:** one imagined centre reorganises the silhouette.
@@ -113,13 +125,13 @@ Deck line: *The imaginary Center gives the whole body a harmonious appearance…
 
 Deck line: *Here the guiding principle can be the Psychological Gesture.*
 
-<figure class="quote">
+<figure class="quote" id="q-psychological-gesture">
 <blockquote>
 <p>The more he becomes acquainted with the play and the character, the more strongly his actor's intuition begins to raise its voice. Innumerable possibilities and individual ways are opened. The question is: Does the intuition flounder aimlessly, although happily, through the vast, motley world of awakened images, or is it led and directed by the actor himself? Here the guiding principle can be the Psychological Gesture.</p>
 </blockquote>
 <figcaption>
 &mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 61</a>)
-</figcaption>
+<br>Quote ID: <code>q-psychological-gesture</code></figcaption>
 </figure>
 
 **Idea to hold:** when images multiply, a Psychological Gesture can guide rather than scatter the work.
@@ -128,13 +140,13 @@ Deck line: *Here the guiding principle can be the Psychological Gesture.*
 
 Deck line: *Feelings cannot be commanded, they can only be coaxed.*
 
-<figure class="quote">
+<figure class="quote" id="q-qualities">
 <blockquote>
 <p>Feelings cannot be commanded, they can only be coaxed. The means for coaxing up Feelings are Qualities and Sensations. Qualities are immediately accessible to you especially to your movements. You can immediately move your arms and hands with the Quality of tenderness, joy, anger, suspicion, sadness, impatience, etc., even though you do not experience the Feeling of tenderness, joy or anger. After moving with one of these qualities, sooner or later you will observe that you are experiencing the Sensation of tenderness, and very soon this Sensation with call up a true emotion or Feeling of tenderness within you.</p>
 </blockquote>
 <figcaption>
 &mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, Preface</a>)
-</figcaption>
+<br>Quote ID: <code>q-qualities</code></figcaption>
 </figure>
 
 **Idea to hold:** quality in movement can coax feeling; the order is quality → sensation → feeling, not command.
@@ -143,13 +155,13 @@ Deck line: *Feelings cannot be commanded, they can only be coaxed.*
 
 Deck line: *The stage is always filled with Atmospheres…*
 
-<figure class="quote">
+<figure class="quote" id="q-atmosphere">
 <blockquote>
 <p>Actors have differing conceptions about theatrical space. Some performers regard the stage as an empty space, occasionally crowded with sets, properties, and people, only to become vacant at other times of the day. For them, everything in the theatre must be visible and audible. Other actors know that this is not so. The stage is always filled with Atmospheres, the source of ineffable moods and waves of feeling that emanate from one's surroundings. The theatre, the concert hall, the circus, each has a specific and forceful Atmosphere that is peculiar to it. And often it is one of these special Atmospheres alone, independent of content or human talent, that attracts spectators to the entertainment.</p>
 </blockquote>
 <figcaption>
 &mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 26</a>)
-</figcaption>
+<br>Quote ID: <code>q-atmosphere</code></figcaption>
 </figure>
 
 **Idea to hold:** atmosphere is already in the room; form lives inside a mood that labour helps build.

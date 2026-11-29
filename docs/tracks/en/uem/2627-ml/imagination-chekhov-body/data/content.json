@@ -177,7 +177,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, 99)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-imaginary-body"
       },
       "semantic_tags": {
         "themes": [
@@ -204,7 +205,8 @@ layout: null
       "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
       "image_brief": "Course-selected comparison: Loïe Fuller’s transformed dance silhouettes as a public image of moving qualities and atmosphere.",
       "notes": "- Locate the source in acting, not industrial design.\n- Series bridge: imagined qualities today; material resistance next Monday.\nSource: (Chekhov 1991, 99)\nAsk: What would change if your first sketch started from a body’s centre, not from a logo box?",
-      "media_slot_id": "ML-IM-CH.cover"
+      "media_slot_id": "ML-IM-CH.cover",
+      "quote_id": "q-imaginary-body"
     },
     {
       "slide_id": "analysis-opener",
@@ -235,7 +237,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, 99)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-imaginary-body"
       },
       "semantic_tags": {
         "themes": [
@@ -261,7 +264,8 @@ layout: null
       "asset_id": "wikimedia:File:Leonardo da Vinci - 1860,0616.98, Two studies of the Virgin and Child with a cat and three studies of the Child with a cat.jpg",
       "image_brief": "Course-selected comparison: one sheet holding multiple body trials before one relation is carried through.",
       "notes": "- This is characterisation technique, not a design method claim.\n- Course analogy: start a product study from an imagined centre and reach.\nSource: (Chekhov 1991, 99–100)\nAsk: What parts of a chair “body” would you invent before drawing legs?",
-      "media_slot_id": "ML-IM-CH.masterclass-1"
+      "media_slot_id": "ML-IM-CH.masterclass-1",
+      "quote_id": "q-imaginary-body"
     },
     {
       "slide_id": "masterclass-2",
@@ -273,7 +277,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, 100)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-move-inside"
       },
       "semantic_tags": {
         "themes": [
@@ -300,7 +305,8 @@ layout: null
       "asset_id": "wikimedia:File:Design for Three Chairs with Curved Backs (verso- Sketch for a Sideboard) MET DP807145.jpg",
       "image_brief": "Course-selected comparison: several chair backs show how one imagined line of action can produce distinct silhouettes.",
       "notes": "- Follow the imagined outline with the real limb.\n- Consent: no imitating another person’s body or disability.\nSource: (Chekhov 1991, 100)\nAsk: Where does your studio analogy stop being ethical?",
-      "media_slot_id": "ML-IM-CH.masterclass-2"
+      "media_slot_id": "ML-IM-CH.masterclass-2",
+      "quote_id": "q-move-inside"
     },
     {
       "slide_id": "masterclass-3",
@@ -312,7 +318,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, 100)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-center"
       },
       "semantic_tags": {
         "themes": [
@@ -339,7 +346,8 @@ layout: null
       "asset_id": "wikimedia:File:Auguste Rodin - The Thinker - 1917.42 - Cleveland Museum of Art.tif",
       "image_brief": "Course-selected comparison: a single centred pose organising the whole figure’s balance and tension.",
       "notes": "- Ideal body here is Chekhov’s acting vocabulary — critique it in class.\n- Design analogy: pick one gravity centre for an object and redraw from there.\nSource: (Chekhov 1991, 100)\nAsk: What “ideal” body does a brand silhouette silently assume?",
-      "media_slot_id": "ML-IM-CH.masterclass-3"
+      "media_slot_id": "ML-IM-CH.masterclass-3",
+      "quote_id": "q-center"
     },
     {
       "slide_id": "masterclass-4",
@@ -351,7 +359,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, 61)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-psychological-gesture"
       },
       "semantic_tags": {
         "themes": [
@@ -377,7 +386,8 @@ layout: null
       "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1488.jpg",
       "image_brief": "Course-selected comparison: a directional study where one governing gesture organises the whole invention.",
       "notes": "- Chapter opens at printed 58; guiding line verified on 61.\n- Course analogy: one verb for the object — gather, pierce, cradle — then draw only that.\nSource: (Chekhov 1991, 58–61)\nAsk: Which one verb would change your current prototype?",
-      "media_slot_id": "ML-IM-CH.masterclass-4"
+      "media_slot_id": "ML-IM-CH.masterclass-4",
+      "quote_id": "q-psychological-gesture"
     },
     {
       "slide_id": "masterclass-5",
@@ -389,7 +399,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, Preface)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-qualities"
       },
       "semantic_tags": {
         "themes": [
@@ -416,7 +427,8 @@ layout: null
       "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
       "image_brief": "Course-selected comparison: one recurring furniture type shifts mood through small changes of back, curve, and upholstery.",
       "notes": "- Locator: Preface chart summary (roman pages); no arabic folio on that sheet.\n- Design analogy: change only the quality of a line and watch the product mood shift.\nSource: (Chekhov 1991, Preface)\nAsk: What quality would make a door handle refuse a hurried hand?",
-      "media_slot_id": "ML-IM-CH.masterclass-5"
+      "media_slot_id": "ML-IM-CH.masterclass-5",
+      "quote_id": "q-qualities"
     },
     {
       "slide_id": "masterclass-6",
@@ -428,7 +440,8 @@ layout: null
       "citation": {
         "label": "(Chekhov 1991, 26)",
         "href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991",
-        "ref_key": "chekhov-1991"
+        "ref_key": "chekhov-1991",
+        "passage_href": "/creativity-techniques-uem/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-atmosphere"
       },
       "semantic_tags": {
         "themes": [
@@ -455,7 +468,8 @@ layout: null
       "asset_id": "wikimedia:File:People in workshop class.jpg",
       "image_brief": "Course-selected comparison: atmosphere made visible as a shared classroom situation rather than an empty neutral room.",
       "notes": "- Printed folio 26 verified on the PDF sheet (not pdf_order 69).\n- Circulation: atmosphere becomes legible when the work is put in a real room, feed, or shop.\n- Critical (C2): who labours to build that atmosphere — cleaner, lighting tech, unpaid mood-board intern?\nSource: (Chekhov 1991, 26)\nAsk: Name one atmosphere your portfolio photographs fake.",
-      "media_slot_id": "ML-IM-CH.masterclass-6"
+      "media_slot_id": "ML-IM-CH.masterclass-6",
+      "quote_id": "q-atmosphere"
     },
     {
       "slide_id": "retrieval",

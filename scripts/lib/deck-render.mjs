@@ -237,9 +237,16 @@ export function renderSlide(slide, deck, background, ctx = {}) {
   const open = `<section ${attrs.map(([k, v]) => `${k}="${escapeHtml(v)}"`).join(' ')}>`;
   const cite = slide.citation || {};
   const ref = cite.ref_key ? ctx.references?.[cite.ref_key] : null;
+  const passageHref = cite.passage_href ? withBase(cite.passage_href, ctx.base) : '';
   const citationHtml = cite.label
     ? `<p class="student-media-slide__citation">${cite.href ? `<a href="${escapeHtml(withBase(cite.href, ctx.base))}">${escapeHtml(cite.label)}</a>` : escapeHtml(cite.label)}`
-      + `${ref?.chicago ? ` · <span class="student-media-slide__reference">${referenceHtml(ref.chicago)}</span>` : ''}</p>`
+      + `${ref?.chicago ? ` · <span class="student-media-slide__reference">${referenceHtml(ref.chicago)}</span>` : ''}`
+      + `${passageHref ? ` · <a class="student-media-slide__passage" href="${escapeHtml(passageHref)}">Full passage</a>` : ''}</p>`
+    : '';
+  const quoteHtml = slide.quote
+    ? (passageHref
+      ? `<blockquote class="student-media-slide__quote"><a href="${escapeHtml(passageHref)}"><p>${escapeHtml(slide.quote)}</p></a></blockquote>`
+      : `<blockquote class="student-media-slide__quote"><p>${escapeHtml(slide.quote)}</p></blockquote>`)
     : '';
   // graphic: the background carries the content; only the bibliography line is visible.
   const body = layout === 'graphic' ? [
@@ -250,7 +257,7 @@ export function renderSlide(slide, deck, background, ctx = {}) {
     `<h1>${escapeHtml(slide.heading)}</h1>`,
     slide.sentence ? `<p class="student-media-slide__sentence">${escapeHtml(slide.sentence)}</p>` : '',
     questionsHtml(slide.questions),
-    slide.quote ? `<blockquote class="student-media-slide__quote"><p>${escapeHtml(slide.quote)}</p></blockquote>` : '',
+    quoteHtml,
     citationHtml,
     slide.prompt ? `<p class="student-media-slide__prompt">${escapeHtml(slide.prompt)}</p>` : '',
     slide.portfolio_trace ? `<p class="student-media-slide__prompt student-media-slide__trace">${escapeHtml(slide.portfolio_trace)}</p>` : '',

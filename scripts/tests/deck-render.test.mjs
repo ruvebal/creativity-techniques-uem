@@ -196,6 +196,25 @@ test('EX5 cold review F1: root-relative citation hrefs get the base path; others
   assert.doesNotMatch(html, /href="\/lessons\//);
 });
 
+test('citation.passage_href: Full passage link + quote wraps to the extended source', () => {
+  const html = renderDeck(deck([{
+    slide_id: 'masterclass-1',
+    slide_role: 'masterclass',
+    background_kind: 'diagram',
+    heading: 'H',
+    quote: 'create an Imaginary Body',
+    citation: {
+      label: '(Chekhov 1991, 99)',
+      href: '/lessons/en/master-lectures/imagination-chekhov-body/#ref-chekhov-1991',
+      passage_href: '/lessons/en/master-lectures/imagination-chekhov-body/passages/#q-imaginary-body',
+      ref_key: 'chekhov-1991',
+    },
+  }]), { ...CTX, references: { 'chekhov-1991': { chicago: 'Chekhov, Michael. 1991. *On the Technique of Acting*.' } } });
+  assert.match(html, /student-media-slide__passage" href="\/site\/lessons\/en\/master-lectures\/imagination-chekhov-body\/passages\/#q-imaginary-body">Full passage<\/a>/);
+  assert.match(html, /<blockquote class="student-media-slide__quote"><a href="\/site\/lessons\/en\/master-lectures\/imagination-chekhov-body\/passages\/#q-imaginary-body"><p>create an Imaginary Body<\/p><\/a><\/blockquote>/);
+  assert.match(html, /href="\/site\/lessons\/en\/master-lectures\/imagination-chekhov-body\/#ref-chekhov-1991">\(Chekhov 1991, 99\)<\/a>/);
+});
+
 test('referenceHtml: Chicago entry → one line, *Title* in <em>, markdown links reduced to text, escaped', () => {
   assert.equal(
     referenceHtml('Doe, Jane. 2000. *A <Book>*.\n    London: Press. [https://doi.org/x](https://doi.org/x).'),

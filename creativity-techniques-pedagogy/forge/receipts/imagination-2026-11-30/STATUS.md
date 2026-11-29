@@ -94,3 +94,7 @@ Published deep-reading endpoints with full semantic passages for the six masterc
 - `/lessons/en/master-lectures/imagination-bachelard-matter/passages/`
 
 Extraction used `semantic-quote` against Ahmes coats `ca10635e`, `747fff7c`, `639298bd`, `c80ddf73`, then printed-page verification. Deck one-liners remain classroom cues; the addenda restore complete argumentative units. Linked from parent lessons and the master-lectures index.
+
+### Stable quote IDs + teaching deep links
+
+Each extended quote now carries a stable figure `id` (and a Quote-ID index table on the passages page). Lesson “Full passage →” links target those anchors (fragment **outside** `relative_url`). Deck `citation.passage_href` + `quote_id` wire cover/masterclass slides: the short quote and a **Full passage** cite link jump to the addendum; Chicago `href` stays on the bibliography. Renderer: `scripts/lib/deck-render.mjs` (`passage_href`).

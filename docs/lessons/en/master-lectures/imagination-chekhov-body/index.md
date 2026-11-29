@@ -116,7 +116,7 @@ Then place the same object in the triad:
 
 ### 1 · Imagine the body before the movement
 
-[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#1--imagine-the-body-before-the-movement' | relative_url }})
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }}#q-imaginary-body)
 
 Chekhov’s characterisation begins with imagination: to appear taller and thinner on stage, the actor must first **create an Imaginary Body** that occupies the same space as the real one [(Chekhov 1991, 99)](#ref-chekhov-1991).
 
@@ -129,7 +129,7 @@ Chekhov’s characterisation begins with imagination: to appear taller and thinn
 
 ### 2 · Move inside the image
 
-[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#2--move-inside-the-image' | relative_url }})
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }}#q-move-inside)
 
 Next, the actor puts the real body into the imaginary outline and moves so the real limb follows the imagined shape — lifting an imaginary long lean arm while the real arm moves within it [(Chekhov 1991, 100)](#ref-chekhov-1991).
 
@@ -138,7 +138,7 @@ Next, the actor puts the real body into the imaginary outline and moves so the r
 
 ### 3 · A centre organises the whole
 
-[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#3--a-centre-organises-the-whole' | relative_url }})
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }}#q-center)
 
 Chekhov adds an **imaginary Center** that can reorganise the silhouette; placed in the chest, it draws the character toward what he calls an ideal body [(Chekhov 1991, 100)](#ref-chekhov-1991).
 
@@ -147,7 +147,7 @@ Chekhov adds an **imaginary Center** that can reorganise the silhouette; placed 
 
 ### 4 · Gesture leads the will
 
-[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#4--gesture-leads-the-will' | relative_url }})
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }}#q-psychological-gesture)
 
 As images multiply, Chekhov offers a guiding principle: the **Psychological Gesture** [(Chekhov 1991, 61)](#ref-chekhov-1991). The chapter opens by treating psychological states as combinations of thoughts, feelings and will that can be seen as gesture [(Chekhov 1991, 58–59)](#ref-chekhov-1991).
 
@@ -164,7 +164,7 @@ As images multiply, Chekhov offers a guiding principle: the **Psychological Gest
 
 ### 5 · Quality changes the move
 
-[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#5--quality-changes-the-move' | relative_url }})
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }}#q-qualities)
 
 In the Preface chart, Chekhov states that feelings cannot be commanded; they are coaxed through **Qualities** and sensations available in movement — tenderness, joy, anger, and so on [(Chekhov 1991, Preface)](#ref-chekhov-1991).
 
@@ -173,7 +173,7 @@ In the Preface chart, Chekhov states that feelings cannot be commanded; they are
 
 ### 6 · Atmosphere fills the space
 
-[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#6--atmosphere-fills-the-space' | relative_url }})
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }}#q-atmosphere)
 
 Other actors know the stage is never empty: it is filled with **Atmospheres** — moods that emanate from surroundings [(Chekhov 1991, 26)](#ref-chekhov-1991).
 
