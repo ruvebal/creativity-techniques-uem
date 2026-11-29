@@ -59,6 +59,8 @@ LAB_EXERCISE_SELECTION: status=incomplete; retained_private=[urn:in-practice:exe
 **Next:** [Material Imagination (Bachelard)]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/' | relative_url }})  
 **In-class slideshow:** [open deck]({{ '/master-lectures/imagination-chekhov-body/' | relative_url }})
 
+**Source passages (full quotes):** [deep reading addendum]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/' | relative_url }})
+
 This is a **Master Lecture** — a transversal method session for Creativity Techniques. It is **not** one of the six official course units. Michael Chekhov’s technique belongs to **acting**. Any move into design is labelled here as a **course analogy**: useful for thinking about form and movement, not evidence that Chekhov wrote a design method, and not measured learning proof.
 
 **Rhythm (120′):** Analysis strip → Masterclass (six ideas + recall) → Lab *held* (catalogue gap) → exit retrieval.
@@ -114,6 +116,8 @@ Then place the same object in the triad:
 
 ### 1 · Imagine the body before the movement
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#1--imagine-the-body-before-the-movement' | relative_url }})
+
 Chekhov’s characterisation begins with imagination: to appear taller and thinner on stage, the actor must first **create an Imaginary Body** that occupies the same space as the real one [(Chekhov 1991, 99)](#ref-chekhov-1991).
 
 > create an Imaginary Body that is taller and thinner than his own.
@@ -125,6 +129,8 @@ Chekhov’s characterisation begins with imagination: to appear taller and thinn
 
 ### 2 · Move inside the image
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#2--move-inside-the-image' | relative_url }})
+
 Next, the actor puts the real body into the imaginary outline and moves so the real limb follows the imagined shape — lifting an imaginary long lean arm while the real arm moves within it [(Chekhov 1991, 100)](#ref-chekhov-1991).
 
 **Course analogy:** let a drawn silhouette “walk” through one verb (gather, pierce, cradle) before you fix materials.  
@@ -132,12 +138,16 @@ Next, the actor puts the real body into the imaginary outline and moves so the r
 
 ### 3 · A centre organises the whole
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#3--a-centre-organises-the-whole' | relative_url }})
+
 Chekhov adds an **imaginary Center** that can reorganise the silhouette; placed in the chest, it draws the character toward what he calls an ideal body [(Chekhov 1991, 100)](#ref-chekhov-1991).
 
 **Course analogy:** pick one gravity centre for an object and redraw from there.  
 **Critique:** “ideal body” is not a neutral design target — ask who is left outside that ideal.
 
 ### 4 · Gesture leads the will
+
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#4--gesture-leads-the-will' | relative_url }})
 
 As images multiply, Chekhov offers a guiding principle: the **Psychological Gesture** [(Chekhov 1991, 61)](#ref-chekhov-1991). The chapter opens by treating psychological states as combinations of thoughts, feelings and will that can be seen as gesture [(Chekhov 1991, 58–59)](#ref-chekhov-1991).
 
@@ -154,12 +164,16 @@ As images multiply, Chekhov offers a guiding principle: the **Psychological Gest
 
 ### 5 · Quality changes the move
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#5--quality-changes-the-move' | relative_url }})
+
 In the Preface chart, Chekhov states that feelings cannot be commanded; they are coaxed through **Qualities** and sensations available in movement — tenderness, joy, anger, and so on [(Chekhov 1991, Preface)](#ref-chekhov-1991).
 
 **Course analogy:** keep the silhouette fixed and change only the *quality* of the line or motion path; watch the product mood shift.  
 **Limit:** coaxing an actor’s feeling is not the same as writing an emotional brand story for users you have not met.
 
 ### 6 · Atmosphere fills the space
+
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-chekhov-body/passages/#6--atmosphere-fills-the-space' | relative_url }})
 
 Other actors know the stage is never empty: it is filled with **Atmospheres** — moods that emanate from surroundings [(Chekhov 1991, 26)](#ref-chekhov-1991).
 

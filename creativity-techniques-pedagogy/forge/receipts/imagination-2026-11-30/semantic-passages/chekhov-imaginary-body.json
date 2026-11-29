@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "What means can we suggest for truthfully changing our bodies as much as possible? Here again the actor has to appeal to his imagination. Let us say that he has to become, on the stage, taller and thinner than he is in reality. The first step he must take is to imagine, as it were, another body for himself, create an Imaginary Body that is taller and thinner than his own. But he must imagine this within his real, visible body, occupying the same space. He must imagine this Imaginary, or Invisible, Body many times until he gets a clear picture of it.",
+  "node_ids": [
+    "71fc810d-8608-5237-86db-46afffd6ae45"
+  ],
+  "pages": [
+    141
+  ],
+  "document_id": "f6d73a94-da4c-5680-b2fe-3b99d002ce27",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Chekhov 1991, 142)",
+    "node_id": "71fc810d-8608-5237-86db-46afffd6ae45",
+    "page_index": 141,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "If, as I hope to demonstrate convincingly, it is this imagined resistance which we attribute to things that initially calibrates the violence our will exerts against things in the universe, it becomes apparent that it is in the differing responses excited by working matter that is hard or soft that we first become conscious of the variety and the contradictions in our own dynamic powers of action. From hard and soft we learn of the multiple paths of progress, acquiring quite different measures of temporal efficiency. The hardness and softness of things engage us in an entirely other kind of dynamic life. The resistant world lifts us out of our static reality, beyond ourselves, initiating us into the mysteries of energy. Henceforth we are awakened beings. Hammer or trowel in hand, we no longer stand alone-we have an adversary, something to accomplish. However insignificant it may be, we have, as a result of this, a cosmic destiny.",
+  "node_ids": [
+    "53da60f8-db24-5173-803a-0db4d57bdb1a"
+  ],
+  "pages": [
+    28
+  ],
+  "document_id": "db1641dc-07ec-56b7-99c3-b831cb24c729",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Bachelard 2002, 29)",
+    "node_id": "53da60f8-db24-5173-803a-0db4d57bdb1a",
+    "page_index": 28,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

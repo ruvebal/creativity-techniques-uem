@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "Comme beaucoup de probl\u00e8mes psychologiques, les recherches sur l'imagination sont troubl\u00e9es par la fausse lumi\u00e8re de l'\u00e9tymologie. On veut toujours que l'imagination soit la facult\u00e9 deformerdes images. Or elle est plut\u00f4t la facult\u00e9 ded\u00e9formerles images fournies par la perception, elle est surtout la facult\u00e9 de nous lib\u00e9rer des images premi\u00e8res, dechangerles images. S'il n'y a pas changement d'images, union inattendue des images, il n'y a pas imagination, il n'y a pas d'action imaginante.Si une imagepr\u00e9sentene fait pas penser \u00e0 une imageabsente,si une image occasionnelle ne d\u00e9termine pas une prodigalit\u00e9 d'images aberrantes, une explosion d'images, il n'y a pas imagination. Il y a perception, souvenir d'une perception, m\u00e9moire famili\u00e8re, habitude des couleurs et des formes. Le vocable fondamental qui correspond \u00e0 l'imagination, ce n'est pasimage, c'estimaginaire. La valeur d'une image se mesure \u00e0 l'\u00e9tendue de son aur\u00e9oleimaginaire. Gr\u00e2ce \u00e0 l'imaginaire, l'imagination est essentiellementouverte, \u00e9vasive. Elle est dans le psychisme humain l'exp\u00e9rience m\u00eame de l'ouverture, l'exp\u00e9rience m\u00eame de lanouveaut\u00e9. Plus que toute autre puissance, elle sp\u00e9cifie le psychisme humain. Comme le proclame Blake : \u00ab L'imagination n'est pas un \u00e9tat, c'est l'existence humaine elle-m\u00eame1. \u00bb On se convaincra plus facilement de la v\u00e9rit\u00e9 de cette maxime si l'on \u00e9tudie, comme nous le ferons syst\u00e9matiquement dans cet ouvrage, l'imagination litt\u00e9raire, l'imagination parl\u00e9e, celle qui, tenant au langage, forme le tissu temporel de la spiritualit\u00e9, et qui par cons\u00e9quent se d\u00e9gage de la r\u00e9alit\u00e9.",
+  "node_ids": [
+    "8f1c813e-6bc0-50ca-98db-1644c162eb61"
+  ],
+  "pages": [
+    5
+  ],
+  "document_id": "30351462-095b-5cb7-88ab-d55bde7a1ed1",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Bachelard 1943, 6)",
+    "node_id": "8f1c813e-6bc0-50ca-98db-1644c162eb61",
+    "page_index": 5,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

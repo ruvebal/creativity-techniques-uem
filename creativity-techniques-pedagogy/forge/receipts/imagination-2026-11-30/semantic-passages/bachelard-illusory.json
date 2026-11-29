@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "As our imagination plunges deep into the infinitely small of substance, it of course puts its trust in the most ill-founded of impressions. This is why material images are regarded as illusory by rational, sensible people. We shall, though, follow where these illusions take us. We shall see how we are led to dream of the interiority of substances by the wholly naive yet also very real primary images we have of the interiority of things, of seeds and what lies encased within them.",
+  "node_ids": [
+    "1fd7ecff-a4f6-57b1-962f-3ef728b5520e"
+  ],
+  "pages": [
+    20
+  ],
+  "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Bachelard 2011, 21)",
+    "node_id": "1fd7ecff-a4f6-57b1-962f-3ef728b5520e",
+    "page_index": 20,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

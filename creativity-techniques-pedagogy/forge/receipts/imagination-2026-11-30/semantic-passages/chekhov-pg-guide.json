@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "The more he becomes acquainted with the play and the character, the more strongly his actor's intuition begins to raise its voice. Innumerable possibilities and individual ways are opened. The question is: Does the intuition flounder aimlessly, although happily, through the vast, motley world of awakened images, or is it led and directed by the actor himself? Here the guiding principle can be the Psychological Gesture.",
+  "node_ids": [
+    "0e90ec75-209a-52da-9e8c-4afe2d0412e7"
+  ],
+  "pages": [
+    103
+  ],
+  "document_id": "f6d73a94-da4c-5680-b2fe-3b99d002ce27",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Chekhov 1991, 104)",
+    "node_id": "0e90ec75-209a-52da-9e8c-4afe2d0412e7",
+    "page_index": 103,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "quote": "T he dialectic of hard and soft governs every image with which w e picture to ourselves the inner nature of things. This dialectic animates every image through which we participate actively, ardently, in the interiority of matter. Har'd and soft are the primary qualifiers of the resistance of matter, the initial dynamic existence of the resistant world. In our experiential awareness of matter-and correspondingly, in our knowledge of the dynamic attributes of our own being-nothing can be understood unless we first apply the terms hard and soft. Thereupon follow richer and more subtle impressions, the vast realm of intermediate sensation. But in the language of matter, yes and no are translated soft and hard. No images of matter exist outside of this dialectic of invitation and exclusion, a dialectic which the imagination transposes into countless metaphors-a dialectic even known at times to invert itself under the influence of a curious ambivalence, to the point where it may impute a hypocritical hostility to softness, a provocative invitingness to hardness.' Nonetheless, the material imagination remains grounded in primitive images of hardness and softness. These images are in fact so elementary that they can always be discovered at the root of any has metaphor, regardless of the transpositions and inversions it undergone.",
+  "node_ids": [
+    "6eaf8799-e91e-5339-9c80-4989130e737d",
+    "8e6e8d5f-92e3-53f0-a472-2f54b2aa6a0e"
+  ],
+  "pages": [
+    27,
+    28
+  ],
+  "document_id": "db1641dc-07ec-56b7-99c3-b831cb24c729",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Bachelard 2002, 28)",
+    "node_id": "6eaf8799-e91e-5339-9c80-4989130e737d",
+    "page_index": 27,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

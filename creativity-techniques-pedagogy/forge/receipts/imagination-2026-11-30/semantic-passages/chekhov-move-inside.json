@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "The next step will be a careful process of putting the actor's body into the Imaginary Body, trying to move the physical body so that it will follow the characteristic movements and shape bf the Imaginary one. If the actor lifts up his imaginary long lean arm, he also moves his real arm within it. Exercising in this way, the actor will find that the manner in which he moves his real arm begins to convey the impression that it is long and lean. Without yet using any outer means, he will create the impression that he has another arm by his movement alone. Thus the actor acquires other legs, another back, neck, and finally re-creates his whole body, limb by limb.",
+  "node_ids": [
+    "7dcd4848-7705-52e8-9cd1-d6f95f160389"
+  ],
+  "pages": [
+    142
+  ],
+  "document_id": "f6d73a94-da4c-5680-b2fe-3b99d002ce27",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Chekhov 1991, 143)",
+    "node_id": "7dcd4848-7705-52e8-9cd1-d6f95f160389",
+    "page_index": 142,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

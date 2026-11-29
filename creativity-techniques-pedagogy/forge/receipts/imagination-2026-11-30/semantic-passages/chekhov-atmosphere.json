@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "Actors have differing conceptions about theatrical space. Some performers regard the stage as an empty space, occasionally crowded with sets, properties, and people, only to become vacant at other times of the day. For them, everything in the theatre must be visible and audible. Other actors know that this is not so. The stage is always filled with Atmospheres, the source of ineffable moods and waves of feeling that emanate from one's surroundings. The theatre, the concert hall, the circus, each has a specific and forceful Atmosphere that is peculiar to it. And often it is one of these special Atmospheres alone, independent of content or human talent, that attracts spectators to the entertainment.",
+  "node_ids": [
+    "72c409d6-8267-55db-80b7-a349cfd849cb"
+  ],
+  "pages": [
+    68
+  ],
+  "document_id": "f6d73a94-da4c-5680-b2fe-3b99d002ce27",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Chekhov 1991, 69)",
+    "node_id": "72c409d6-8267-55db-80b7-a349cfd849cb",
+    "page_index": 68,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

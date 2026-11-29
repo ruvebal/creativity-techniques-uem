@@ -60,6 +60,8 @@ LAB_EXERCISE_SELECTION: status=incomplete; rejected=[analogy-transfer, reversal-
 **Previous:** [The Imagined Body (Chekhov)]({{ '/lessons/en/master-lectures/imagination-chekhov-body/' | relative_url }})  
 **In-class slideshow:** [open deck]({{ '/master-lectures/imagination-bachelard-matter/' | relative_url }})
 
+**Source passages (full quotes):** [deep reading addendum]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/' | relative_url }})
+
 This is a **Master Lecture** — transversal, not an official CONTENIDOS unit. Gaston Bachelard’s writing here is **philosophy of poetic / material imagination**. Third-year design students get a **bounded entry** (change, hard/soft, against/within), not a survey of his epistemology. Design translations are **course analogies** only.
 
 **Bridge from Monday:** Chekhov trained an actor’s embodied image; Bachelard describes how matter is imagined as resistant or intimate. Keep the difference visible.
@@ -115,12 +117,18 @@ Touch or name one material (paper, fabric, glass, clay). Before theory, say whet
 
 ### 1 · Images must change
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/#1--images-must-change' | relative_url }})
+
+
 In *L’Air et les songes*, Bachelard argues that imagination is less the faculty of forming images than of **deforming** and **changing** the images given by perception; without change there is no imagining action [(Bachelard 1943, introduction)](#ref-bachelard-1943).
 
 **Course analogy:** force a visual transformation that opens a second image, then test the resulting design against the brief.  
 **Limit:** this is poetic philosophy — not permission to ignore brand constraints, and not a claim that Bachelard analysed any particular print or brand.
 
 ### 2 · Hard and soft organise matter
+
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/#2--hard-and-soft-organise-matter' | relative_url }})
+
 
 In *Earth and Reveries of Will*, hard and soft govern how we picture the inner nature of things; they are primary qualifiers of matter’s resistance [(Bachelard 2002, 13)](#ref-bachelard-2002).
 
@@ -133,12 +141,18 @@ In *Earth and Reveries of Will*, hard and soft govern how we picture the inner n
 
 ### 3 · Resistance wakes the will
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/#3--resistance-wakes-the-will' | relative_url }})
+
+
 Bachelard writes that the **imagined resistance** we attribute to things first calibrates the force of will we exert against the world [(Bachelard 2002, 14)](#ref-bachelard-2002). Hammer or trowel in hand, we meet an adversary.
 
 **Course analogy:** notice where a prototype “fights back” in making.  
 **Critical:** in production, that fight is often someone else’s labour — not only the designer’s poetic will.
 
 ### 4 · Against can meet within
+
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/#4--against-can-meet-within' | relative_url }})
+
 
 After a study marked by the preposition **against**, Bachelard turns to images marked by **in** [(Bachelard 2011, 2)](#ref-bachelard-2011). Resistance and interiority can coexist; they are not a clean either/or.
 
@@ -155,12 +169,18 @@ After a study marked by the preposition **against**, Bachelard turns to images m
 
 ### 5 · Metaphors can invert
 
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/#5--metaphors-can-invert' | relative_url }})
+
+
 On the same opening page, Bachelard notes that no images of matter escape the dialectic of **invitation and exclusion**, and that ambivalence can reverse values — softness may turn hostile, hardness inviting [(Bachelard 2002, 13)](#ref-bachelard-2002).
 
 **Course analogy:** swap your brand adjectives and redraw.  
 **Ask:** which of your soft claims would hurt under another body?
 
 ### 6 · A reverie is not a test
+
+[Full passage →]({{ '/lessons/en/master-lectures/imagination-bachelard-matter/passages/#6--a-reverie-is-not-a-test' | relative_url }})
+
 
 Material images may look **illusory** to rational observers; Bachelard still follows them to learn how we dream interiority [(Bachelard 2011, 3)](#ref-bachelard-2011).
 

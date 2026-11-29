@@ -85,3 +85,12 @@ Deck content slides now use curated local deck-media bindings for the cover, ana
 | `npm run verify:publication` | passed after removing student-surface “forge”/“vault” wording |
 
 **Provisional, not final-closure class-ready:** the imagery is now bound and publication-safe, and two pilot Lab routes exist, but the pair still carries a real status limit: the exercises are adaptations promoted for teaching use, not yet fully ratified catalogue procedures.
+
+## Source-passages addendum (2026-11-29 evening)
+
+Published deep-reading endpoints with full semantic passages for the six masterclass ideas in each lesson:
+
+- `/lessons/en/master-lectures/imagination-chekhov-body/passages/`
+- `/lessons/en/master-lectures/imagination-bachelard-matter/passages/`
+
+Extraction used `semantic-quote` against Ahmes coats `ca10635e`, `747fff7c`, `639298bd`, `c80ddf73`, then printed-page verification. Deck one-liners remain classroom cues; the addenda restore complete argumentative units. Linked from parent lessons and the master-lectures index.

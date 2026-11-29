@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "Yet images of depth do not just bear the stamp of hostility; they can be welcoming and inviting, and an entire dynamics of attraction, affinity, and appeal has been to some degree brought to a standstill by the great forces of earthen images of resistance. My first study of earthen imagination, marked , must therefore now be supplemented by as it was by the preposition against a study of images that are marked by the preposition in.",
+  "node_ids": [
+    "860f80c0-b250-504e-9603-20770fd2bb35"
+  ],
+  "pages": [
+    19
+  ],
+  "document_id": "6fbee38a-4884-518b-8aed-0de029e19033",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Bachelard 2011, 20)",
+    "node_id": "860f80c0-b250-504e-9603-20770fd2bb35",
+    "page_index": 19,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}

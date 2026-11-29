@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "quote": "Feelings cannot be commanded, they can only be coaxed. The means for coaxing up Feelings are Qualities and Sensations. Qualities are immediately accessible to you especially to your movements. You can immediately move your arms and hands with the Quality of tenderness, joy, anger, suspicion, sadness, impatience, etc., even though you do not experience the Feeling of tenderness, joy or anger. After moving with one of these qualities, sooner or later you will observe that you are experiencing the Sensation of tenderness, and very soon this Sensation with call up a true emotion or Feeling of tenderness within you. (See Chapter 3.)",
+  "node_ids": [
+    "0783ae50-d533-51a2-93a2-7a935ab443b1"
+  ],
+  "pages": [
+    38
+  ],
+  "document_id": "f6d73a94-da4c-5680-b2fe-3b99d002ce27",
+  "truncated_start": false,
+  "truncated_end": false,
+  "junk": false,
+  "junk_reasons": [],
+  "stop_reasons": [],
+  "citation": {
+    "ok": true,
+    "citation": "(Chekhov 1991, 39)",
+    "node_id": "0783ae50-d533-51a2-93a2-7a935ab443b1",
+    "page_index": 38,
+    "confidence": 0.95,
+    "source": "metadata",
+    "kind": "person",
+    "scheme": "pdf_order",
+    "evaluator_safe": true
+  },
+  "llm_judgement": null,
+  "error": null
+}
