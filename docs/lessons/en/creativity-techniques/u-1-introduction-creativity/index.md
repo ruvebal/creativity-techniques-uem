@@ -332,7 +332,7 @@ No Workshop in sessions 1–3: the session ends after Lab, and Workshop time sta
 - One sentence naming language / medium / support  
 - Portfolio index file created (even if thin)
 
-**Not this week:** D2 transposition, D3 Atrium (technical script and live defence), D5 exam.
+**Not this week:** D2 transposition, D3 Atrium (layered score and live defence), D5 exam.
 
 ### Outside class — explore the course directory
 

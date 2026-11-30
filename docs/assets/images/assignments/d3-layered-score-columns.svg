@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="d3-col-title d3-col-desc">
+  <title id="d3-col-title">Layered score — four columns</title>
+  <desc id="d3-col-desc">Example five-minute score with parallel columns for Stage, Screen, Light, and Sound, including a dream cue with an elephant in a tutu.</desc>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .kicker { font: 500 13px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #c4a574; letter-spacing: 0.18em; text-transform: uppercase; }
+      .display { font: 500 36px/1.05 "IBM Plex Serif", Georgia, "Times New Roman", serif; fill: #f3eee4; }
+      .head { font: 600 15px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #f3eee4; letter-spacing: 0.12em; text-transform: uppercase; }
+      .body { font: 400 14px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #d8d0c4; }
+      .cue { font: 500 12px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #c44536; letter-spacing: 0.06em; }
+      .time { font: 500 12px/1.2 "IBM Plex Mono", ui-monospace, monospace; fill: #8a8378; }
+      .note { font: 400 13px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #8a8378; }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="900" fill="#14110e"/>
+  <text class="kicker" x="56" y="52">D3 · Example only · not a template to copy</text>
+  <text class="display" x="56" y="102">Four textualities, one five minutes.</text>
+  <text class="note" x="56" y="138">Stage · Screen · Light · Sound — read across a row to hear the collision.</text>
+
+  <!-- Time rail -->
+  <line x1="56" y1="188" x2="1544" y2="188" stroke="#3a342c" stroke-width="1"/>
+  <text class="time" x="56" y="176">0:00</text>
+  <text class="time" x="420" y="176">1:20</text>
+  <text class="time" x="780" y="176">3:00</text>
+  <text class="time" x="1140" y="176">4:20</text>
+  <text class="time" x="1480" y="176" text-anchor="end">5:00</text>
+
+  <!-- Column headers -->
+  <g>
+    <rect x="56" y="204" width="360" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <rect x="428" y="204" width="360" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <rect x="800" y="204" width="360" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <rect x="1172" y="204" width="372" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <text class="head" x="236" y="230" text-anchor="middle">Stage</text>
+    <text class="head" x="608" y="230" text-anchor="middle">Screen</text>
+    <text class="head" x="980" y="230" text-anchor="middle">Light</text>
+    <text class="head" x="1358" y="230" text-anchor="middle">Sound</text>
+  </g>
+
+  <!-- Row 1 0:00 -->
+  <g>
+    <rect x="56" y="244" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="428" y="244" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="800" y="244" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="1172" y="244" width="372" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <text class="cue" x="72" y="268">0:00 · HOLD</text>
+    <text class="body" x="72" y="292">Empty stage. One chair</text>
+    <text class="body" x="72" y="312">facing the wrong way.</text>
+    <text class="body" x="72" y="332">Performer not yet visible.</text>
+    <text class="cue" x="444" y="268">0:00</text>
+    <text class="body" x="444" y="292">Black frame. One word</text>
+    <text class="body" x="444" y="312">fades in, lowercase:</text>
+    <text class="body" x="444" y="332" fill="#f3eee4">incubation</text>
+    <text class="cue" x="816" y="268">0:00</text>
+    <text class="body" x="816" y="292">House at 5%. Only the</text>
+    <text class="body" x="816" y="312">void at centre is dark —</text>
+    <text class="body" x="816" y="332">Svoboda habit, soft.</text>
+    <text class="cue" x="1188" y="268">0:00</text>
+    <text class="body" x="1188" y="292">Room tone amplified.</text>
+    <text class="body" x="1188" y="312">Breath of the atrium</text>
+    <text class="body" x="1188" y="332">returned as material.</text>
+  </g>
+
+  <!-- Row 2 1:20 collision -->
+  <g>
+    <rect x="56" y="396" width="360" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <rect x="428" y="396" width="360" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <rect x="800" y="396" width="360" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <rect x="1172" y="396" width="372" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <text class="cue" x="72" y="420">1:20 · COLLISION</text>
+    <text class="body" x="72" y="444">Elephant enters in a</text>
+    <text class="body" x="72" y="464">ballerina tutu. Slow.</text>
+    <text class="body" x="72" y="484">Sings a lullaby that</text>
+    <text class="body" x="72" y="504">does not soothe.</text>
+    <text class="cue" x="444" y="420">1:20</text>
+    <text class="body" x="444" y="444">Projection: Bachelard</text>
+    <text class="body" x="444" y="464">line, broken across</text>
+    <text class="body" x="444" y="484">frames — hard / soft</text>
+    <text class="body" x="444" y="504">as two colours.</text>
+    <text class="cue" x="816" y="420">1:20</text>
+    <text class="body" x="816" y="444">Warm side-light only</text>
+    <text class="body" x="816" y="464">on the tutu. Body stays</text>
+    <text class="body" x="816" y="484">silhouette. Glare builds</text>
+    <text class="body" x="816" y="504">behind the animal.</text>
+    <text class="cue" x="1188" y="420">1:20</text>
+    <text class="body" x="1188" y="444">Lullaby live + low</text>
+    <text class="body" x="1188" y="464">sub that feels like</text>
+    <text class="body" x="1188" y="484">a heartbeat trying to</text>
+    <text class="body" x="1188" y="504">leave the room.</text>
+  </g>
+
+  <!-- Row 3 3:00 -->
+  <g>
+    <rect x="56" y="576" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="428" y="576" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="800" y="576" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="1172" y="576" width="372" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <text class="cue" x="72" y="600">3:00 · CLAIM</text>
+    <text class="body" x="72" y="624">Performer steps into</text>
+    <text class="body" x="72" y="644">the silhouette and</text>
+    <text class="body" x="72" y="664">speaks one sentence.</text>
+    <text class="cue" x="444" y="600">3:00</text>
+    <text class="body" x="444" y="624">Screen goes white for</text>
+    <text class="body" x="444" y="644">three seconds — then</text>
+    <text class="body" x="444" y="664">Munari: “one rule.”</text>
+    <text class="cue" x="816" y="600">3:00</text>
+    <text class="body" x="816" y="624">Snap to cool wash.</text>
+    <text class="body" x="816" y="644">No romantic amber.</text>
+    <text class="body" x="816" y="664">Clarity as violence.</text>
+    <text class="cue" x="1188" y="600">3:00</text>
+    <text class="body" x="1188" y="624">Cut music. Only the</text>
+    <text class="body" x="1188" y="644">spoken sentence and</text>
+    <text class="body" x="1188" y="664">a distant chair scrape.</text>
+  </g>
+
+  <!-- Row 4 close -->
+  <g>
+    <rect x="56" y="728" width="360" height="100" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="428" y="728" width="360" height="100" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="800" y="728" width="360" height="100" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="1172" y="728" width="372" height="100" fill="#1a1612" stroke="#2e2923"/>
+    <text class="cue" x="72" y="752">4:40 · EXIT</text>
+    <text class="body" x="72" y="776">Elephant leaves. Chair</text>
+    <text class="body" x="72" y="796">is turned to face us.</text>
+    <text class="cue" x="444" y="752">4:40</text>
+    <text class="body" x="444" y="776">Credit block: theorists</text>
+    <text class="body" x="444" y="796">+ AI declaration line.</text>
+    <text class="cue" x="816" y="752">4:40</text>
+    <text class="body" x="816" y="776">Fade to the productive</text>
+    <text class="body" x="816" y="796">void — not house up.</text>
+    <text class="cue" x="1188" y="752">4:40</text>
+    <text class="body" x="1188" y="776">Sixty seconds of scored</text>
+    <text class="body" x="1188" y="796">silence if time allows.</text>
+  </g>
+
+  <text class="note" x="56" y="868">Red outline = intentional collision. Invent your own elephant — or refuse elephants and invent a quieter risk.</text>
+</svg>

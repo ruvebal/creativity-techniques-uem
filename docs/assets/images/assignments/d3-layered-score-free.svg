@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="d3-free-title d3-free-desc">
+  <title id="d3-free-title">Layered score — free format</title>
+  <desc id="d3-free-desc">Vertical time spine with stage sketch, screen frame, light cue strip, and sound ribbon colliding at marked moments for a five-minute creativity score.</desc>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .kicker { font: 500 13px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #b42318; letter-spacing: 0.18em; text-transform: uppercase; }
+      .display { font: 500 40px/1.05 "IBM Plex Serif", Georgia, "Times New Roman", serif; fill: #1a1510; }
+      .label { font: 600 14px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #1a1510; letter-spacing: 0.08em; text-transform: uppercase; }
+      .body { font: 400 15px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #2a241c; }
+      .soft { font: 400 13px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #6b6358; }
+      .time { font: 600 13px/1.2 "IBM Plex Mono", ui-monospace, monospace; fill: #c44536; }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="900" fill="#f3eee4"/>
+
+  <text class="kicker" x="64" y="56">D3 · Free format · time descends</text>
+  <text class="display" x="64" y="108">Sketch the room.</text>
+  <text class="display" x="64" y="158">Score the collision.</text>
+  <text class="soft" x="64" y="192">Columns are optional. Mockups are not. Three moments minimum.</text>
+
+  <!-- Vertical time spine -->
+  <line x1="120" y1="230" x2="120" y2="820" stroke="#1a1510" stroke-width="2"/>
+  <circle cx="120" cy="250" r="8" fill="#c44536"/>
+  <circle cx="120" cy="420" r="8" fill="#287668"/>
+  <circle cx="120" cy="600" r="8" fill="#c44536"/>
+  <circle cx="120" cy="780" r="8" fill="#1a1510"/>
+  <text class="time" x="140" y="255">0:00</text>
+  <text class="time" x="140" y="425">1:40</text>
+  <text class="time" x="140" y="605">3:10</text>
+  <text class="time" x="140" y="785">5:00</text>
+
+  <!-- Moment A: stage sketch -->
+  <g transform="translate(220 220)">
+    <text class="label" x="0" y="0">Stage mockup</text>
+    <rect x="0" y="16" width="420" height="160" fill="#fff" stroke="#1a1510" stroke-width="1.5"/>
+    <!-- naive stage sketch -->
+    <rect x="40" y="50" width="340" height="100" fill="none" stroke="#1a1510" stroke-width="1.2"/>
+    <ellipse cx="250" cy="110" rx="48" ry="28" fill="none" stroke="#c44536" stroke-width="1.8"/>
+    <path d="M230 95 Q250 70 270 95" fill="none" stroke="#c44536" stroke-width="1.5"/>
+    <text class="soft" x="210" y="148">tutu / silhouette</text>
+    <rect x="70" y="120" width="28" height="22" fill="none" stroke="#287668"/>
+    <text class="soft" x="64" y="158">chair wrong-way</text>
+    <text class="body" x="440" y="40">Light: 5% house,</text>
+    <text class="body" x="440" y="62">centre withheld.</text>
+    <text class="body" x="440" y="94">Screen: one word.</text>
+    <text class="body" x="440" y="116">Sound: atrium breath.</text>
+  </g>
+
+  <!-- Moment B: screen + light strip -->
+  <g transform="translate(220 390)">
+    <text class="label" x="0" y="0">Screen + light ribbon</text>
+    <rect x="0" y="16" width="280" height="150" fill="#1a1510"/>
+    <text fill="#f3eee4" font-family="IBM Plex Serif, Georgia, serif" font-size="28" x="140" y="90" text-anchor="middle">hard / soft</text>
+    <text class="soft" x="40" y="140" fill="#c4a574">projection split</text>
+    <!-- light ribbon -->
+    <rect x="300" y="16" width="520" height="36" fill="#fff" stroke="#1a1510"/>
+    <rect x="300" y="16" width="80" height="36" fill="#3a342c"/>
+    <rect x="380" y="16" width="120" height="36" fill="#c44536" opacity="0.55"/>
+    <rect x="500" y="16" width="160" height="36" fill="#e8d5a8"/>
+    <rect x="660" y="16" width="160" height="36" fill="#7aa8c4"/>
+    <text class="soft" x="300" y="72">warm side → snap cool wash (claim)</text>
+    <text class="body" x="300" y="110">Collision: lullaby continues while screen</text>
+    <text class="body" x="300" y="132">refuses comfort — theory as glare.</text>
+  </g>
+
+  <!-- Moment C: sound ribbon + closing claim -->
+  <g transform="translate(220 570)">
+    <text class="label" x="0" y="0">Sound as drawing</text>
+    <path d="M0 50 C80 20, 140 90, 220 45 S360 20, 440 70 S560 100, 680 40 S780 30, 860 55" fill="none" stroke="#287668" stroke-width="2.2"/>
+    <path d="M0 70 C100 100, 180 40, 280 80 S420 110, 520 60 S640 30, 760 90 S840 70, 860 75" fill="none" stroke="#c44536" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <text class="soft" x="0" y="110">solid = lullaby · dashed = heartbeat sub · gap = scored silence</text>
+    <text class="body" x="0" y="148">Closing sentence (spoken): “Creativity is the tutu that</text>
+    <text class="body" x="0" y="170">survives the citation.” — then replace with *your* sentence.</text>
+  </g>
+
+  <!-- Side note card -->
+  <g transform="translate(1120 230)">
+    <rect x="0" y="0" width="400" height="280" fill="#fff" stroke="#1a1510" stroke-width="1.5"/>
+    <text class="label" x="24" y="40">Addendum reminder</text>
+    <text class="body" x="24" y="78">Ideation · who kept the wild image?</text>
+    <text class="body" x="24" y="108">Elaboration · which theorist entered?</text>
+    <text class="body" x="24" y="138">Iteration · what did you kill?</text>
+    <text class="body" x="24" y="168">Restriction · one Munari rule.</text>
+    <text class="body" x="24" y="198">AI · what stayed human?</text>
+    <text class="soft" x="24" y="240">Dream first. The Atrium gets</text>
+    <text class="soft" x="24" y="260">the defence, not the budget.</text>
+  </g>
+
+  <text class="soft" x="64" y="860">Use any layout that a classmate can follow without you in the room. Free format ≠ illegible.</text>
+</svg>

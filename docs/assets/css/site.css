@@ -2544,6 +2544,41 @@ html.dark,
 	}
 }
 
+/* D3 Atrium — layered score plates */
+.atrium-score-plate {
+	margin: 1.75rem 0 2.25rem;
+	border: 1px solid var(--border-light);
+	border-radius: 0.75rem;
+	background: #14110e;
+	box-shadow: 0 16px 36px rgb(26 15 8 / 0.18);
+	overflow: hidden;
+}
+
+.atrium-score-plate__spread {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	background: #14110e;
+}
+
+.atrium-score-plate--day {
+	background: #f3eee4;
+}
+
+.atrium-score-plate--day .atrium-score-plate__spread {
+	background: #f3eee4;
+}
+
+.prose .atrium-score-plate figcaption {
+	padding: 0.7rem 1rem 0.9rem;
+	color: #3d2a1c;
+	font-size: 0.88rem;
+	line-height: 1.45;
+	background: #fff;
+	border-top: 1px solid var(--border-light);
+}
+
 /* D2 Munari — two-column constraint plate */
 .munari-magazine {
 	margin: 1.75rem 0 2.25rem;
