@@ -1,4 +1,4 @@
-generated: '2026-11-29'
+generated: '2026-11-30'
 exercises:
   - id: alternative-uses-task
     title: Alternative Uses Task
@@ -632,6 +632,7 @@ exercises:
         move back to your own brief.
     used_in:
       - /lessons/en/master-lectures/imagination-chekhov-body/
+      - /lessons/en/master-lectures/imagination-chekhov-body/passages/
   - id: imposing-constraints
     title: Imposing Constraints
     technique_id: constraint-writing
@@ -1047,6 +1048,7 @@ exercises:
         back into a concrete change.
     used_in:
       - /lessons/en/master-lectures/imagination-bachelard-matter/
+      - /lessons/en/master-lectures/imagination-bachelard-matter/passages/
   - id: process-trail
     title: Process trail
     technique_id: process-trail
