@@ -207,7 +207,7 @@ Practises Masterclass ideas **2** (defer judgement), **3** (iterate with an exit
 
 ## Workshop
 
-From session 4: Workshop time goes half to D2 Transposition and half to the final event (D3 Atrium). D1 Analysis gets no Workshop time, so prepare your D1 defence on your own.
+From session 4: Workshop time goes half to D2 Transposition and half to D3 (layered score). D1 Analysis gets no Workshop time, so prepare your D1 defence on your own.
 
 **For your next D1 defence:** show one development loop. Your slideshow should name the initial question, show two versions, and explain the decision that ended the loop. A strong defence does not hide the discarded version; it makes the learning legible.
 

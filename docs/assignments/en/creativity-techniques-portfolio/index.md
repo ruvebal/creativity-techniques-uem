@@ -41,7 +41,7 @@ Submit one coherent portfolio notebook containing:
 
 - **A navigation system:** contents page, index, timeline, or visual map.
 - **At least one substantive exercise entry for every Lab time/lesson:** include the prompt or brief, your response, process traces, and a short reflection. If a Lab produces several exercises, choose the strongest representative exercise; additional evidence is welcome but not required.
-- **D1 Analysis, D2 Transposition, and D3 Atrium:** include the final work and the process that led to it. If the work is presented elsewhere, link or cross-reference it clearly.
+- **D1 Analysis, D2 Transposition, and D3 layered score:** include the final work and the process that led to it. If the work is presented elsewhere, link or cross-reference it clearly.
 - **A final synthesis:** 500–800 words or an equivalent designed form explaining how your view of creativity, technique, constraints, and your own working habits changed.
 - **A process inventory:** a final checklist showing that every Lab time has a selected exercise entry.
 - **A materials and authorship note:** identify collaborators, borrowed material, and any generative or assistive tools. See the [AI usage declaration]({{ '/ai-declaration/' | relative_url }}) for detailed guidance. “No AI tools used” is a valid declaration.

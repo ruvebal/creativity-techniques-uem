@@ -131,7 +131,7 @@ LAB_LINE: exercise=1; technique_id=<id> (+ <technique_ids_also>); practises=mast
 
 ## Workshop
 
-<First line states when Workshop runs: "No Workshop in sessions 1–3 …" or "From session 4: Workshop time goes half to D2 Transposition and half to the final event (D3 Atrium). …">
+<First line states when Workshop runs: "No Workshop in sessions 1–3 …" or "From session 4: Workshop time goes half to D2 Transposition and half to D3 (layered score). …">
 
 Intra-rubric: presentation **70% of D1** · deliverable support **20% of D1** · peer debate **10% of D1**.
 

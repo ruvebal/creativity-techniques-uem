@@ -8,7 +8,7 @@ alwaysApply: false
 
 Canonical parallel contract for:
 
-| Course | Repo | Final event theme |
+| Course | Repo | D3 theme |
 | ------ | ---- | ----------------- |
 | **Creativity Techniques (TC)** | `creativity-techniques-uem` | **What is creativity for you?** |
 | **Digital Creativity (DC)** | `digital-creativity-uem` | **Communicate and inspire: What is fashion for you?** |
@@ -25,9 +25,9 @@ Keep this file **substance-aligned** across both repos when amended.
 | ---- | ---------- | -------------- |
 | **Masterclass** | Professor slideshow: ideas + images (accepted Profield media) | Not the graded deliverable clock |
 | **Lab (Portfolio)** | Exercises + debates that **must enter the portfolio** | Not free-time polish |
-| **Workshop** | Protected studio time **from session 4** for **D2 Transposition** and **D3 final event** (≈ half / half) | Not a second lecture; **not** every-session filler; **not** D1 Analysis time |
+| **Workshop** | Protected studio time **from session 4** for **D2 Transposition** and **D3 layered score** (≈ half / half) | Not a second lecture; **not** every-session filler; **not** D1 Analysis time |
 
-Mnemonic: **Lab = leave traces in the portfolio. Workshop (from s4) = Transposition + final event — never D1.**
+Mnemonic: **Lab = leave traces in the portfolio. Workshop (from s4) = Transposition + D3 layered score — never D1.**
 
 **D1 Analysis** is the next graded stake after early lessons, but it is defended in the **Analysis strip** (from session 3). It **does not** receive Workshop session time.
 
@@ -58,7 +58,7 @@ Mnemonic: **Lab = leave traces in the portfolio. Workshop (from s4) = Transposit
          ↓
 [Masterclass] → [Lab · Portfolio]
          ↓
-[Workshop]  ≈ half **D2 Transposition** · ≈ half **D3 final event**  ← geometrical open + outro
+[Workshop]  ≈ half **D2 Transposition** · ≈ half **D3 layered score**  ← geometrical open + outro
 ```
 
 Indicative 120 minutes:
@@ -68,7 +68,7 @@ Indicative 120 minutes:
 | Analysis strip | 0–30 | Modelled analysis (s1–s2) or D1 defences (from s3) | D1 defences |
 | Masterclass | 30–60 | Student deck · Profield images | Same |
 | Lab (Portfolio) | 60–90 / 60–120 | Exercises → portfolio; **session ends here** | Exercises → portfolio |
-| Workshop | — / 90–120 | **Absent** | ≈½ Transposition · ≈½ final event |
+| Workshop | — / 90–120 | **Absent** | ≈½ Transposition · ≈½ D3 layered score |
 
 ---
 
@@ -79,7 +79,7 @@ Indicative 120 minutes:
 | Masterclass idea / look / analyse / concept | Accepted **Profield** media (or course diagram) |
 | **Lab opener** — “Exercises now — they go into your portfolio” | **Geometrical only** (`fractal-pass-track`) |
 | Lab exercise slides (**exactly two** per unit) | Profield or plain text on theme — **each slide must adapt a named in-practice exercise** (`urn:in-practice:exercise:…`) selected for the unit objectives; see `ct-unit-forge.mdc` §0.8 |
-| **Workshop opener** — from session 4 only (“Transposition / final event”) | **Geometrical only** |
+| **Workshop opener** — from session 4 only (“Transposition / D3”) | **Geometrical only** |
 | **Outro / carry-forward** | **Geometrical only** |
 | Masterclass diagram fallback (no pack image) | **Koch triangle** (`generate-koch-triangle.mjs`) — not Sierpinski |
 
@@ -128,13 +128,12 @@ reading, or missing one of {Steimberg-grade transposition claim ·
 Werhane-grade moral stake · Munari-grade method/manifest constraint} as a
 named teaching question when Ahmes cites are still open.
 
-### D3 — Atrium cohort event
+### D3 — Layered score (document)
 
 | | Both |
 | - | ---- |
-| Venue | University **Atrio** — AV, lighting, PA, microphones |
-| Submit | **Tech script** (cues, channels, roles, accessibility) |
-| Live | Performance / defence of the work under the final event theme |
+| Submit | **Layered score** (stage · screen · light · sound) + process addendum — designed package only |
+| Not required | Live staging, public defence, venue AV call |
 | TC theme | **What is creativity for you?** |
 | DC theme | **Communicate and inspire: What is fashion for you?** |
 
@@ -164,7 +163,7 @@ Student How-to-Pass decks and `/evaluation/` pages in **both** repos must name:
 1. Session arc (Masterclass → Lab; Workshop only from session 4)  
 2. Lab ≠ Workshop; D1 never gets Workshop clock; first lessons omit Workshop  
 3. D1–D5 with course forks  
-4. Final event theme  
+4. D3 theme (layered score document; no live staging)  
 5. Geometrical vs Profield background rule (one sentence)  
 6. Official weights unchanged  
 

@@ -277,7 +277,7 @@ Practises Masterclass ideas **4** (role and constraint tools) and **5** (name se
 
 ## Workshop
 
-From session 4: Workshop time goes half to D2 Transposition and half to the final event (D3 Atrium). D1 Analysis gets no Workshop time, so prepare your D1 defence on your own.
+From session 4: Workshop time goes half to D2 Transposition and half to D3 (layered score). D1 Analysis gets no Workshop time, so prepare your D1 defence on your own.
 
 **Reminder — from session 3 you start the session.** Two students open the class with a **15-minute** analysis defence each. Your support is a **slideshow**. Intra-rubric: presentation **70% of D1** · deliverable support **20% of D1** · peer debate **10% of D1**.
 

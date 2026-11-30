@@ -54,7 +54,7 @@ By the end of this unit, you should be able to:
 <figcaption>{% include lesson-figure.html deck="u-5-creativity-technology" slide="analysis-model" %}</figcaption>
 </figure>
 
-Circulation still matters: a file can move from private folder to critique wall to public Atrium. Each move changes who can read your process. This unit connects to the course **critical layer on GenAI authorship (C3)**: disclosure, integrity, and judgment under assistance are part of professional design literacy — not an optional appendix.
+Circulation still matters: a file can move from private folder to critique wall to portfolio hand-in. Each move changes who can read your process. This unit connects to the course **critical layer on GenAI authorship (C3)**: disclosure, integrity, and judgment under assistance are part of professional design literacy — not an optional appendix.
 
 ---
 
@@ -192,7 +192,7 @@ LAB_EXERCISE_SELECTION:
 
 ## Workshop {#workshop}
 
-From session 4: Workshop time goes half to **D2 Transposition** and half to the **D3 Atrium** final event.
+From session 4: Workshop time goes half to **D2 Transposition** and half to **D3** (layered score).
 
 **Task:** draft a **one-page process declaration** for the piece you will show publicly. Include: the brief; which tool stages you used; what you refused; what you re-authored by hand; one open question for the audience.
 

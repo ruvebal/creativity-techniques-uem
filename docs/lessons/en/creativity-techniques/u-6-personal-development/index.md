@@ -183,7 +183,7 @@ LAB_EXERCISE_SELECTION:
 
 ## Workshop {#workshop}
 
-From session 4: half **D2 Transposition**, half **D3 Atrium**.
+From session 4: half **D2 Transposition**, half **D3** (layered score).
 
 **Task:** draft a **six-sentence D1 confidence paragraph**: (1) a block you named, (2) the restart move, (3) one success, (4) one revision, (5) one peer moment, (6) one open question for your defence.
 
@@ -193,7 +193,7 @@ From session 4: half **D2 Transposition**, half **D3 Atrium**.
 
 ## Conclusion
 
-Personal development in this course means **repeatable studio behaviour under briefs** — logs, restarts, and evidence you can show in a defence. Which single habit from U6 will still be true the week after the final Atrium event?
+Personal development in this course means **repeatable studio behaviour under briefs** — logs, restarts, and evidence you can show in a package. Which single habit from U6 will still be true the week after the D3 hand-in?
 
 ---
 

@@ -25,9 +25,9 @@ Create a transposition in a free format and critically examine how it is read in
 
 - **[Open D2 brief and rubric →]({{ '/assignments/en/transposition/' | relative_url }})**
 
-## D3 · Atrium — What is creativity for you?
+## D3 · What is creativity for you?
 
-Compose a five-minute layered score (stage · screen · light · sound) and a process addendum; defend it at the Atrium.
+Compose a five-minute layered score (stage · screen · light · sound) and a process addendum — a designed document, not a live staging.
 
 - **[Open D3 brief and rubric →]({{ '/assignments/en/what-is-creativity-for-you/' | relative_url }})**
 

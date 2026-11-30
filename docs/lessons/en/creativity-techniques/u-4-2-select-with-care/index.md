@@ -138,7 +138,7 @@ Practises contextual observation; selecting one U4.1 idea against a recorded mom
 
 ## Workshop
 
-From session 4, Workshop time is split about half for D2 Transposition and half for the D3 Atrium final event. D1 analysis never receives Workshop time. Carry the selected idea into a private team note and a public Atrium sign. Name the language, medium, and support in each version, then explain what changes as the design circulates and who can challenge the choice.
+From session 4, Workshop time is split about half for D2 Transposition and half for D3 (layered score). D1 analysis never receives Workshop time. Carry the selected idea into a private team note and a shared critique card. Name the language, medium, and support in each version, then explain what changes as the design circulates and who can challenge the choice.
 
 ## Conclusion
 

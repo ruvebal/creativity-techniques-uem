@@ -59,6 +59,6 @@ Full list: [Master Lectures hub]({{ '/lessons/en/master-lectures/' | relative_ur
 
 1. **D1 Analysis** — 15 min defence (talk + Q&A) · [assignment brief]({{ '/assignments/en/creative-process-analysis-presentation/' | relative_url }}) · slideshow support  
 2. **D2 Transposition** — free format · discursive circulation · [assignment brief and rubric]({{ '/assignments/en/transposition/' | relative_url }})
-3. **D3 Atrium** — layered score + live defence · *What is creativity for you?* · [assignment brief and rubric]({{ '/assignments/en/what-is-creativity-for-you/' | relative_url }})  
+3. **D3 Layered score** — stage · screen · light · sound + process addendum · *What is creativity for you?* · [assignment brief and rubric]({{ '/assignments/en/what-is-creativity-for-you/' | relative_url }})  
 4. **D4 Portfolio index** — Lab exercises + D1–D3  
 5. **D5 Exam** — test/questionnaire + self-review of process  

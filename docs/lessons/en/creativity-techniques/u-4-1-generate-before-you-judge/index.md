@@ -122,7 +122,7 @@ Practises generation from visual prompts; building on a teammate’s connection;
 
 ## Workshop
 
-From session 4, Workshop time is split about half for D2 Transposition and half for the D3 Atrium final event. D1 analysis never receives Workshop time. For this lesson, translate one generated idea into a quick representation and label its language, medium, and support; note what changes if it moves from the portfolio board to an Atrium sign.
+From session 4, Workshop time is split about half for D2 Transposition and half for D3 (layered score). D1 analysis never receives Workshop time. For this lesson, translate one generated idea into a quick representation and label its language, medium, and support; note what changes if it moves from the portfolio board to a shared critique surface.
 
 ## Conclusion
 

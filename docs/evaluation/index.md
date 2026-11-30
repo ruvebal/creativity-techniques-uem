@@ -10,7 +10,7 @@ description: 'Assessment weights, five deliverables, and studio evidence bands f
 
 Official weights and pass conditions come from the UEM subject guide (*guía docente*) for the Design degree. Studio choreography and intra-rubrics live in [How to Pass]({{ '/tracks/ct/how-to-pass-this-track/' | relative_url }}) and the parallel session contract. They do not change the official weights; the deliverables map onto them. If the guide published in Campus Virtual differs from this page, the guide wins.
 
-**Final event theme:** *What is creativity for you?*
+**D3 theme:** *What is creativity for you?*
 
 ## Official weights (presencial)
 
@@ -42,7 +42,7 @@ In the extraordinary session (*convocatoria extraordinaria*) the same final mark
 | --- | --- | --- |
 | **D1 Analysis** | 15 min defence · slideshow support · 2 students/session from s3 | Delivery / presentation |
 | **D2 Transposition** | [Free format · creative transposition + critical review]({{ '/assignments/en/transposition/' | relative_url }}) | Delivery / presentation |
-| **D3 Atrium** | [Layered score + process addendum · live defence · *What is creativity for you?*]({{ '/assignments/en/what-is-creativity-for-you/' | relative_url }}) | Delivery / presentation |
+| **D3 Layered score** | [Layered score + process addendum · *What is creativity for you?*]({{ '/assignments/en/what-is-creativity-for-you/' | relative_url }}) | Delivery / presentation |
 | **D4 Portfolio index** | Lab exercises + D1–D3 in one index | Both (process evidence) |
 | **D5 Exam** | Critical demonstration of course understanding + final self-review of portfolio process | Knowledge tests (+ process) |
 
