@@ -63,8 +63,8 @@ The point is **polyphony**: creativity, for you, must be argued in more than one
 </figure>
 
 <figure class="atrium-score-plate atrium-score-plate--day" aria-labelledby="atrium-score-free-caption" markdown="0">
-  <img class="atrium-score-plate__spread" src="{{ '/assets/images/assignments/d3-layered-score-free.svg' | relative_url }}?v=2" width="1600" height="900" alt="Free-format score: time descending as a vertical spine with stage sketch, screen frame, light cue, and sound ribbon colliding at marked moments." loading="lazy" decoding="async" />
-  <figcaption id="atrium-score-free-caption">Free format is allowed: vertical time, sketches, cue ribbons — as long as a reader can follow the five minutes.</figcaption>
+  <img class="atrium-score-plate__spread" src="{{ '/assets/images/assignments/d3-layered-score-free.svg' | relative_url }}?v=3" width="1600" height="900" alt="Free-format score example: vertical time spine with Hold, Collision, Claim, and End moments; each moment names Stage, Screen, Light, and Sound as co-present tracks." loading="lazy" decoding="async" />
+  <figcaption id="atrium-score-free-caption">Free format is allowed: vertical time, sketches, cue ribbons — as long as a reader can follow the five minutes and still name all four tracks at each collision.</figcaption>
 </figure>
 
 ## Your claim must be scholarly *and* personal
@@ -233,7 +233,7 @@ The photocentric habit of the semester — more slides, more glare, more explana
 {% if site.publication.publish_internal_metadata %}
 
 <!-- curriculum-internal:
-D3 Atrium brief forged 2026-11-30; amended after forge/receipts/D3-ATRIUM-COLD-REVIEW.md (F1 triad+circulation; F2 claim-to-source table + Chicago orientation; F3 Svoboda historical assertion removed → poetic invitation; F4 accessibility alternatives + surrealism not graded). SESSION-RHYTHM-AND-DELIVERABLES §D3. Student HTML must not name Ahmes/Athanor/DevIAC. Graphics: d3-layered-score-columns.svg · d3-layered-score-free.svg.
+D3 Atrium brief forged 2026-11-30; amended after forge/receipts/D3-ATRIUM-COLD-REVIEW.md (F1 triad+circulation; F2 claim-to-source table + Chicago orientation; F3 Svoboda historical assertion removed → poetic invitation; F4 accessibility alternatives + surrealism not graded). Free-format graphic revised 2026-11-30 for track semantics (Hold/Collision/Claim/End + Stage·Screen·Light·Sound keys). SESSION-RHYTHM-AND-DELIVERABLES §D3. Student HTML must not name Ahmes/Athanor/DevIAC. Graphics: d3-layered-score-columns.svg · d3-layered-score-free.svg.
 Grounding anchors (professor only): Munari Circle 84c0fd33; Munari 2016 GG pp.16–17; Steimberg d639c32d (evaluator_safe=no section locators); Werhane 96302b7e; Bachelard 747fff7c / 639298bd; Boden c2f1c705. No Svoboda pin — do not reintroduce as settled history without a node.
 -->
 
