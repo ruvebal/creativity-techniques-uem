@@ -55,6 +55,14 @@ These quotations are for **classroom study** under pedagogical citation. They re
 
 </div>
 
+## Who is Michael Chekhov?
+
+Michael Chekhov (Mikhail Aleksandrovich Chekhov, 1891–1955) was a Russian-American actor, director, and teacher — nephew of the playwright Anton Chekhov and a student Konstantin Stanislavski called among his most brilliant. He left the Moscow Art Theatre’s orbit, developed an imagination-led technique (Imaginary Body, Psychological Gesture, Qualities, Atmospheres), taught in Europe and later in the United States, and wrote the craft book we cite here. Film audiences may know him as the analyst in Hitchcock’s *Spellbound* (1945). For this course he is a **source for characterisation through imagination**, not a product-design method.
+
+## The book · *On the Technique of Acting* (1991)
+
+Chekhov drafted his technique for English-speaking students in the early 1940s. The Harper Perennial edition edited by Mel Gordon (1991) restores and organises that material with notes from the Chekhov estate. An abridged sibling volume appeared earlier as *To the Actor* (1953). Page numbers in this addendum follow the **1991 Harper Perennial** printing: Preface (roman), then Arabic body pages. Deck cues stay short; the passages below restore the argumentative unit around each cue.
+
 ## How to use this page
 
 1. Read the passage aloud once without translating it into design language.
@@ -75,7 +83,6 @@ These quotations are for **classroom study** under pedagogical citation. They re
 
 ## 1 · Imagine the body before the movement
 
-
 Deck line: *create an Imaginary Body that is taller and thinner than his own.*
 
 <figure class="quote" id="q-imaginary-body">
@@ -83,8 +90,8 @@ Deck line: *create an Imaginary Body that is taller and thinner than his own.*
 <p>What means can we suggest for truthfully changing our bodies as much as possible? Here again the actor has to appeal to his imagination. Let us say that he has to become, on the stage, taller and thinner than he is in reality. The first step he must take is to imagine, as it were, another body for himself, create an Imaginary Body that is taller and thinner than his own. But he must imagine this within his real, visible body, occupying the same space. He must imagine this Imaginary, or Invisible, Body many times until he gets a clear picture of it.</p>
 </blockquote>
 <figcaption>
-&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 99</a>)
-<br>Quote ID: <code>q-imaginary-body</code></figcaption>
+&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 99</a>) · Quote ID: <code>q-imaginary-body</code>
+</figcaption>
 </figure>
 
 **Idea to hold:** characterisation starts as an imaged second body that shares the real body’s space.
@@ -98,8 +105,8 @@ Deck line: *If the actor lifts up his imaginary long lean arm, he also moves his
 <p>The next step will be a careful process of putting the actor's body into the Imaginary Body, trying to move the physical body so that it will follow the characteristic movements and shape of the Imaginary one. If the actor lifts up his imaginary long lean arm, he also moves his real arm within it. Exercising in this way, the actor will find that the manner in which he moves his real arm begins to convey the impression that it is long and lean. Without yet using any outer means, he will create the impression that he has another arm by his movement alone. Thus the actor acquires other legs, another back, neck, and finally re-creates his whole body, limb by limb.</p>
 </blockquote>
 <figcaption>
-&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 100</a>)
-<br>Quote ID: <code>q-move-inside</code></figcaption>
+&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 100</a>) · Quote ID: <code>q-move-inside</code>
+</figcaption>
 </figure>
 
 **Idea to hold:** the real limb moves *inside* the imagined outline until the quality becomes readable.
@@ -113,8 +120,8 @@ Deck line: *The imaginary Center gives the whole body a harmonious appearance…
 <p>The Imaginary Body can be elaborated on very finely and with many details. To this refinement the actor must add the imaginary Center about which we spoke earlier. The imaginary Center gives the whole body a harmonious appearance because, being in the middle of the chest, it draws the character nearer to the ideal body. But now we shall consider this Center from the point of view of characterization.</p>
 </blockquote>
 <figcaption>
-&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 100</a>)
-<br>Quote ID: <code>q-center</code></figcaption>
+&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 100</a>) · Quote ID: <code>q-center</code>
+</figcaption>
 </figure>
 
 **Idea to hold:** one imagined centre reorganises the silhouette.
@@ -130,8 +137,8 @@ Deck line: *Here the guiding principle can be the Psychological Gesture.*
 <p>The more he becomes acquainted with the play and the character, the more strongly his actor's intuition begins to raise its voice. Innumerable possibilities and individual ways are opened. The question is: Does the intuition flounder aimlessly, although happily, through the vast, motley world of awakened images, or is it led and directed by the actor himself? Here the guiding principle can be the Psychological Gesture.</p>
 </blockquote>
 <figcaption>
-&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 61</a>)
-<br>Quote ID: <code>q-psychological-gesture</code></figcaption>
+&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 61</a>) · Quote ID: <code>q-psychological-gesture</code>
+</figcaption>
 </figure>
 
 **Idea to hold:** when images multiply, a Psychological Gesture can guide rather than scatter the work.
@@ -145,8 +152,8 @@ Deck line: *Feelings cannot be commanded, they can only be coaxed.*
 <p>Feelings cannot be commanded, they can only be coaxed. The means for coaxing up Feelings are Qualities and Sensations. Qualities are immediately accessible to you especially to your movements. You can immediately move your arms and hands with the Quality of tenderness, joy, anger, suspicion, sadness, impatience, etc., even though you do not experience the Feeling of tenderness, joy or anger. After moving with one of these qualities, sooner or later you will observe that you are experiencing the Sensation of tenderness, and very soon this Sensation with call up a true emotion or Feeling of tenderness within you.</p>
 </blockquote>
 <figcaption>
-&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, Preface</a>)
-<br>Quote ID: <code>q-qualities</code></figcaption>
+&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, Preface</a>) · Quote ID: <code>q-qualities</code>
+</figcaption>
 </figure>
 
 **Idea to hold:** quality in movement can coax feeling; the order is quality → sensation → feeling, not command.
@@ -160,8 +167,8 @@ Deck line: *The stage is always filled with Atmospheres…*
 <p>Actors have differing conceptions about theatrical space. Some performers regard the stage as an empty space, occasionally crowded with sets, properties, and people, only to become vacant at other times of the day. For them, everything in the theatre must be visible and audible. Other actors know that this is not so. The stage is always filled with Atmospheres, the source of ineffable moods and waves of feeling that emanate from one's surroundings. The theatre, the concert hall, the circus, each has a specific and forceful Atmosphere that is peculiar to it. And often it is one of these special Atmospheres alone, independent of content or human talent, that attracts spectators to the entertainment.</p>
 </blockquote>
 <figcaption>
-&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 26</a>)
-<br>Quote ID: <code>q-atmosphere</code></figcaption>
+&mdash; (<a href="#ref-chekhov-1991">Chekhov 1991, 26</a>) · Quote ID: <code>q-atmosphere</code>
+</figcaption>
 </figure>
 
 **Idea to hold:** atmosphere is already in the room; form lives inside a mood that labour helps build.
@@ -179,7 +186,7 @@ Deck line: *The stage is always filled with Atmospheres…*
 ## Editorial note. Work in progress. Teaching Innovation Practice
 {: .lesson-editorial-note }
 
-Passages are page-verified against Michael Chekhov, *On the Technique of Acting* (Harper Perennial, 1991). Deck slides keep short cues; this addendum restores full argumentative units for deep reading. Design translations remain course analogies only.
+Passages are page-verified against Michael Chekhov, *On the Technique of Acting* (Harper Perennial, 1991). Deck slides keep short cues; this addendum restores full argumentative units for deep reading. Design translations remain course analogies only. Author note drawn from standard biographical sources (including the English Wikipedia overview of Michael Chekhov) and checked against the cited edition.
 
 ## AI-assisted authorship
 

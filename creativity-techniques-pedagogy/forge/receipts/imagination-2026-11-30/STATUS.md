@@ -98,3 +98,7 @@ Extraction used `semantic-quote` against Ahmes coats `ca10635e`, `747fff7c`, `63
 ### Stable quote IDs + teaching deep links
 
 Each extended quote now carries a stable figure `id` (and a Quote-ID index table on the passages page). Lesson “Full passage →” links target those anchors (fragment **outside** `relative_url`). Deck `citation.passage_href` + `quote_id` wire cover/masterclass slides: the short quote and a **Full passage** cite link jump to the addendum; Chicago `href` stays on the bibliography. Renderer: `scripts/lib/deck-render.mjs` (`passage_href`).
+
+### Figcaption hygiene + author/book intros (2026-11-30 morning)
+
+Fixed leaked `</figcaption></figure>` from jammed `<br>Quote ID…</figcaption>` lines. Captions are one clean attribution line. Both passages pages now open with a short author intro and book intro; the French *Air and Dreams* opening keeps a full classroom English translation beside the source. Forge law: `STUDENT-SLIDESHOW-FORGE.mdc` §4c; studio skills: `media-embed-forger` §1b, `master-lecture-forger` Step 6b.

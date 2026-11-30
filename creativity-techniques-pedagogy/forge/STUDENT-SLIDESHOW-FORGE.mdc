@@ -189,6 +189,18 @@ Five rules override any conflicting habit above and bind every subsequent unit's
     ```
     or `<footer class="quote-ref">— (…)</footer>` (as on exercise datasheets). CSS right-aligns `.quote-ref` / last attribution `p` / `footer`. Do **not** leave the author–year line left-aligned under the extract. Decorative marks **frame the whole block**: open-quote before the first paragraph, close-quote after the latest (the pin). Same rule binds unit forge, special units, master lectures, and D1–D5 briefs.
    *(EX6, 2026-10-05)* The lesson's References list is not hand-written: each work has one canonical Chicago entry in `docs/_data/references.yml` (key `surname-year`, original year, edition used); the lesson lists its keys in front matter (`references: [key, …]`) and renders them with `{% include references.html %}`, which emits the `id="ref-<key>"` anchors. Pin cites use the **printed** page (never the PDF index); EPUBs without a page-list use a chapter/section locator. A work not yet page-verified stays a BIBLIO-GAP in the professor brief and `excellence/research-manifest.yml`.
+4c. **HTML quote figures / passages addenda — figcaption hygiene (2026-11-30).** When a deep-reading page uses `<figure class="quote">`, keep the caption as one clean block:
+    ```html
+    <figure class="quote" id="q-stable-id">
+    <blockquote>
+    <p>Verbatim passage…</p>
+    </blockquote>
+    <figcaption>
+    &mdash; (<a href="#ref-surname-year">Author Year, page</a>) · Quote ID: <code>q-stable-id</code>
+    </figcaption>
+    </figure>
+    ```
+    **Forbidden (shipped defect):** jammed closers such as `<br>Quote ID: <code>…</code></figcaption>` — they leak raw `</figcaption></figure>` into student HTML. No blank lines inside the `<figure>` HTML block. French / non-English sources always get a full classroom English translation in a second quote figure; cite the original. Passages pages open with a short author intro and book intro. Studio skill pointer: `media-embed-forger` §1b · `master-lecture-forger` Step 6b.
 5. **AI-declaration filiation** — authorship footer is Rubén Vega Balbás, PhD (`ruvebal@crea-comm.net`) only. Never append `(ECSIT / UEM)` (see `ct-unit-forge` §4b).
 
 These rules are checked by cold review before a lesson's `status:` may move off `pilot`.
