@@ -1,0 +1,203 @@
+{% assign exam = site.data.exams[page.exam_data] %}
+{% unless exam %}
+<p class="exam-study-notice">Exam data <code>{{ page.exam_data }}</code> not found. Rebuild the training JSON.</p>
+{% else %}
+
+<div class="exam-study-notice">
+	<span class="exam-study-notice__icon" aria-hidden="true">📚</span>
+	<span>This is the <strong>training</strong> version: same shape as the final (theory 3 points, three essays 7 points), different questions. The graded exam runs separately in Canvas.</span>
+</div>
+
+<div class="exam-container"
+	 x-data="examApp()"
+	 x-init="init({ storageKey: '{{ page.exam_storage_key | default: page.exam_data }}', durationMinutes: {{ exam.metadata.duration_minutes | default: 90 }} })"
+	 @keydown.left.window="prevQuestion()"
+	 @keydown.right.window="nextQuestion()"
+	 @keydown.escape.window="handleEscape()">
+
+	<div class="exam-header">
+		<div class="exam-header-inner">
+			<div class="exam-title-row">
+				<h1 class="exam-title">{{ exam.metadata.title }}</h1>
+				<div class="exam-meta">
+					<span class="exam-meta-item" x-text="totalQuestions + ' questions'"></span>
+					<span class="exam-meta-sep">·</span>
+					<span class="exam-meta-item" x-text="totalPoints + ' pts'"></span>
+					<span class="exam-meta-sep" x-show="mode === 'exam'">·</span>
+					<span class="exam-timer" x-show="mode === 'exam'" x-text="timerDisplay"></span>
+					{%- if page.review_deck %}
+					<span class="exam-meta-sep">·</span>
+					<a class="exam-meta-item exam-deck-link" href="{{ page.review_deck | relative_url }}">Review slideshow →</a>
+					{%- endif %}
+				</div>
+			</div>
+
+			<div class="exam-mode-bar" role="group" aria-label="Exam mode">
+				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'study' }" @click="setMode('study')">Study</button>
+				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'exam' }" @click="setMode('exam')">Mock exam</button>
+				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'review' }" @click="setMode('review')" :disabled="mode === 'exam' && !submitted" :title="mode === 'exam' && !submitted ? 'Available after you submit the mock exam' : 'See every correct answer and its feedback'">Review</button>
+			</div>
+
+			<div class="exam-progress-bar" role="progressbar"
+				 :aria-valuenow="answeredCount" :aria-valuemin="0" :aria-valuemax="totalQuestions"
+				 :aria-label="'Progress: ' + answeredCount + ' of ' + totalQuestions">
+				<div class="exam-progress-track">
+					<div class="exam-progress-fill" :style="'width:' + progressPercent + '%'"></div>
+				</div>
+				<span class="exam-progress-label" x-text="answeredCount + '/' + totalQuestions"></span>
+			</div>
+
+			<div class="exam-dots" role="tablist" aria-label="Question navigation">
+				<template x-for="(q, idx) in questions" :key="q.id">
+					<button type="button" class="exam-dot"
+							:class="{
+								'current': idx === currentIndex,
+								'answered': isAnswered(q.id),
+								'correct': mode === 'review' && isCorrect(q.id),
+								'incorrect': mode === 'review' && isAnswered(q.id) && !isCorrect(q.id) && q.type !== 'essay'
+							}"
+							:aria-label="'Question ' + (idx + 1)"
+							:aria-selected="idx === currentIndex"
+							role="tab"
+							@click="goTo(idx)"></button>
+				</template>
+			</div>
+		</div>
+	</div>
+
+	<div class="exam-slides-viewport">
+		<div class="exam-slides" :style="'transform: translateX(-' + (currentIndex * 100) + '%)'">
+			{% for q in exam.questions %}
+			<section class="exam-slide"
+					 role="group"
+					 aria-labelledby="q{{ q.id }}-title"
+					 id="slide-{{ q.id }}"
+					 data-q-id="{{ q.id }}"
+					 data-q-type="{{ q.type }}"
+					 data-q-points="{{ q.points }}">
+				<div class="exam-card">
+					<div class="exam-q-header">
+						<span class="exam-q-number" id="q{{ q.id }}-title">
+							Q<span x-text="getDisplayIndex('{{ q.id }}')"></span>
+							/ <span x-text="totalQuestions"></span>
+						</span>
+						<span class="exam-q-category">{{ q.category_label | default: q.category }}</span>
+						<span class="exam-q-type">{{ q.type }}</span>
+						<span class="exam-q-points">{{ q.points }} pts</span>
+					</div>
+
+					<div class="exam-q-stem">{{ q.question | raw }}</div>
+
+					{% if q.type == 'multichoice' or q.type == 'truefalse' %}
+					<div class="exam-answers" role="radiogroup" aria-label="Options">
+						{% for a in q.answers %}
+						<button type="button" class="exam-answer-btn"
+								data-fraction="{{ a.fraction }}"
+								:class="{
+									'selected': answers['{{ q.id }}'] === {{ forloop.index0 }},
+									'correct-answer': (mode === 'study' && answers['{{ q.id }}'] === {{ forloop.index0 }} && {{ a.fraction }} > 0) || (mode === 'review' && {{ a.fraction }} > 0),
+									'incorrect-answer': (mode === 'study' && answers['{{ q.id }}'] === {{ forloop.index0 }} && {{ a.fraction }} === 0) || (mode === 'review' && answers['{{ q.id }}'] === {{ forloop.index0 }} && {{ a.fraction }} === 0)
+								}"
+								:disabled="mode === 'review' || (mode === 'study' && answers['{{ q.id }}'] !== undefined && answers['{{ q.id }}'] !== null)"
+								role="radio"
+								:aria-checked="answers['{{ q.id }}'] === {{ forloop.index0 }}"
+								@click="selectAnswer('{{ q.id }}', {{ forloop.index0 }})">
+							<span class="exam-answer-marker">{% if q.type == 'truefalse' %}{% if forloop.index0 == 0 %}T{% else %}F{% endif %}{% else %}{{ "ABCD" | slice: forloop.index0, 1 }}{% endif %}</span>
+							<span class="exam-answer-text">{{ a.text | raw }}</span>
+						</button>
+						<div class="exam-feedback"
+							 x-show="(mode === 'study' && answers['{{ q.id }}'] === {{ forloop.index0 }}) || (mode === 'review' && (answers['{{ q.id }}'] === {{ forloop.index0 }} || {{ a.fraction }} > 0))"
+							 x-cloak>
+							<span class="exam-feedback-icon" x-text="{{ a.fraction }} > 0 ? '✓' : '✗'"></span>
+							<span class="exam-feedback-text">{{ a.feedback | raw }}</span>
+						</div>
+						{% endfor %}
+					</div>
+					{% endif %}
+
+					{% if q.type == 'matching' %}
+					<div class="exam-matching" data-matching-id="{{ q.id }}">
+						{% for sq in q.subquestions %}
+						<label class="exam-match-row">
+							<span class="exam-match-premise">{{ sq.premise | raw }}</span>
+							<select class="exam-match-select"
+									data-correct="{{ sq.answer | escape }}"
+									:disabled="mode === 'review' || (mode === 'study' && matchingLocked['{{ q.id }}'])"
+									@change="selectMatching('{{ q.id }}', {{ forloop.index0 }}, $event.target.value)">
+								<option value="">— choose —</option>
+								{% for opt in q.answer_pool %}
+								<option value="{{ opt | escape }}">{{ opt }}</option>
+								{% endfor %}
+							</select>
+						</label>
+						{% endfor %}
+						<button type="button" class="exam-check-btn"
+								x-show="mode === 'study' && !matchingLocked['{{ q.id }}']"
+								@click="lockMatching('{{ q.id }}')">Check matches</button>
+						<div class="exam-feedback" x-show="mode === 'study' && matchingLocked['{{ q.id }}'] || mode === 'review'" x-cloak>
+							<span class="exam-feedback-icon" x-text="isCorrect('{{ q.id }}') ? '✓' : '✗'"></span>
+							<span class="exam-feedback-text" x-text="isCorrect('{{ q.id }}') ? 'All matches correct.' : 'Check the matches against the lesson linked below.'"></span>
+						</div>
+					</div>
+					{% endif %}
+
+					{% if q.type == 'essay' %}
+					<div class="exam-essay">
+						<label class="exam-essay-label" for="essay-{{ q.id }}">Your practice draft (not submitted anywhere)</label>
+						<textarea id="essay-{{ q.id }}" class="exam-essay-input" rows="{{ q.response_lines | default: 12 }}"
+							:disabled="mode === 'review'"
+							@input="setEssay('{{ q.id }}', $event.target.value)"
+							placeholder="Write your practice answer here…"></textarea>
+						<button type="button" class="exam-check-btn"
+								x-show="mode === 'study' && !essayRevealed['{{ q.id }}']"
+								@click="revealEssay('{{ q.id }}')">Show guidance</button>
+					</div>
+					{% endif %}
+
+					{% if q.generalfeedback %}
+					<div class="exam-resources"
+						 x-show="(mode === 'study' && (answers['{{ q.id }}'] !== undefined && answers['{{ q.id }}'] !== null || matchingLocked['{{ q.id }}'] || essayRevealed['{{ q.id }}'])) || mode === 'review'"
+						 x-cloak>
+						<div class="exam-resources-label">Resources</div>
+						<div class="exam-resources-body">{{ q.generalfeedback | raw }}</div>
+					</div>
+					{% elsif q.lesson_ref %}
+					<div class="exam-resources"
+						 x-show="(mode === 'study' && (answers['{{ q.id }}'] !== undefined && answers['{{ q.id }}'] !== null || matchingLocked['{{ q.id }}'] || essayRevealed['{{ q.id }}'])) || mode === 'review'"
+						 x-cloak>
+						<div class="exam-resources-label">Lesson</div>
+						<p><a href="{{ q.lesson_ref }}" target="_blank" rel="noopener noreferrer">{{ q.lesson_label | default: q.lesson_ref }}</a></p>
+					</div>
+					{% endif %}
+				</div>
+			</section>
+			{% endfor %}
+		</div>
+	</div>
+
+	<div class="exam-nav">
+		<button type="button" class="exam-nav-btn" @click="prevQuestion()" :disabled="currentIndex === 0">
+			<span aria-hidden="true">←</span> Previous
+		</button>
+		<div class="exam-nav-center">
+			<button type="button" class="exam-submit-btn"
+					x-show="mode === 'exam' && !submitted"
+					@click="submitExam()"
+					:disabled="answeredCount < totalQuestions">Submit mock exam</button>
+			<div class="exam-score" x-show="submitted">
+				<span class="exam-score-label">Auto score:</span>
+				<span class="exam-score-value" x-text="score + '/' + scorablePoints + ' pts'"></span>
+				<span class="exam-score-pct" x-text="'(' + scorePct + '%)'"></span>
+			</div>
+			<button type="button" class="exam-reset-btn" @click="resetExam()" aria-label="Reset">↺ Reset</button>
+		</div>
+		<button type="button" class="exam-nav-btn" @click="nextQuestion()" :disabled="currentIndex >= totalQuestions - 1">
+			Next <span aria-hidden="true">→</span>
+		</button>
+	</div>
+
+	<div class="exam-keyboard-hint">
+		<kbd>←</kbd><kbd>→</kbd> navigate · <kbd>A</kbd>–<kbd>D</kbd> / <kbd>T</kbd><kbd>F</kbd> answer
+	</div>
+</div>
+{% endunless %}

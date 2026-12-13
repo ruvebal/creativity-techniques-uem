@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "title": "Creativity Techniques — training exam (2026-27)",
+    "course": "Creativity Techniques",
+    "duration_minutes": 90,
+    "total_points": 10,
+    "language": "en",
+    "date_created": "2026-12-13",
+    "author": "Rubén Vega Balbás, PhD",
+    "question_count": 15,
+    "published_as": "interactive-training",
+    "scoring_note": "Theory 3 pts (12 MC × 0.25) · Essays 7 pts (3 + 2 + 2)"
+  },
+  "categories": [
+    {
+      "id": "theory",
+      "name": "Theory (3 points)",
+      "description": "12 practice multiple-choice questions, 0.25 each (from the public practice set)"
+    },
+    {
+      "id": "essays",
+      "name": "Reflective essays (7 points)",
+      "description": "Learning, AI use, critical feedback"
+    }
+  ],
+  "questions": [
+    {
+      "id": "U1-13",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U1-13 · u-1-introduction-creativity",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>What does Chen's remark about the paper clip warn about?</p>",
+      "answers": [
+        {
+          "text": "A paper clip is the wrong object for an alternative-uses test.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Divergent thinking cannot be trained.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Talent in music predicts talent in design.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Divergent thinking with a paper clip may tell us little about a person's talent in another field, such as music.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass idea 3 (A test score is not the whole designer)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-1-introduction-creativity/\">U1 · Introduction to Creativity and Its Importance</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-1-introduction-creativity/",
+      "lesson_label": "U1 · Introduction to Creativity and Its Importance"
+    },
+    {
+      "id": "U1-01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U1-01 · u-1-introduction-creativity",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Most definitions of creativity ask for two things at once. Which two?</p>",
+      "answers": [
+        {
+          "text": "Something new (novelty) and something that matters (value, meaningfulness).",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Speed and a large quantity of ideas.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Natural talent and sudden inspiration.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Technical polish and a famous author.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass, opening definition</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-1-introduction-creativity/\">U1 · Introduction to Creativity and Its Importance</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-1-introduction-creativity/",
+      "lesson_label": "U1 · Introduction to Creativity and Its Importance"
+    },
+    {
+      "id": "U1-17",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U1-17 · u-1-introduction-creativity",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Buchanan, following Rittel, says something about every formulation of a wicked problem. What?</p>",
+      "answers": [
+        {
+          "text": "It has one definitive formulation that every experienced designer in the field would write the same way.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It can be solved by testing alone, with no need to state the problem again.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It should be left untouched until a finished solution already exists.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It corresponds to the formulation of a solution — how you state the problem already points to an answer.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass idea 4 (Name the unclear problem first)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-1-introduction-creativity/\">U1 · Introduction to Creativity and Its Importance</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-1-introduction-creativity/",
+      "lesson_label": "U1 · Introduction to Creativity and Its Importance"
+    },
+    {
+      "id": "U2-16",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U2-16 · u-2-idea-generation-selection",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>What did one line of studies find about \"what if?\" (counterfactual) thinking?</p>",
+      "answers": [
+        {
+          "text": "It always improved the generation of brand-new ideas from a blank page.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It had no measurable effect on either linking ideas or generating new ones.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It hurt the linking of given ideas but helped the generation of new ones.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It helped people link given ideas but hurt the generation of new ones.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass idea 4 (Role and constraint tools)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-2-idea-generation-selection/\">U2 · Idea Generation and Selection Techniques</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-2-idea-generation-selection/",
+      "lesson_label": "U2 · Idea Generation and Selection Techniques"
+    },
+    {
+      "id": "U2-04",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U2-04 · u-2-idea-generation-selection",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>In the small laboratory study cited in idea 1, which kind of meditation helped people on a divergent-thinking task?</p>",
+      "answers": [
+        {
+          "text": "Open-monitoring meditation (noticing whatever comes, without fixing on one thing).",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Focused-attention meditation, which keeps attention fixed on one chosen object.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Walking meditation practised outdoors for the whole of the session.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "No meditation at all, only a rest of the same length before the task.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass idea 1 (Generate, then select)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-2-idea-generation-selection/\">U2 · Idea Generation and Selection Techniques</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-2-idea-generation-selection/",
+      "lesson_label": "U2 · Idea Generation and Selection Techniques"
+    },
+    {
+      "id": "U3-10",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U3-10 · u-3-development-solutions",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Complete Cross: \"Sketching enables exploration of the problem space and the solution space to …\"</p>",
+      "answers": [
+        {
+          "text": "Remain separate.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Be skipped.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Proceed together.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Be replaced by words.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass idea 4 (Sketch to think)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-3-development-solutions/\">U3 · Development Techniques and Solutions</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-3-development-solutions/",
+      "lesson_label": "U3 · Development Techniques and Solutions"
+    },
+    {
+      "id": "U3-15",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U3-15 · u-3-development-solutions",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>In Schön's account of design as a conversation, what does the situation do?</p>",
+      "answers": [
+        {
+          "text": "It stays fixed while the designer acts.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It chooses the solution for the designer.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It is set aside until the end of the project.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "It \"talks back\", and the designer responds; in a good process of design this conversation is reflective.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass idea 6 (Reflect at checkpoints)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-3-development-solutions/\">U3 · Development Techniques and Solutions</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-3-development-solutions/",
+      "lesson_label": "U3 · Development Techniques and Solutions"
+    },
+    {
+      "id": "U4-N03",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U4-N03 · u-4-workplace-application",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Why does U4.2 describe a route as \"a sequence of decisions\" for the design team?</p>",
+      "answers": [
+        {
+          "text": "Because each step of the route is chosen by the design team in advance.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Because a route has to be approved in a fixed order before it is built.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Because the visitor follows the signs without making any choice.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Because the visitor must choose where to look, which sign to trust and what to do next.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: U4.2 Masterclass idea 1 (Follow the process from the visitor's side)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-4-workplace-application/\">U4 · Applying creativity techniques in the workplace</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-4-workplace-application/",
+      "lesson_label": "U4 · Applying creativity techniques in the workplace"
+    },
+    {
+      "id": "U4-11",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U4-11 · u-4-workplace-application",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Which three things should the U4.1 portfolio trace show?</p>",
+      "answers": [
+        {
+          "text": "The prompt, the first connections, and the changes made in conversation.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Only the winning concept, polished for the pitch.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "The vote count for each idea and the name of the winner.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "The final design and a photograph of where it will go.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: U4.1 Masterclass idea 3 (Save the path, not just the favourite)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-4-workplace-application/\">U4 · Applying creativity techniques in the workplace</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-4-workplace-application/",
+      "lesson_label": "U4 · Applying creativity techniques in the workplace"
+    },
+    {
+      "id": "U4-06",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U4-06 · u-4-workplace-application",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>In what order does the Ask a Crab blueprint, as U4.1 describes it, run?</p>",
+      "answers": [
+        {
+          "text": "Bring in unrelated pictures, write and build on connections, then collect and evaluate them.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Evaluate the brief first, then choose pictures that illustrate the best idea.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Vote on the pictures, then write one finished idea per person.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Collect existing solutions, then find a picture to match each one.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: U4.1 Masterclass idea 1 (A deadline does not have to judge every minute)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-4-workplace-application/\">U4 · Applying creativity techniques in the workplace</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-4-workplace-application/",
+      "lesson_label": "U4 · Applying creativity techniques in the workplace"
+    },
+    {
+      "id": "U5-N02",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U5-N02 · u-5-creativity-technology",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>According to Knapp and colleagues, what do you need from a prototype instead of a fully functional product?</p>",
+      "answers": [
+        {
+          "text": "A working version with every feature that customers asked for.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A written description that customers can read and comment on.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A polished render that is ready to be sent to the printer.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A real-looking facade to which customers can react.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: Lab Exercise 1, Source line (exercise page)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-5-creativity-technology/\">U5 · Creativity and Technology</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-5-creativity-technology/",
+      "lesson_label": "U5 · Creativity and Technology"
+    },
+    {
+      "id": "U6-N01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "U6-N01 · u-6-personal-development",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>In Schon's account of a good design process, what does the designer do in answer to the situation's back-talk?</p>",
+      "answers": [
+        {
+          "text": "Waits until the work is finished, and only then reflects on the whole result at once.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Ignores the surprise and keeps strictly to the plan that was made before starting.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Hands the problem back to the client, who judges whether the design should continue.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Reflects-in-action on the construction of the problem, the strategies of action or the model of the phenomena.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: Lab Exercise 1, Source line (exercise page)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-6-personal-development/\">U6.2 · Creativity and Personal Development</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-6-personal-development/",
+      "lesson_label": "U6.2 · Creativity and Personal Development"
+    },
+    {
+      "id": "E1",
+      "category": "essays",
+      "type": "essay",
+      "name": "What you learned",
+      "points": 3,
+      "response_lines": 10,
+      "question": "<p><strong>What you learned (3 points).</strong> Choose <strong>two ideas from different units</strong> of Creativity Techniques that changed how you work. For each one: name the idea and the lesson or author it comes from; describe one specific moment in your own coursework (an exercise, a deliverable, a decision) where you used it; and say what you would now do differently because of it.</p>",
+      "generalfeedback": "<p>Guidance: name each idea and the lesson or author it comes from, then point to one moment in your own coursework where you used it. Generic summaries of the lessons score low.</p>"
+    },
+    {
+      "id": "E2",
+      "category": "essays",
+      "type": "essay",
+      "name": "How you used AI, and how to use it better",
+      "points": 2,
+      "response_lines": 8,
+      "question": "<p><strong>How you used AI (2 points).</strong> Describe how you used, or deliberately did not use, AI tools in this course. Give <strong>one concrete example where AI helped</strong> your work and <strong>one where it misled you or took over a decision that should have been yours</strong>. Then explain how you would use it better next time, and which part of the work must stay yours. Use the course's own idea of where a tool belongs in the creative process (for example, generating variation early while you keep framing, judgment and authorship).</p>",
+      "generalfeedback": "<p>Guidance: give two concrete examples from your own work (one where AI helped, one where it misled you or took over a decision), then say what you would change and what must stay yours. Using AI a lot, a little or not at all is not what is graded: the quality of your reflection is.</p>"
+    },
+    {
+      "id": "E3",
+      "category": "essays",
+      "type": "essay",
+      "name": "Critical feedback to improve the subject",
+      "points": 2,
+      "response_lines": 8,
+      "question": "<p><strong>Critical feedback to the professor (2 points).</strong> Help improve this subject for next year. Name <strong>one thing that worked</strong> and <strong>one that did not</strong> (a unit, exercise, tool, pace, assessment or the way the course was taught), and propose <strong>one concrete change</strong>. Justify each point with your own experience in the course. Honest criticism is expected and is not penalised.</p>",
+      "generalfeedback": "<p>Guidance: be specific (name the unit, exercise, tool or practice) and justify each point from your own experience. Honest criticism is expected and is never penalised.</p>"
+    }
+  ]
+}
