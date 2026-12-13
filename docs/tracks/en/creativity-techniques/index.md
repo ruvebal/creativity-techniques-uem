@@ -16,6 +16,8 @@ description: 'S1 · 6 ECTS · Year 3 · 2026–27 — idea generation, selection
 
 **[How to Pass Creativity Techniques]({{ '/tracks/ct/how-to-pass-this-track/' | relative_url }})**
 
+**End-of-course review:** **[Review: the main ideas]({{ '/tracks/ct/review-main-ideas/' | relative_url }})** — one slideshow through U1–U6 and the master lectures, with page-pinned references.
+
 Class-ready Lab datasheets: **[Exercises]({{ '/exercises/en/' | relative_url }})**.
 
 Dates and submission channels are published in Campus Virtual, not on this page.
