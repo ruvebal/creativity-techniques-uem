@@ -1,10 +1,10 @@
-/* Review decks ("Review: the main ideas"). Layered on pass-track-deck.css.
+/* Review decks ("Review: the main ideas"). Layered on pass-track-deck.css; slides use the lesson-deck layout (student-media-deck).
    Semantic colour key (same in every review deck):
    concept  ● cyan    — the idea to learn
    practice ■ green   — what you make or do (deliverable, exercise)
    critical ◆ rose    — the critical question (whose, what is hidden, limits)
    evidence · amber   — a pinned citation (Author Year, page) */
-.reveal .pass-track-slide-copy {
+.reveal .rv-copy {
   --rv-concept: #67e8f9;
   --rv-practice: #86efac;
   --rv-critical: #f9a8d4;
@@ -13,20 +13,20 @@
 }
 
 /* Rhythm: tight lines inside one item, clear air between items and paragraphs. */
-.reveal .pass-track-slide-copy h2 { margin: 0 0 0.7em; line-height: 1.12; }
-.reveal .pass-track-slide-copy p { margin: 0 0 1.05em; line-height: 1.38; }
-.reveal .pass-track-slide-copy ul,
-.reveal .pass-track-slide-copy ol { margin: 0.9em 0 0; padding: 0; list-style: none; }
-.reveal .pass-track-slide-copy li {
+.reveal .rv-copy h2 { margin: 0 0 0.7em; line-height: 1.12; }
+.reveal .rv-copy p { margin: 0 0 1.05em; line-height: 1.38; }
+.reveal .rv-copy ul,
+.reveal .rv-copy ol { margin: 0.9em 0 0; padding: 0; list-style: none; }
+.reveal .rv-copy li {
   position: relative;
   margin: 0 0 0.95em;
   padding-left: 1.45em;
   line-height: 1.26;
 }
-.reveal .pass-track-slide-copy li:last-child { margin-bottom: 0; }
-.reveal .pass-track-slide-copy ol { counter-reset: rv; }
-.reveal .pass-track-slide-copy ol > li { counter-increment: rv; padding-left: 1.9em; }
-.reveal .pass-track-slide-copy ol > li::before {
+.reveal .rv-copy li:last-child { margin-bottom: 0; }
+.reveal .rv-copy ol { counter-reset: rv; }
+.reveal .rv-copy ol > li { counter-increment: rv; padding-left: 1.9em; }
+.reveal .rv-copy ol > li::before {
   content: counter(rv);
   position: absolute; left: 0; top: 0.04em;
   min-width: 1.35em; height: 1.35em; border-radius: 50%;
@@ -36,69 +36,59 @@
 }
 
 /* Bullets differ by kind. */
-.reveal .pass-track-slide-copy ul > li::before {
+.reveal .rv-copy ul > li::before {
   content: ""; position: absolute; left: 0.1em; top: 0.5em;
   width: 0.55em; height: 0.55em; background: var(--rv-concept); border-radius: 50%;
 }
-.reveal .pass-track-slide-copy ul > li.rv-practice::before { background: var(--rv-practice); border-radius: 0.12em; }
-.reveal .pass-track-slide-copy ul > li.rv-critical::before { background: var(--rv-critical); border-radius: 0.06em; transform: rotate(45deg) scale(0.92); }
+.reveal .rv-copy ul > li.rv-practice::before { background: var(--rv-practice); border-radius: 0.12em; }
+.reveal .rv-copy ul > li.rv-critical::before { background: var(--rv-critical); border-radius: 0.06em; transform: rotate(45deg) scale(0.92); }
 
 /* Semantic colour for the lead words and citations. */
-.reveal .pass-track-slide-copy li > strong:first-child,
-.reveal .pass-track-slide-copy li.rv-concept > strong:first-child { color: var(--rv-concept); }
-.reveal .pass-track-slide-copy li.rv-practice > strong:first-child { color: var(--rv-practice); }
-.reveal .pass-track-slide-copy li.rv-critical > strong:first-child { color: var(--rv-critical); }
-.reveal .pass-track-slide-copy .rv-cite { color: var(--rv-evidence); white-space: nowrap; font-size: 0.9em; }
-.reveal .pass-track-slide-copy .rv-claim {
+.reveal .rv-copy li > strong:first-child,
+.reveal .rv-copy li.rv-concept > strong:first-child { color: var(--rv-concept); }
+.reveal .rv-copy li.rv-practice > strong:first-child { color: var(--rv-practice); }
+.reveal .rv-copy li.rv-critical > strong:first-child { color: var(--rv-critical); }
+.reveal .rv-copy .rv-cite { color: var(--rv-evidence); white-space: nowrap; font-size: 0.9em; }
+.reveal .rv-copy .rv-claim {
   margin: 0 0 1.1em; padding: 0.15em 0 0.15em 0.8em;
   border-left: 0.2em solid var(--rv-concept); color: #fff; font-weight: 600; line-height: 1.3;
 }
-.reveal .pass-track-slide-copy .rv-claim strong { font-weight: 600; }
-.reveal .pass-track-slide-copy blockquote {
+.reveal .rv-copy .rv-claim strong { font-weight: 600; }
+.reveal .rv-copy blockquote {
   margin: 0 0 1em; padding: 0 0 0 0.8em; width: auto; box-shadow: none; background: none;
   border-left: 0.2em solid var(--rv-evidence); font-style: italic; line-height: 1.3;
 }
-.reveal .pass-track-slide-copy table th { color: var(--rv-concept); text-align: left; font-weight: 600; }
+.reveal .rv-copy table th { color: var(--rv-concept); text-align: left; font-weight: 600; }
 
 /* Colour key (legend). */
-.reveal .pass-track-slide-copy .rv-key { margin: 0.6em 0 1.2em; }
-.reveal .pass-track-slide-copy ol > li > strong:first-child { color: var(--rv-concept); }
-.reveal .pass-track-slide-copy ul > li.rv-evidence::before { background: transparent; border: 0.12em solid var(--rv-evidence); border-radius: 50%; box-sizing: border-box; }
+.reveal .rv-copy .rv-key { margin: 0.6em 0 1.2em; }
+.reveal .rv-copy ol > li > strong:first-child { color: var(--rv-concept); }
+.reveal .rv-copy ul > li.rv-evidence::before { background: transparent; border: 0.12em solid var(--rv-evidence); border-radius: 50%; box-sizing: border-box; }
 
-/* Visual metaphor as the slide background; its credit stays visible bottom-right. */
-.reveal .pass-track-slide-copy .rv-credit { display: none; }
-.reveal .slides section > .rv-credit {
-  position: absolute; right: 0.9rem; bottom: 0.8rem; z-index: 5; max-width: 22rem;
-  padding: 0.4rem 0.6rem; border-radius: 0.5rem; text-align: right;
-  background: rgb(11 18 32 / 0.74); color: rgb(255 255 255 / 0.9);
-  font-size: 0.62rem; line-height: 1.35; backdrop-filter: blur(8px);
-}
-.rv-credit a { color: inherit; }
-.rv-credit .slide-caption__title { font-weight: 700; }
-.rv-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-body.rv-image-slide .pass-track-art__caption { display: none; }
-.reveal .slides section.rv-has-bg { background: rgb(var(--card) / 0.82); }
 
-/* Hide-the-text toggle: show the semantic background in full. */
-.rv-toggle {
-  position: fixed; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 60;
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.65rem 1.25rem; border-radius: 999px; cursor: pointer;
-  border: 2px solid #fff; background: #67e8f9; color: #0b1220;
-  font: 700 1rem/1 system-ui, sans-serif; box-shadow: 0 0.4rem 1.4rem rgb(0 0 0 / 0.5);
-  animation: rv-pulse 1.6s ease-out 3;
+/* Card in the lesson-deck layout: same width and glass panel as the unit decks, taller for review lists. */
+.student-media-deck.review-deck .student-media-slide.rv-card {
+  max-width: min(46rem, 66%);
+  max-height: min(88dvh, 40rem);
 }
-.rv-toggle .rv-toggle__icon { font-size: 1.15em; line-height: 1; }
-.rv-toggle kbd { font: inherit; font-size: 0.78em; padding: 0.1em 0.45em; border-radius: 0.3em; background: rgb(11 18 32 / 0.14); }
-@keyframes rv-pulse { 0% { box-shadow: 0 0 0 0 rgb(103 232 249 / 0.85), 0 0.4rem 1.4rem rgb(0 0 0 / 0.5); } 100% { box-shadow: 0 0 0 1.1rem rgb(103 232 249 / 0), 0 0.4rem 1.4rem rgb(0 0 0 / 0.5); } }
-.rv-toggle:hover, .rv-toggle:focus-visible { background: #fff; outline: 3px solid #67e8f9; outline-offset: 2px; }
-.reveal .slides section, .reveal .pass-track-slide-copy { transition: opacity 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease; }
-body.rv-bg-only .reveal .slides section {
-  background: transparent !important; border-color: transparent !important; box-shadow: none !important;
+.rv-copy { font-size: clamp(0.82rem, 1.45vw, 1.05rem); }
+.rv-copy h1 { font-size: 1.6em; line-height: 1.12; margin: 0 0 0.5em; }
+.rv-copy h2 { font-size: 1.32em; font-weight: 700; }
+.rv-copy p, .rv-copy li { font-size: 1em; }
+.rv-copy table { font-size: 0.9em; }
+
+/* Hide-card button: same control as the unit decks, made unmissable. */
+.student-media-deck.review-deck .student-media-controls button {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.55rem 1rem; border: 2px solid #fff; background: #67e8f9; color: #0b1220;
+  font: 700 0.95rem/1 system-ui, sans-serif;
 }
-body.rv-bg-only .reveal .pass-track-slide-copy { opacity: 0; visibility: hidden; pointer-events: none; }
-@media (prefers-reduced-motion: reduce) {
-  .rv-toggle { animation: none; }
-  .reveal .slides section, .reveal .pass-track-slide-copy { transition: none; }
-}
-@media print { .rv-toggle { display: none; } }
+.student-media-deck.review-deck .student-media-controls button::after { content: "Hide / show text"; }
+.student-media-deck.review-deck .student-media-controls button:hover,
+.student-media-deck.review-deck .student-media-controls button:focus-visible { background: #fff; outline: 3px solid #67e8f9; }
+.student-media-deck.review-deck .slide-caption__title { font-weight: 700; }
+
+/* Review cards are always one column, whatever data-layout says (the split layout would pin the title left). */
+.student-media-deck.review-deck .student-media-slide.rv-card { display: block; }
+.student-media-deck.review-deck .student-media-slide.rv-card > * { grid-column: auto; grid-row: auto; }
+.student-media-deck.review-deck .student-media-slide.rv-card > .student-media-slide__unit { margin: 0 0 0.55em; }
