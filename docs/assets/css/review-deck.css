@@ -11,7 +11,6 @@
   --rv-evidence: #fcd34d;
   position: relative;
 }
-.reveal .pass-track-slide-copy:has(.rv-fig) { max-width: 70%; margin-right: auto; }
 
 /* Rhythm: tight lines inside one item, clear air between items and paragraphs. */
 .reveal .pass-track-slide-copy h2 { margin: 0 0 0.7em; line-height: 1.12; }
@@ -66,32 +65,40 @@
 .reveal .pass-track-slide-copy ol > li > strong:first-child { color: var(--rv-concept); }
 .reveal .pass-track-slide-copy ul > li.rv-evidence::before { background: transparent; border: 0.12em solid var(--rv-evidence); border-radius: 50%; box-sizing: border-box; }
 
-/* Visual metaphor image, to the right of the copy. */
-.rv-fig {
-  position: absolute; top: 0.1em; left: calc(100% + 1.4em); width: 38%; margin: 0;
-  font-size: 0.62em; line-height: 1.3;
+/* Visual metaphor as the slide background; its credit stays visible bottom-right. */
+.reveal .pass-track-slide-copy .rv-credit { display: none; }
+.reveal .slides section > .rv-credit {
+  position: absolute; right: 0.9rem; bottom: 0.8rem; z-index: 5; max-width: 22rem;
+  padding: 0.4rem 0.6rem; border-radius: 0.5rem; text-align: right;
+  background: rgb(11 18 32 / 0.74); color: rgb(255 255 255 / 0.9);
+  font-size: 0.62rem; line-height: 1.35; backdrop-filter: blur(8px);
 }
-.rv-fig img {
-  display: block; width: 100%; max-height: 13em; object-fit: contain; object-position: top left;
-  border-radius: 0.5em; background: rgb(0 0 0 / 0.35); box-shadow: 0 0.6em 1.6em rgb(0 0 0 / 0.35);
-}
-.rv-fig figcaption { margin-top: 0.5em; color: rgb(255 255 255 / 0.78); }
-.rv-fig figcaption a { color: inherit; }
+.rv-credit a { color: inherit; }
+.rv-credit .slide-caption__title { font-weight: 700; }
+.rv-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+body.rv-image-slide .pass-track-art__caption { display: none; }
+.reveal .slides section.rv-has-bg { background: rgb(var(--card) / 0.82); }
 
 /* Hide-the-text toggle: show the semantic background in full. */
 .rv-toggle {
   position: fixed; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 60;
-  padding: 0.45rem 0.95rem; border-radius: 999px; cursor: pointer;
-  border: 1px solid rgb(255 255 255 / 0.35); background: rgb(11 18 32 / 0.72); color: #fff;
-  font: 600 0.82rem/1 system-ui, sans-serif; backdrop-filter: blur(10px);
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.65rem 1.25rem; border-radius: 999px; cursor: pointer;
+  border: 2px solid #fff; background: #67e8f9; color: #0b1220;
+  font: 700 1rem/1 system-ui, sans-serif; box-shadow: 0 0.4rem 1.4rem rgb(0 0 0 / 0.5);
+  animation: rv-pulse 1.6s ease-out 3;
 }
-.rv-toggle:hover, .rv-toggle:focus-visible { background: rgb(11 18 32 / 0.92); outline: 2px solid var(--rv-concept, #67e8f9); }
+.rv-toggle .rv-toggle__icon { font-size: 1.15em; line-height: 1; }
+.rv-toggle kbd { font: inherit; font-size: 0.78em; padding: 0.1em 0.45em; border-radius: 0.3em; background: rgb(11 18 32 / 0.14); }
+@keyframes rv-pulse { 0% { box-shadow: 0 0 0 0 rgb(103 232 249 / 0.85), 0 0.4rem 1.4rem rgb(0 0 0 / 0.5); } 100% { box-shadow: 0 0 0 1.1rem rgb(103 232 249 / 0), 0 0.4rem 1.4rem rgb(0 0 0 / 0.5); } }
+.rv-toggle:hover, .rv-toggle:focus-visible { background: #fff; outline: 3px solid #67e8f9; outline-offset: 2px; }
 .reveal .slides section, .reveal .pass-track-slide-copy { transition: opacity 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease; }
 body.rv-bg-only .reveal .slides section {
   background: transparent !important; border-color: transparent !important; box-shadow: none !important;
 }
 body.rv-bg-only .reveal .pass-track-slide-copy { opacity: 0; visibility: hidden; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) {
+  .rv-toggle { animation: none; }
   .reveal .slides section, .reveal .pass-track-slide-copy { transition: none; }
 }
 @media print { .rv-toggle { display: none; } }
