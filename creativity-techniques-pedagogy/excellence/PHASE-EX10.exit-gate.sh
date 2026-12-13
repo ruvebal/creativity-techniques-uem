@@ -3,12 +3,12 @@
 source "$(git rev-parse --show-toplevel)/creativity-techniques-pedagogy/excellence/gates/common.sh"
 
 A="$CASCADE/assessment"
-check "question bank" test -f "$A/question-bank.yml"
+check "question bank" test -f private/assessment/question-bank.yml
 check "measurement protocol" test -f "$A/MEASUREMENT-PROTOCOL.md"
 present "approval recorded" "^approved_by: *[^ ]" "$A/APPROVAL.md"
 check "consent form exists" sh -c 'ls creativity-techniques-pedagogy/consent/* | grep -qiv gitkeep'
 
-ruby - "$A/question-bank.yml" docs/_data/references.yml <<'RB' && pass "question bank rules" || fail "question bank rules"
+ruby - private/assessment/question-bank.yml docs/_data/references.yml <<'RB' && pass "question bank rules" || fail "question bank rules"
 require "yaml"
 qs = YAML.load_file(ARGV[0]); qs = qs["questions"] if qs.is_a?(Hash)
 refs = YAML.load_file(ARGV[1]); keys = refs.is_a?(Hash) ? refs.keys.map(&:to_s) : refs.map { |r| r["key"].to_s }
