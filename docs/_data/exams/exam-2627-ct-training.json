@@ -3,24 +3,19 @@
     "title": "Creativity Techniques — training exam (2026-27)",
     "course": "Creativity Techniques",
     "duration_minutes": 90,
-    "total_points": 10,
+    "total_points": 3,
     "language": "en",
     "date_created": "2026-12-13",
     "author": "Rubén Vega Balbás, PhD",
-    "question_count": 15,
+    "question_count": 12,
     "published_as": "interactive-training",
-    "scoring_note": "Theory 3 pts (12 MC × 0.25) · Essays 7 pts (3 + 2 + 2)"
+    "scoring_note": "Part I online: theory 3 pts (12 MC × 0.25). Part II (7 pts) only in the real exam."
   },
   "categories": [
     {
       "id": "theory",
       "name": "Theory (3 points)",
       "description": "12 practice multiple-choice questions, 0.25 each (from the public practice set)"
-    },
-    {
-      "id": "essays",
-      "name": "Reflective essays (7 points)",
-      "description": "Learning, AI use, critical feedback"
     }
   ],
   "questions": [
@@ -431,36 +426,6 @@
       "generalfeedback": "<p>Source: Lab Exercise 1, Source line (exercise page)</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-6-personal-development/\">U6.2 · Creativity and Personal Development</a></p>",
       "lesson_ref": "https://ruvebal.github.io/creativity-techniques-uem/lessons/en/creativity-techniques/u-6-personal-development/",
       "lesson_label": "U6.2 · Creativity and Personal Development"
-    },
-    {
-      "id": "E1",
-      "category": "essays",
-      "type": "essay",
-      "name": "What you learned",
-      "points": 3,
-      "response_lines": 10,
-      "question": "<p><strong>What you learned (3 points).</strong> Choose <strong>two ideas from different units</strong> of Creativity Techniques that changed how you work. For each one: name the idea and the lesson or author it comes from; describe one specific moment in your own coursework (an exercise, a deliverable, a decision) where you used it; and say what you would now do differently because of it.</p>",
-      "generalfeedback": "<p>Guidance: name each idea and the lesson or author it comes from, then point to one moment in your own coursework where you used it. Generic summaries of the lessons score low.</p>"
-    },
-    {
-      "id": "E2",
-      "category": "essays",
-      "type": "essay",
-      "name": "How you used AI, and how to use it better",
-      "points": 2,
-      "response_lines": 8,
-      "question": "<p><strong>How you used AI (2 points).</strong> Describe how you used, or deliberately did not use, AI tools in this course. Give <strong>one concrete example where AI helped</strong> your work and <strong>one where it misled you or took over a decision that should have been yours</strong>. Then explain how you would use it better next time, and which part of the work must stay yours. Use the course's own idea of where a tool belongs in the creative process (for example, generating variation early while you keep framing, judgment and authorship).</p>",
-      "generalfeedback": "<p>Guidance: give two concrete examples from your own work (one where AI helped, one where it misled you or took over a decision), then say what you would change and what must stay yours. Using AI a lot, a little or not at all is not what is graded: the quality of your reflection is.</p>"
-    },
-    {
-      "id": "E3",
-      "category": "essays",
-      "type": "essay",
-      "name": "Critical feedback to improve the subject",
-      "points": 2,
-      "response_lines": 8,
-      "question": "<p><strong>Critical feedback to the professor (2 points).</strong> Help improve this subject for next year. Name <strong>one thing that worked</strong> and <strong>one that did not</strong> (a unit, exercise, tool, pace, assessment or the way the course was taught), and propose <strong>one concrete change</strong>. Justify each point with your own experience in the course. Honest criticism is expected and is not penalised.</p>",
-      "generalfeedback": "<p>Guidance: be specific (name the unit, exercise, tool or practice) and justify each point from your own experience. Honest criticism is expected and is never penalised.</p>"
     }
   ]
 }

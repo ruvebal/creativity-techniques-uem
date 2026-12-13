@@ -5,8 +5,15 @@
 
 <div class="exam-study-notice">
 	<span class="exam-study-notice__icon" aria-hidden="true">📚</span>
-	<span>This is the <strong>training</strong> version: same shape as the final (theory 3 points, three essays 7 points), different questions. The graded exam runs separately in Canvas.</span>
+	<span>This is the <strong>training</strong> version of Part I (theory, 3 points), with different questions from the final. The graded exam runs in Canvas.</span>
 </div>
+
+{%- if page.teaser_title %}
+<aside class="exam-study-notice exam-teaser" aria-label="Part II">
+	<span class="exam-study-notice__icon" aria-hidden="true">🜂</span>
+	<span><strong>{{ page.teaser_title }}</strong><br>{{ page.teaser_text }}</span>
+</aside>
+{%- endif %}
 
 <div class="exam-container"
 	 x-data="examApp()"
