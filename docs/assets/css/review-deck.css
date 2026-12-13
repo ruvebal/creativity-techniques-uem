@@ -69,9 +69,9 @@
 /* Card in the lesson-deck layout: same width and glass panel as the unit decks, taller for review lists. */
 .student-media-deck.review-deck .student-media-slide.rv-card {
   max-width: min(46rem, 66%);
-  max-height: min(88dvh, 40rem);
+  max-height: 640px; /* slide space is 1280x720; Reveal scales it, so px (not vw/dvh) keeps every window size identical */
 }
-.rv-copy { font-size: clamp(0.82rem, 1.45vw, 1.05rem); }
+.rv-copy { font-size: calc(19px * var(--rv-fit, 1)); }
 .rv-copy h1 { font-size: 1.6em; line-height: 1.12; margin: 0 0 0.5em; }
 .rv-copy h2 { font-size: 1.32em; font-weight: 700; }
 .rv-copy p, .rv-copy li { font-size: 1em; }
@@ -92,3 +92,13 @@
 .student-media-deck.review-deck .student-media-slide.rv-card { display: block; }
 .student-media-deck.review-deck .student-media-slide.rv-card > * { grid-column: auto; grid-row: auto; }
 .student-media-deck.review-deck .student-media-slide.rv-card > .student-media-slide__unit { margin: 0 0 0.55em; }
+
+/* Unit label + lesson link: visible, first thing in the card. */
+.student-media-deck.review-deck .student-media-slide.rv-card { min-height: 0; }
+.student-media-deck.review-deck .student-media-slide__unit.rv-unit {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5em 0.9em;
+  font-size: 1.1rem; letter-spacing: 0; text-transform: none; color: inherit; margin: 0 0 0.6em;
+}
+.rv-unit__label { font-size: 1.15em; font-weight: 800; color: #0b1220; background: #67e8f9; padding: 0.12em 0.65em; border-radius: 999px; }
+.rv-unit__link { color: #fcd34d; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+.rv-unit__link:hover, .rv-unit__link:focus-visible { color: #fff; }
