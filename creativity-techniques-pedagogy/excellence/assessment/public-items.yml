@@ -1,0 +1,543 @@
+# PUBLIC subset of the Creativity Techniques question bank: only items already shown to students
+# (public_quiz practice pages and deck retrieval slides). Feeds scripts/build-practice-quizzes.mjs
+# in CI. The full bank, with the unexposed exam items, lives in the gitignored
+# private/assessment/question-bank.yml and is never committed.
+schema: ct-question-bank/v1
+phase: EX10
+status: draft
+subset: public
+units:
+  U1: { slug: u-1-introduction-creativity, lesson: /lessons/en/creativity-techniques/u-1-introduction-creativity/ }
+  U2: { slug: u-2-idea-generation-selection, lesson: /lessons/en/creativity-techniques/u-2-idea-generation-selection/ }
+  U3: { slug: u-3-development-solutions, lesson: /lessons/en/creativity-techniques/u-3-development-solutions/ }
+  # U4 is taught as two lessons (U4.1, U4.2) on one hub slug, deck and practice page. Each U4
+  # question names its lesson in `lesson:`; refs and anchors are checked against that lesson.
+  U4: { slug: u-4-workplace-application, lesson: /lessons/en/creativity-techniques/u-4-workplace-application/, lessons: [u-4-1-generate-before-you-judge, u-4-2-select-with-care] }
+questions:
+  - id: U1-01
+    unit: U1
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: Most definitions of creativity ask for two things at once. Which two?
+    answer: Something new (novelty) and something that matters (value, meaningfulness).
+    distractors:
+      - Speed and a large quantity of ideas.
+      - Natural talent and sudden inspiration.
+      - Technical polish and a famous author.
+    ref: beghetto-karwowski-2025
+    where: Masterclass, opening definition
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: Most definitions of creativity ask for which two things?
+    retrieval_answer: "Something new and something that matters: novelty plus value or meaningfulness (Beghetto and Karwowski 2025, 3)."
+  - id: U1-04
+    unit: U1
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: In Csikszentmihalyi's system of three parts, what is the "field"?
+    answer: The people who decide what gets in, such as teachers, clients, curators and critics.
+    distractors:
+      - A set of rules and symbols, such as the notation a graphic designer has to learn.
+      - The person who brings a change the field has not yet accepted.
+      - The material or the file that holds the signs of the finished work.
+    ref: csikszentmihalyi-1996
+    where: Masterclass, "A myth to drop"
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U1-05
+    unit: U1
+    ra: RA14
+    type: short
+    bloom: remember
+    stem: Name the three parts of the system in which, for Csikszentmihalyi, creativity can be observed.
+    answer: Domain, field and person.
+    ref: csikszentmihalyi-1996
+    where: Masterclass, "A myth to drop"
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: Name the three parts of Csikszentmihalyi's system.
+    retrieval_answer: Domain, field and person (Csikszentmihalyi 1996, chap. 2).
+  - id: U1-07
+    unit: U1
+    ra: RA5
+    type: case
+    bloom: apply
+    stem: For a café menu you try eight type treatments without judging any of them, then keep the two a waiter can read at arm's length. Which move is opening and which is closing?
+    answer: Trying eight treatments without judging is opening (divergent thinking); keeping the two that can be read at arm's length is closing (convergent thinking, selecting what fits the brief).
+    ref: craft-2000
+    where: Masterclass idea 1 (Open, then close)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U1-09
+    unit: U1
+    ra: RA14
+    type: short
+    bloom: remember
+    stem: Name the four abilities (Guilford's, as Chen summarises them) that creativity tests measure.
+    answer: Fluency, flexibility, originality and elaboration.
+    ref: chen-2011
+    where: Masterclass idea 2 (Four skills that tests measure)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: Name the four skills that creativity tests measure.
+    retrieval_answer: Fluency, flexibility, originality, elaboration (Chen 2011, 26).
+  - id: U1-10
+    unit: U1
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: Which of the four abilities is the ability to produce a large number of ideas or solutions to a problem rapidly?
+    answer: Fluency.
+    distractors:
+      - Flexibility.
+      - Originality.
+      - Elaboration.
+    ref: chen-2011
+    where: Masterclass idea 2 (Four skills that tests measure)
+    anchor: masterclass
+    drafted: hand
+    public_quiz: true
+  - id: U1-13
+    unit: U1
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: What does Chen's remark about the paper clip warn about?
+    answer: Divergent thinking with a paper clip may tell us little about a person's talent in another field, such as music.
+    distractors:
+      - A paper clip is the wrong object for an alternative-uses test.
+      - Divergent thinking cannot be trained.
+      - Talent in music predicts talent in design.
+    ref: chen-2011
+    where: Masterclass idea 3 (A test score is not the whole designer)
+    anchor: masterclass
+    drafted: hand
+    retrieval: What does Chen warn about a high alternative-uses score?
+    retrieval_answer: Divergent thinking with a paper clip may tell us little about talent in another field, such as music (Chen 2011, 26).
+  - id: U1-14
+    unit: U1
+    ra: RA5
+    type: case
+    bloom: evaluate
+    stem: A student listed the most uses in the alternative-uses Lab and concludes that they are the most talented designer in the class. Evaluate this conclusion.
+    answer: It does not follow. A score like this may say little about talent in a specific field; the lesson asks you to treat the numbers as practice, not a verdict, and a long list does not show which idea serves a real brief.
+    ref: chen-2011
+    where: Masterclass idea 3 and the Lab Exercise 1 Source line
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U1-15
+    unit: U1
+    ra: RA6
+    type: mcq
+    bloom: understand
+    stem: According to Schön, how do problems appear in real-world practice?
+    answer: They do not present themselves as givens; they must be constructed from situations that are puzzling, troubling and uncertain.
+    distractors:
+      - As clear givens handed over by the client.
+      - As puzzles with one correct answer.
+      - Only after a technique has been chosen.
+    ref: schon-1983
+    where: Masterclass idea 4 (Name the unclear problem first)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: For Schön, where do problems in practice come from?
+    retrieval_answer: "Not as givens: they are constructed from situations that are puzzling, troubling and uncertain (Schön 1983, 40)."
+  - id: U1-17
+    unit: U1
+    ra: RA6
+    type: mcq
+    bloom: understand
+    stem: Buchanan, following Rittel, says something about every formulation of a wicked problem. What?
+    answer: It corresponds to the formulation of a solution — how you state the problem already points to an answer.
+    distractors:
+      - It has one definitive formulation that every experienced designer in the field would write the same way.
+      - It can be solved by testing alone, with no need to state the problem again.
+      - It should be left untouched until a finished solution already exists.
+    ref: buchanan-1992
+    where: Masterclass idea 4 (Name the unclear problem first)
+    anchor: masterclass
+    drafted: hand
+    public_quiz: true
+  - id: U2-01
+    unit: U2
+    ra: RA14
+    type: short
+    bloom: understand
+    stem: In de Bono's description of the Six Thinking Hats method, what are the two stages of "make the map, then choose a route"?
+    answer: First make the map (generate and lay out the options); second, choose a route on the map (select).
+    ref: debono-1985
+    where: Masterclass idea 1 (Generate, then select)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: In de Bono's map image, what are the two stages, in order?
+    retrieval_answer: "First make the map, then choose a route on the map: generate, then select (de Bono 1985, 199)."
+  - id: U2-02
+    unit: U2
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: In Amabile's classic experiment, what happened to students who expected their artwork to be evaluated?
+    answer: Their artworks were judged significantly lower in creativity than those of students who did not expect evaluation.
+    distractors:
+      - Their artworks were judged more creative.
+      - They produced more artworks.
+      - There was no difference between the groups.
+    ref: amabile-1979
+    where: Masterclass idea 1 (Generate, then select)
+    anchor: masterclass
+    drafted: hand
+    retrieval: What happened when students expected evaluation (Amabile)?
+    retrieval_answer: Their artworks were judged significantly lower in creativity (Amabile 1979, 221).
+  - id: U2-04
+    unit: U2
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: In the small laboratory study cited in idea 1, which kind of meditation helped people on a divergent-thinking task?
+    answer: Open-monitoring meditation (noticing whatever comes, without fixing on one thing).
+    distractors:
+      - Focused-attention meditation, which keeps attention fixed on one chosen object.
+      - Walking meditation practised outdoors for the whole of the session.
+      - No meditation at all, only a rest of the same length before the task.
+    ref: colzato-2012
+    where: Masterclass idea 1 (Generate, then select)
+    anchor: masterclass
+    drafted: hand
+    public_quiz: true
+  - id: U2-07
+    unit: U2
+    ra: RA5
+    type: case
+    bloom: apply
+    stem: For a night-bus poster you have fifteen headlines, all puns on the route name. Describe their fluency and flexibility, and say how you could add kinds.
+    answer: High fluency but only one kind (low flexibility). Add different kinds of idea, for example a photograph, a diagram, or a question addressed to the rider.
+    ref: csikszentmihalyi-1996
+    where: Masterclass idea 2 (Fluency with flexibility)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U2-08
+    unit: U2
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: What "fixation" effect does Cross report, following Jansson and Smith?
+    answer: Showing people an example solution makes their own designs copy its features.
+    distractors:
+      - Designers drop their first concept as soon as problems appear in it.
+      - Seeing an example always makes the next designs more original than the example.
+      - Fixation of this kind affects only people who are just beginning.
+    ref: cross-2006
+    where: Masterclass idea 3 (Get past the obvious)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U2-10
+    unit: U2
+    ra: RA15
+    type: mcq
+    bloom: remember
+    stem: What is Osborn's first ground rule for an idea session?
+    answer: Criticism must be withheld until all ideas are in.
+    distractors:
+      - Wild ideas are removed first.
+      - Each person speaks only once.
+      - The leader judges each idea as it comes.
+    ref: osborn-1942
+    where: Masterclass idea 3 (Get past the obvious)
+    anchor: masterclass
+    drafted: hand
+    retrieval: What is Osborn's first ground rule for an idea session?
+    retrieval_answer: Criticism must be withheld until all ideas are in (Osborn 1942, chap. 4).
+  - id: U2-11
+    unit: U2
+    ra: RA14
+    type: short
+    bloom: understand
+    stem: What danger does Norman name for designers early in the process?
+    answer: Becoming fixated on one or two ideas too early; his advice is to generate numerous ideas.
+    ref: norman-2013
+    where: Masterclass idea 3 (Get past the obvious)
+    anchor: masterclass
+    drafted: hand
+    retrieval: What does Norman warn about one or two early ideas?
+    retrieval_answer: Becoming fixated on one or two ideas too early; generate numerous ideas (Norman 2013, 226).
+  - id: U2-14
+    unit: U2
+    ra: RA15
+    type: mcq
+    bloom: remember
+    stem: In de Bono's Six Thinking Hats, what does the black hat cover?
+    answer: The negative aspects — why it cannot be done (caution).
+    distractors:
+      - The feelings people already have about the idea, before any argument.
+      - The new ideas that nobody in the group has said yet.
+      - The running of the process, including who speaks and when.
+    ref: debono-1985
+    where: Lab Exercise 2, Source line (and Masterclass idea 4)
+    anchor: lab-exercise-2
+    drafted: hand
+    retrieval: In Six Thinking Hats, what does the black hat cover?
+    retrieval_answer: "The negative aspects: why it cannot be done (de Bono 1985, 32)."
+  - id: U2-16
+    unit: U2
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: What did one line of studies find about "what if?" (counterfactual) thinking?
+    answer: It helped people link given ideas but hurt the generation of new ones.
+    distractors:
+      - It always improved the generation of brand-new ideas from a blank page.
+      - It had no measurable effect on either linking ideas or generating new ones.
+      - It hurt the linking of given ideas but helped the generation of new ones.
+    ref: wong-2009
+    where: Masterclass idea 4 (Role and constraint tools)
+    anchor: masterclass
+    drafted: hand
+    public_quiz: true
+  - id: U2-21
+    unit: U2
+    ra: RA15
+    type: case
+    bloom: evaluate
+    stem: After a packaging workshop a teammate points at eighteen sketches and says the session clearly produced better ideas because there are so many. Evaluate the claim.
+    answer: Not shown. A workshop produces material you did not have before; whether it is better must be judged against the brief. The dimensions most workshops try to raise (fluency, flexibility, originality) are not the same thing as better ideas.
+    ref: csikszentmihalyi-1996
+    where: Masterclass idea 6 (Workshops are means, not genius)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U3-01
+    unit: U3
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: According to the sprint handbook cited in U3, what is a prototype meant to do?
+    answer: Answer questions — so keep it focused and build just enough to learn.
+    distractors:
+      - Impress the client with a finished look.
+      - Replace testing with real people.
+      - Show every feature at once.
+    ref: knapp-2016
+    where: Masterclass idea 1 (Make it rough, make it early)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: What is a prototype for, says the sprint handbook?
+    retrieval_answer: Answer questions, so keep it focused (Knapp, Zeratsky, and Kowitz 2016, chap. 13).
+  - id: U3-05
+    unit: U3
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: In the experiment cited in U3 idea 2, college students made artworks. Whose work was judged less creative?
+    answer: The work of those who expected to be evaluated.
+    distractors:
+      - The work of those who did not expect evaluation.
+      - The work of those who worked in groups.
+      - The work of those who had more time.
+    ref: amabile-1979
+    where: Masterclass idea 2 (Defer judgement so ideas can evolve)
+    anchor: masterclass
+    drafted: hand
+    public_quiz: true
+  - id: U3-06
+    unit: U3
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: Dow and colleagues name a risk of iteration. Which one?
+    answer: Fixation — continuously refining one option without considering others.
+    distractors:
+      - Iteration always wastes time.
+      - Iteration stops ideas from improving.
+      - Iteration makes ideas too varied to compare.
+    ref: dow-2010
+    where: Masterclass idea 3 (Iterate with an exit)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    retrieval: What risk of iteration do Dow and colleagues name?
+    retrieval_answer: "Fixation: continuously refining one option without considering others (Dow et al. 2010, 18:1)."
+  - id: U3-09
+    unit: U3
+    ra: RA5
+    type: case
+    bloom: analyse
+    stem: Student A makes one prototype, gets feedback, revises, and repeats three times. Student B makes three different prototypes and gets feedback on all three at once. Which one is parallel prototyping, and what did the study find?
+    answer: Student B. In the study, the parallel group produced better-performing and more varied designs (and reported a larger gain in confidence) than the group that got critique after each single prototype.
+    ref: dow-2010
+    where: Lab Exercise 1, Source line
+    anchor: lab-exercise-1
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U3-10
+    unit: U3
+    ra: RA14
+    type: mcq
+    bloom: remember
+    stem: 'Complete Cross: "Sketching enables exploration of the problem space and the solution space to …"'
+    answer: Proceed together.
+    distractors:
+      - Remain separate.
+      - Be skipped.
+      - Be replaced by words.
+    ref: cross-2006
+    where: Masterclass idea 4 (Sketch to think)
+    anchor: masterclass
+    drafted: hand
+    retrieval: Sketching explores which two spaces together (Cross)?
+    retrieval_answer: The problem space and the solution space (Cross 2006, 37).
+  - id: U3-12
+    unit: U3
+    ra: RA6
+    type: mcq
+    bloom: understand
+    stem: Why does U3 idea 5 suggest reframing an unclear brief as two or three questions?
+    answer: Every formulation of a wicked problem corresponds to the formulation of a solution, so each framing points to a different answer.
+    distractors:
+      - More questions mean less work later.
+      - The client will pick the best question.
+      - A wicked problem has one correct formulation.
+    ref: buchanan-1992
+    where: Masterclass idea 5 (Open the solution space)
+    anchor: masterclass
+    drafted: hand
+    retrieval: Why reframe an unclear brief as two or three questions?
+    retrieval_answer: Every formulation of a wicked problem corresponds to the formulation of a solution, so each framing points to a different answer (Buchanan 1992, 16).
+  - id: U3-13
+    unit: U3
+    ra: RA6
+    type: case
+    bloom: apply
+    stem: Reframe the brief "promote the library" as two questions, and say what you would make for each.
+    answer: For example, "How do we show the opening hours?" and "How do we show who it is for?" — one small poster sketch for each.
+    ref: buchanan-1992
+    where: Masterclass idea 5 (Open the solution space)
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U3-15
+    unit: U3
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: In Schön's account of design as a conversation, what does the situation do?
+    answer: It "talks back", and the designer responds; in a good process of design this conversation is reflective.
+    distractors:
+      - It stays fixed while the designer acts.
+      - It chooses the solution for the designer.
+      - It is set aside until the end of the project.
+    ref: schon-1983
+    where: Masterclass idea 6 (Reflect at checkpoints)
+    anchor: masterclass
+    drafted: hand
+    retrieval: For Schön, what does the situation do as you design?
+    retrieval_answer: It talks back, and you respond; in a good design process that conversation is reflective (Schön 1983, 79).
+  - id: U3-17
+    unit: U3
+    ra: RA14
+    type: mcq
+    bloom: understand
+    stem: Why does U3 Exercise 1 start the same problem from three different entry points?
+    answer: Because a different entry point will usually mean a different train of ideas.
+    distractors:
+      - To split the remaining work evenly among the teammates on the brief.
+      - To save time by starting from a shorter statement of the problem.
+      - Because the written brief itself asks the team for three separate products.
+    ref: debono-1970
+    where: Lab Exercise 1, Source line
+    anchor: lab-exercise-1
+    drafted: hand
+    public_quiz: true
+  - id: U3-19
+    unit: U3
+    ra: RA5
+    type: case
+    bloom: evaluate
+    stem: Your revised version passes its test question, but you can see one more improvement. Following idea 3, do you keep revising? Justify.
+    answer: No — exit when the test passes, even if another improvement is possible; continuing risks fixation, refining one option without considering others.
+    ref: dow-2010
+    where: Masterclass idea 3 and Lab Exercise 2 step 7
+    anchor: masterclass
+    drafted: local-qwen-edited
+    public_quiz: true
+  - id: U4-01
+    unit: U4
+    lesson: u-4-1-generate-before-you-judge
+    ra: RA5
+    type: short
+    bloom: remember
+    stem: In Ask a Crab, what kind of stimulus does the group use?
+    answer: Pictures unrelated to the problem area.
+    ref: michalko-2010
+    where: U4.1 Lab · Ask a Crab
+    anchor: lab-exercise-1
+    drafted: hand
+    public_quiz: true
+    retrieval: What kind of stimulus does Ask a Crab use?
+    retrieval_answer: Pictures unrelated to the problem area (Michalko 2010, 440).
+  - id: U4-02
+    unit: U4
+    lesson: u-4-1-generate-before-you-judge
+    ra: RA14
+    type: short
+    bloom: understand
+    stem: Before evaluation, what does the Ask a Crab blueprint ask a team to do with each shared idea?
+    answer: Discuss it, develop new ideas or modifications, and record them.
+    ref: michalko-2010
+    where: U4.1 Lab · Ask a Crab
+    anchor: lab-exercise-1
+    drafted: hand
+    public_quiz: true
+    retrieval: Before evaluation, what does the team do with each idea?
+    retrieval_answer: Discuss it, develop new ideas or modifications, and record them (Michalko 2010, 440).
+  - id: U4-03
+    unit: U4
+    lesson: u-4-2-select-with-care
+    ra: RA15
+    type: short
+    bloom: remember
+    stem: In Walking in the Customer's Shoes, what should an observer record during the customer process?
+    answer: Behaviors, words, and actions that affect the customer's attitude.
+    ref: michalko-2010
+    where: U4.2 Lab · Visitor Journey Walkthrough
+    anchor: lab-exercise-2
+    drafted: hand
+    public_quiz: true
+    retrieval: What should an observer record during a customer walkthrough?
+    retrieval_answer: Behaviors, words, and actions that affect the customer's attitude (Michalko 2010, 371).
+  - id: U4-04
+    unit: U4
+    lesson: u-4-2-select-with-care
+    ra: RA14
+    type: short
+    bloom: understand
+    stem: After walking through the customer process, what do the salespeople do?
+    answer: Share their experiences and discuss ways to improve their own service.
+    ref: michalko-2010
+    where: U4.2 Lab · Visitor Journey Walkthrough
+    anchor: lab-exercise-2
+    drafted: hand
+    public_quiz: true
+    retrieval: After the customer walkthrough, what do the salespeople do?
+    retrieval_answer: Share their experiences and discuss ways to improve their own service (Michalko 2010, 371).
+  - id: U4-05
+    unit: U4
+    lesson: u-4-2-select-with-care
+    ra: RA12
+    type: short
+    bloom: remember
+    stem: What does the customer walkthrough reveal beyond merely talking about another person's position?
+    answer: Experiencing the process can reveal what talking about it alone does not.
+    ref: michalko-2010
+    where: U4.2 Lab · Visitor Journey Walkthrough
+    anchor: lab-exercise-2
+    drafted: hand
+    public_quiz: true
+    retrieval: What can experiencing a customer's process reveal?
+    retrieval_answer: What talking about another person's position alone cannot (Michalko 2010, 371).
+  # U4.1 · Generate before you judge (u-4-1-generate-before-you-judge)

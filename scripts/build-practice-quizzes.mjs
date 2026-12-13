@@ -29,7 +29,12 @@ import yaml from 'js-yaml';
 import { authorDate, escapeHtml } from './build-method-cards.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-export const BANK = join(root, 'creativity-techniques-pedagogy/excellence/assessment/question-bank.yml');
+// Full bank (exam items included) is gitignored: private/assessment/question-bank.yml.
+// CI and fresh clones fall back to the committed public subset, which holds every
+// public_quiz and retrieval item the pages and decks need.
+export const PRIVATE_BANK = join(root, 'private/assessment/question-bank.yml');
+export const PUBLIC_BANK = join(root, 'creativity-techniques-pedagogy/excellence/assessment/public-items.yml');
+export const BANK = existsSync(PRIVATE_BANK) ? PRIVATE_BANK : PUBLIC_BANK;
 export const PER_UNIT = 5;
 const LETTERS = 'ABCDEFGH';
 
@@ -140,7 +145,7 @@ export function buildPages(bank, references, titles = {}) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (!existsSync(BANK)) {
-    console.warn(`build-practice-quizzes: private bank missing (${relative(root, BANK)}); committed pages kept`);
+    console.warn(`build-practice-quizzes: bank missing (${relative(root, BANK)}); committed pages kept`);
     process.exit(0);
   }
   const bank = yaml.load(readFileSync(BANK, 'utf8'));

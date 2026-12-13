@@ -57,3 +57,7 @@ docs/assets/images/profield-cache/.download-*
 
 # --- cascade-harness lane marker (per-worktree, never committed) ---
 .cascade-lane
+
+# Exam banks and exam forms: never commit (repo is public)
+private/assessment/
+private/exams/

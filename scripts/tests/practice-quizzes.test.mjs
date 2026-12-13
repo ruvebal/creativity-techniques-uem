@@ -5,13 +5,13 @@
  */
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 
-import { BANK, lessonSlug, options, PER_UNIT } from '../build-practice-quizzes.mjs';
+import { BANK, lessonSlug, options, PER_UNIT, PRIVATE_BANK } from '../build-practice-quizzes.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const bank = yaml.load(readFileSync(BANK, 'utf8'));
@@ -22,7 +22,8 @@ const slugify = (h) => h.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, '').trim().
 const HIGHER = ['apply', 'analyse', 'evaluate', 'create'];
 const RA = ['RA5', 'RA6', 'RA12', 'RA14', 'RA15'];
 
-test('bank: ≥ 20 per unit, required fields, refs exist and are cited by the unit lesson, guía RA codes, ≥ 30% higher order', () => {
+// The full bank is gitignored; on CI only the public subset exists, so this check runs locally.
+test('bank: ≥ 20 per unit, required fields, refs exist and are cited by the unit lesson, guía RA codes, ≥ 30% higher order', { skip: !existsSync(PRIVATE_BANK) && 'private bank not present' }, () => {
   const qs = bank.questions;
   for (const [unit, info] of Object.entries(bank.units)) {
     const mine = qs.filter((q) => q.unit === unit);
