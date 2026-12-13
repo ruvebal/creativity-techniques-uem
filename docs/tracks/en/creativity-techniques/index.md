@@ -18,6 +18,8 @@ description: 'S1 · 6 ECTS · Year 3 · 2026–27 — idea generation, selection
 
 **End-of-course review:** **[Review: the main ideas]({{ '/tracks/ct/review-main-ideas/' | relative_url }})** — one slideshow through U1–U6 and the master lectures, with page-pinned references.
 
+**Exam preparation:** **[Training exam]({{ '/exam/ct-training/' | relative_url }})** — same shape as the final (theory 3 points, three reflective essays 7 points), with study, mock-exam and review modes.
+
 Class-ready Lab datasheets: **[Exercises]({{ '/exercises/en/' | relative_url }})**.
 
 Dates and submission channels are published in Campus Virtual, not on this page.
