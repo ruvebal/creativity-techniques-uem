@@ -1,0 +1,104 @@
+/* Review decks ("Review: the main ideas"). Layered on pass-track-deck.css; slides use the lesson-deck layout (student-media-deck).
+   Semantic colour key (same in every review deck):
+   concept  ● cyan    — the idea to learn
+   practice ■ green   — what you make or do (deliverable, exercise)
+   critical ◆ rose    — the critical question (whose, what is hidden, limits)
+   evidence · amber   — a pinned citation (Author Year, page) */
+.reveal .rv-copy {
+  --rv-concept: #67e8f9;
+  --rv-practice: #86efac;
+  --rv-critical: #f9a8d4;
+  --rv-evidence: #fcd34d;
+  position: relative;
+}
+
+/* Rhythm: tight lines inside one item, clear air between items and paragraphs. */
+.reveal .rv-copy h2 { margin: 0 0 0.7em; line-height: 1.12; }
+.reveal .rv-copy p { margin: 0 0 1.05em; line-height: 1.38; }
+.reveal .rv-copy ul,
+.reveal .rv-copy ol { margin: 0.9em 0 0; padding: 0; list-style: none; }
+.reveal .rv-copy li {
+  position: relative;
+  margin: 0 0 0.95em;
+  padding-left: 1.45em;
+  line-height: 1.26;
+}
+.reveal .rv-copy li:last-child { margin-bottom: 0; }
+.reveal .rv-copy ol { counter-reset: rv; }
+.reveal .rv-copy ol > li { counter-increment: rv; padding-left: 1.9em; }
+.reveal .rv-copy ol > li::before {
+  content: counter(rv);
+  position: absolute; left: 0; top: 0.04em;
+  min-width: 1.35em; height: 1.35em; border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: 0.78em; font-weight: 700;
+  color: #0b1220; background: var(--rv-concept);
+}
+
+/* Bullets differ by kind. */
+.reveal .rv-copy ul > li::before {
+  content: ""; position: absolute; left: 0.1em; top: 0.5em;
+  width: 0.55em; height: 0.55em; background: var(--rv-concept); border-radius: 50%;
+}
+.reveal .rv-copy ul > li.rv-practice::before { background: var(--rv-practice); border-radius: 0.12em; }
+.reveal .rv-copy ul > li.rv-critical::before { background: var(--rv-critical); border-radius: 0.06em; transform: rotate(45deg) scale(0.92); }
+
+/* Semantic colour for the lead words and citations. */
+.reveal .rv-copy li > strong:first-child,
+.reveal .rv-copy li.rv-concept > strong:first-child { color: var(--rv-concept); }
+.reveal .rv-copy li.rv-practice > strong:first-child { color: var(--rv-practice); }
+.reveal .rv-copy li.rv-critical > strong:first-child { color: var(--rv-critical); }
+.reveal .rv-copy .rv-cite { color: var(--rv-evidence); white-space: nowrap; font-size: 0.9em; }
+.reveal .rv-copy .rv-claim {
+  margin: 0 0 1.1em; padding: 0.15em 0 0.15em 0.8em;
+  border-left: 0.2em solid var(--rv-concept); color: #fff; font-weight: 600; line-height: 1.3;
+}
+.reveal .rv-copy .rv-claim strong { font-weight: 600; }
+.reveal .rv-copy blockquote {
+  margin: 0 0 1em; padding: 0 0 0 0.8em; width: auto; box-shadow: none; background: none;
+  border-left: 0.2em solid var(--rv-evidence); font-style: italic; line-height: 1.3;
+}
+.reveal .rv-copy table th { color: var(--rv-concept); text-align: left; font-weight: 600; }
+
+/* Colour key (legend). */
+.reveal .rv-copy .rv-key { margin: 0.6em 0 1.2em; }
+.reveal .rv-copy ol > li > strong:first-child { color: var(--rv-concept); }
+.reveal .rv-copy ul > li.rv-evidence::before { background: transparent; border: 0.12em solid var(--rv-evidence); border-radius: 50%; box-sizing: border-box; }
+
+
+/* Card in the lesson-deck layout: same width and glass panel as the unit decks, taller for review lists. */
+.student-media-deck.review-deck .student-media-slide.rv-card {
+  max-width: min(46rem, 66%);
+  max-height: 640px; /* slide space is 1280x720; Reveal scales it, so px (not vw/dvh) keeps every window size identical */
+}
+.rv-copy { font-size: calc(19px * var(--rv-fit, 1)); }
+.rv-copy h1 { font-size: 1.6em; line-height: 1.12; margin: 0 0 0.5em; }
+.rv-copy h2 { font-size: 1.32em; font-weight: 700; }
+.rv-copy p, .rv-copy li { font-size: 1em; }
+.rv-copy table { font-size: 0.9em; }
+
+/* Hide-card button: same control as the unit decks, made unmissable. */
+.student-media-deck.review-deck .student-media-controls button {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.55rem 1rem; border: 2px solid #fff; background: #67e8f9; color: #0b1220;
+  font: 700 0.95rem/1 system-ui, sans-serif;
+}
+.student-media-deck.review-deck .student-media-controls button::after { content: "Hide / show text"; }
+.student-media-deck.review-deck .student-media-controls button:hover,
+.student-media-deck.review-deck .student-media-controls button:focus-visible { background: #fff; outline: 3px solid #67e8f9; }
+.student-media-deck.review-deck .slide-caption__title { font-weight: 700; }
+
+/* Review cards are always one column, whatever data-layout says (the split layout would pin the title left). */
+.student-media-deck.review-deck .student-media-slide.rv-card { display: block; }
+.student-media-deck.review-deck .student-media-slide.rv-card > * { grid-column: auto; grid-row: auto; }
+.student-media-deck.review-deck .student-media-slide.rv-card > .student-media-slide__unit { margin: 0 0 0.55em; }
+
+/* Unit label + lesson link: visible, first thing in the card. */
+.student-media-deck.review-deck .student-media-slide.rv-card { min-height: 0; }
+.student-media-deck.review-deck .student-media-slide__unit.rv-unit {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5em 0.9em;
+  font-size: 1.1rem; letter-spacing: 0; text-transform: none; color: inherit; margin: 0 0 0.6em;
+}
+.rv-unit__label { font-size: 1.15em; font-weight: 800; color: #0b1220; background: #67e8f9; padding: 0.12em 0.65em; border-radius: 999px; }
+.rv-unit__link { color: #fcd34d; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+.rv-unit__link:hover, .rv-unit__link:focus-visible { color: #fff; }
