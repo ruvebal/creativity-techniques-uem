@@ -1,0 +1,97 @@
+/* Review decks ("Review: the main ideas"). Layered on pass-track-deck.css.
+   Semantic colour key (same in every review deck):
+   concept  ● cyan    — the idea to learn
+   practice ■ green   — what you make or do (deliverable, exercise)
+   critical ◆ rose    — the critical question (whose, what is hidden, limits)
+   evidence · amber   — a pinned citation (Author Year, page) */
+.reveal .pass-track-slide-copy {
+  --rv-concept: #67e8f9;
+  --rv-practice: #86efac;
+  --rv-critical: #f9a8d4;
+  --rv-evidence: #fcd34d;
+  position: relative;
+}
+.reveal .pass-track-slide-copy:has(.rv-fig) { max-width: 70%; margin-right: auto; }
+
+/* Rhythm: tight lines inside one item, clear air between items and paragraphs. */
+.reveal .pass-track-slide-copy h2 { margin: 0 0 0.7em; line-height: 1.12; }
+.reveal .pass-track-slide-copy p { margin: 0 0 1.05em; line-height: 1.38; }
+.reveal .pass-track-slide-copy ul,
+.reveal .pass-track-slide-copy ol { margin: 0.9em 0 0; padding: 0; list-style: none; }
+.reveal .pass-track-slide-copy li {
+  position: relative;
+  margin: 0 0 0.95em;
+  padding-left: 1.45em;
+  line-height: 1.26;
+}
+.reveal .pass-track-slide-copy li:last-child { margin-bottom: 0; }
+.reveal .pass-track-slide-copy ol { counter-reset: rv; }
+.reveal .pass-track-slide-copy ol > li { counter-increment: rv; padding-left: 1.9em; }
+.reveal .pass-track-slide-copy ol > li::before {
+  content: counter(rv);
+  position: absolute; left: 0; top: 0.04em;
+  min-width: 1.35em; height: 1.35em; border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: 0.78em; font-weight: 700;
+  color: #0b1220; background: var(--rv-concept);
+}
+
+/* Bullets differ by kind. */
+.reveal .pass-track-slide-copy ul > li::before {
+  content: ""; position: absolute; left: 0.1em; top: 0.5em;
+  width: 0.55em; height: 0.55em; background: var(--rv-concept); border-radius: 50%;
+}
+.reveal .pass-track-slide-copy ul > li.rv-practice::before { background: var(--rv-practice); border-radius: 0.12em; }
+.reveal .pass-track-slide-copy ul > li.rv-critical::before { background: var(--rv-critical); border-radius: 0.06em; transform: rotate(45deg) scale(0.92); }
+
+/* Semantic colour for the lead words and citations. */
+.reveal .pass-track-slide-copy li > strong:first-child,
+.reveal .pass-track-slide-copy li.rv-concept > strong:first-child { color: var(--rv-concept); }
+.reveal .pass-track-slide-copy li.rv-practice > strong:first-child { color: var(--rv-practice); }
+.reveal .pass-track-slide-copy li.rv-critical > strong:first-child { color: var(--rv-critical); }
+.reveal .pass-track-slide-copy .rv-cite { color: var(--rv-evidence); white-space: nowrap; font-size: 0.9em; }
+.reveal .pass-track-slide-copy .rv-claim {
+  margin: 0 0 1.1em; padding: 0.15em 0 0.15em 0.8em;
+  border-left: 0.2em solid var(--rv-concept); color: #fff; font-weight: 600; line-height: 1.3;
+}
+.reveal .pass-track-slide-copy .rv-claim strong { font-weight: 600; }
+.reveal .pass-track-slide-copy blockquote {
+  margin: 0 0 1em; padding: 0 0 0 0.8em; width: auto; box-shadow: none; background: none;
+  border-left: 0.2em solid var(--rv-evidence); font-style: italic; line-height: 1.3;
+}
+.reveal .pass-track-slide-copy table th { color: var(--rv-concept); text-align: left; font-weight: 600; }
+
+/* Colour key (legend). */
+.reveal .pass-track-slide-copy .rv-key { margin: 0.6em 0 1.2em; }
+.reveal .pass-track-slide-copy ol > li > strong:first-child { color: var(--rv-concept); }
+.reveal .pass-track-slide-copy ul > li.rv-evidence::before { background: transparent; border: 0.12em solid var(--rv-evidence); border-radius: 50%; box-sizing: border-box; }
+
+/* Visual metaphor image, to the right of the copy. */
+.rv-fig {
+  position: absolute; top: 0.1em; left: calc(100% + 1.4em); width: 38%; margin: 0;
+  font-size: 0.62em; line-height: 1.3;
+}
+.rv-fig img {
+  display: block; width: 100%; max-height: 13em; object-fit: contain; object-position: top left;
+  border-radius: 0.5em; background: rgb(0 0 0 / 0.35); box-shadow: 0 0.6em 1.6em rgb(0 0 0 / 0.35);
+}
+.rv-fig figcaption { margin-top: 0.5em; color: rgb(255 255 255 / 0.78); }
+.rv-fig figcaption a { color: inherit; }
+
+/* Hide-the-text toggle: show the semantic background in full. */
+.rv-toggle {
+  position: fixed; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 60;
+  padding: 0.45rem 0.95rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid rgb(255 255 255 / 0.35); background: rgb(11 18 32 / 0.72); color: #fff;
+  font: 600 0.82rem/1 system-ui, sans-serif; backdrop-filter: blur(10px);
+}
+.rv-toggle:hover, .rv-toggle:focus-visible { background: rgb(11 18 32 / 0.92); outline: 2px solid var(--rv-concept, #67e8f9); }
+.reveal .slides section, .reveal .pass-track-slide-copy { transition: opacity 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease; }
+body.rv-bg-only .reveal .slides section {
+  background: transparent !important; border-color: transparent !important; box-shadow: none !important;
+}
+body.rv-bg-only .reveal .pass-track-slide-copy { opacity: 0; visibility: hidden; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal .slides section, .reveal .pass-track-slide-copy { transition: none; }
+}
+@media print { .rv-toggle { display: none; } }
