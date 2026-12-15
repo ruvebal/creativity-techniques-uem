@@ -108,3 +108,8 @@ html:has(body.review-deck), body.review-deck, .review-deck .reveal-viewport, .re
 .review-deck .reveal .backgrounds, .review-deck .reveal .slide-background,
 .review-deck .reveal .slide-background-content { background-color: #000 !important; }
 body.review-deck { color-scheme: dark; }
+
+/* Bright photos (white paper, studio backdrops) glare in a dark room: dim backgrounds while reading,
+   show them at full brightness only when the text card is hidden. */
+.review-deck .reveal .slide-background-content { filter: brightness(0.6); transition: filter 280ms ease, background-size 280ms ease, background-position 280ms ease; }
+.review-deck.student-media-card-hidden .reveal .slide-background.present .slide-background-content { filter: none; }
