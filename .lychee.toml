@@ -12,7 +12,10 @@ exclude = [
   "https://travis-ci.*/*",
   "https://img.shields.io/*",
   "https://www.gnu.org/*",
-  "http://nodeca.github.com/*"
+  "http://nodeca.github.com/*",
+  "https://www.allmusic.com/*",
+  "https://www.moma.org/*",
+  "https://www.menil.org/*"
 ]
 
 max_concurrency = 8

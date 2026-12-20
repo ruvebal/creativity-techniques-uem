@@ -66,6 +66,22 @@ Do **not** treat “first album made entirely from samples” as settled fact. W
 
 ---
 
+## Collage origin: three books by Max Ernst
+
+Step 4 asks where cut-and-paste comes from. Before the crates, look at three collage novels. Ernst cut nineteenth-century engravings, joined them into new scenes, and printed the joins into books. Wikipedia credits him with inventing that form: [Collage novel](https://en.wikipedia.org/wiki/Collage_novel).
+
+These plates remain in copyright. Open the museum page and look. Do not paste the image into a public portfolio or onto this site.
+
+The books include sexual violence and religious parody. Look at the cuts and the joins. You do not need to retell the plots.
+
+1. ***La Femme 100 têtes* (*The Hundred Headless Woman*), 1929.** Original collage: [Menil Collection](https://www.menil.org/collection/objects/1781-the-hundred-headed-woman-opens-her-august-sleeve-la-femme-100-tetes-ouvre-sa-manche-auguste). Printed book, several page views: [MoMA](https://www.moma.org/collection/works/229544).
+2. ***Rêve d’une petite fille qui voulut entrer au Carmel* (*A Little Girl Dreams of Taking the Veil*), 1930.** Original collage: [Menil Collection](https://www.menil.org/collection/objects/7792-to-honor-the-passion-and-death-of-your-son-our-lord-pour-honorer-la-passion-et-la-mort-de-votre-fils-notre-seigneur-proposed-illustration-for-carmel-chapter-1-illustration-14). Printed book: [MoMA](https://www.moma.org/collection/works/222806).
+3. ***Une Semaine de bonté* (*A Week of Kindness*), 1934.** Story and structure: [Wikipedia](https://en.wikipedia.org/wiki/Une_semaine_de_bont%C3%A9). Covers: [National Gallery of Victoria](https://www.ngv.vic.gov.au/explore/collection/work/148463/). Interior plates, Volume I: [MoMA](https://www.moma.org/collection/works/163934).
+
+On the Menil sheets the picture still reads as assembled pieces. The MoMA pages show the printed book. Ask the same question you will ask of the album: whose earlier pictures were cut, and whose name stayed on the new work?
+
+---
+
 ## Two public documents
 
 Read these before you fill the card. Wikipedia is a starting map. The AllMusic paragraph is a review to argue with.
@@ -103,7 +119,7 @@ Wikipedia also lists credited samples, including Jeremy Storch, Metallica, Tange
 | 1 | **Describe** | What task did he set, and in what order? |
 | 2 | **Inventory** | Stages, tools, people, discarded first attempt. |
 | 3 | **Forms** | Which rules shaped the process (obscure vinyl, suites, interludes)? |
-| 4 | **Origin** | Where do crate digging and cut-and-paste come from? |
+| 4 | **Origin** | Where do crate digging and cut-and-paste come from? Start with the three Ernst books above. |
 | 5 | **Context** | Label, years, suburb vs London press, who decided “finished”? |
 | 6 | **Meaning** | What does this process claim to value? Evidence from 1–5. |
 | 7 | **Critical** | Whose labour is in the crates? Who is paid? Does “not protest” hide politics? |
@@ -147,6 +163,9 @@ Print with the [quick card]({{ '/printables/en/creative-process-analysis-quick-c
 
 - Wikipedia contributors. “Endtroducing.....” *Wikipedia*. [https://en.wikipedia.org/wiki/Endtroducing.....](https://en.wikipedia.org/wiki/Endtroducing.....)
 - Erlewine, Stephen Thomas. Review of *Endtroducing.....* AllMusic. [https://www.allmusic.com/album/endtroducing-mw0000082992](https://www.allmusic.com/album/endtroducing-mw0000082992)
+- Wikipedia contributors. “Collage novel.” *Wikipedia*. [https://en.wikipedia.org/wiki/Collage_novel](https://en.wikipedia.org/wiki/Collage_novel)
+- Wikipedia contributors. “Une semaine de bonté.” *Wikipedia*. [https://en.wikipedia.org/wiki/Une_semaine_de_bont%C3%A9](https://en.wikipedia.org/wiki/Une_semaine_de_bont%C3%A9)
+- Museum pages linked above, for looking only. Max Ernst, 1891–1976. The plates remain in copyright.
 - Method cites for the eight-step guide stay on the [parent lesson]({{ '/lessons/en/master-lectures/creative-process-analysis/' | relative_url }}).
 
 ---

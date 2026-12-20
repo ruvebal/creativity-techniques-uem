@@ -19,7 +19,7 @@ Use the existing Master Lecture deck for the method. Use this case as Lab exerci
 00–15  Recap 8 steps + Lens A/B from the Master Lecture (do not reteach the whole deck unless they have not seen it)
 15–25  Play 60–90 s of “Midnight in a Perfect World” or “Building Steam…” if you have a licensed classroom copy; otherwise describe without playback
 25–40  Read the Erlewine paragraph aloud; students underline suburb / cut-and-paste / forgotten vinyl / half-familiar dream
-40–70  Walk steps 1–5 on the board from the Wikipedia process spine (MPC60, Rare Records, obscure-vinyl rule, Glue Factory)
+40–70  Walk steps 1–5. For step 4, project the Menil original collages, then one printed MoMA page: *The Hundred Headless Woman*, *A Little Girl Dreams of Taking the Veil*, *A Week of Kindness*. The books include sexual violence and religious parody; keep the looking on cuts, joins, and credit. Do not download the plates onto the course site. Then the Wikipedia process spine (MPC60, Rare Records, obscure-vinyl rule, Glue Factory)
 70–95  Steps 6–8: meaning hypothesis, then mandatory critical politics, then circulation UK→US→imitators
 95–115 Lab: fill the 8-step card on this case OR on their Lab trail
 115–120 One critical sentence + one circulation sentence; save to portfolio index
@@ -54,7 +54,7 @@ Full dossier: `CASE-ENDTRODUCING.md`. Verified field map: `pass1.raw.md` (ingest
 | 1 | Task: a sample-only debut with a Mo’ Wax atmosphere. Sequence: dig → chop → layer → mix → UK release 16 Sep 1996. |
 | 2 | MPC60 MKII, SL-1200, ADAT; Glue Factory; Lyrics Born / Gift of Gab cameos; half a first album diverted to “What Does Your Soul Look Like.” |
 | 3 | Obscure-vinyl rule; suites and “transmissions”; interlude *Why Hip Hop Sucks in ’96* (“It’s the money”). |
-| 4 | Public Enemy–era sample density; crate culture; trip-hop press name; collage/cut-up arts; plunderphonics as a named neighbour. |
+| 4 | Ernst collage novels (1929, 1930, 1934) as a visible cut-and-paste origin; then crate culture and sample density. Project the museum pages; do not host the plates. |
 | 5 | Two years; independent UK label; US lag; Davis suburb vs London club discourse; kit cost/access. |
 | 6 | Hypothesis: the process values digging craft, genre dissolution, and nocturnal mood. Evidence: kit, crates, track contrast. |
 | 7 | **Mandatory:** whose labour is on the credited (and uncredited) records? Who pays after *Grand Upright* (1991) and *Bridgeport* (2005)? Does “not protest” erase race and power in hip-hop’s codes (Rose, *Black Noise*)? Parallel: 2024 label suits against Suno/Udio over training copies. |
