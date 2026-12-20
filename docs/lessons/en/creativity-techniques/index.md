@@ -46,6 +46,7 @@ Full list: [Master Lectures hub]({{ '/lessons/en/master-lectures/' | relative_ur
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
 | **Creative process analysis** | [Lesson]({{ '/lessons/en/master-lectures/creative-process-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/creative-process-analysis/' | relative_url }}) |
+| **Creative process analysis · Endtroducing case** | [Lesson]({{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}) | [Deck]({{ '/master-lectures/creative-process-analysis/' | relative_url }}) |
 | **Self & Creativity I — Attention** | [Lesson]({{ '/lessons/en/master-lectures/self-creativity-attention/' | relative_url }}) | [Deck]({{ '/master-lectures/self-creativity-attention/' | relative_url }}) |
 | **Self & Creativity II — Depth** | [Lesson]({{ '/lessons/en/master-lectures/self-creativity-depth/' | relative_url }}) | [Deck]({{ '/master-lectures/self-creativity-depth/' | relative_url }}) |
 | **Conceptual Spaces and Creative Change** | [Lesson]({{ '/lessons/en/master-lectures/conceptual-spaces-creative-change/' | relative_url }}) | [Deck]({{ '/master-lectures/conceptual-spaces-creative-change/' | relative_url }}) |

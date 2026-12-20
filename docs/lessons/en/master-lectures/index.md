@@ -14,6 +14,7 @@ Shared **analysis methods** used across the Creativity Techniques track. They ar
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
 | **Creative process analysis** | [Lesson]({{ '/lessons/en/master-lectures/creative-process-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/creative-process-analysis/' | relative_url }}) |
+| **Creative process analysis · Endtroducing case** | [Lesson]({{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}) | [Deck]({{ '/master-lectures/creative-process-analysis/' | relative_url }}) |
 | **Self & Creativity I — Attention** | [Lesson]({{ '/lessons/en/master-lectures/self-creativity-attention/' | relative_url }}) | [Deck]({{ '/master-lectures/self-creativity-attention/' | relative_url }}) |
 | **Self & Creativity II — Depth** | [Lesson]({{ '/lessons/en/master-lectures/self-creativity-depth/' | relative_url }}) | [Deck]({{ '/master-lectures/self-creativity-depth/' | relative_url }}) |
 | **Conceptual Spaces and Creative Change** | [Lesson]({{ '/lessons/en/master-lectures/conceptual-spaces-creative-change/' | relative_url }}) | [Deck]({{ '/master-lectures/conceptual-spaces-creative-change/' | relative_url }}) |
@@ -25,7 +26,7 @@ Shared **analysis methods** used across the Creativity Techniques track. They ar
 
 ### Creative process analysis
 
-Use whenever a session needs the eight-step process critique (language / medium / support + circulation) — especially toward D1.
+Use whenever a session needs the eight-step process critique (language / medium / support + circulation) — especially toward D1. Worked case: [Endtroducing.....]({{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}).
 
 **Graded defence:** [D1 · Live creative-process analysis]({{ '/assignments/en/creative-process-analysis-presentation/' | relative_url }}) — slideshow deliverable; two per session; ≤15 minutes including questions and feedback.
 

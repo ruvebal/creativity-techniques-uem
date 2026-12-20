@@ -189,6 +189,8 @@ Meaning is not finished when you stop making. Reception can become the next cond
 
 Fill the **8-step card** on the process the professor models. Include Lens A and Lens B.
 
+When the shared process is DJ Shadow’s *Endtroducing.....* (1996), open the [worked case]({{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}).
+
 ### Exercise 2 — Your Lab trail
 
 Same card on your own Lab sequence. Deliver: card + **one critical sentence** + **one circulation claim**. Feeds the D1 analysis path.
@@ -230,7 +232,7 @@ Same card on your own Lab sequence. Deliver: card + **one critical sentence** + 
 ## Editorial note · Work in progress · Teaching Innovation Practice
 
 **Declared gap:** the genre / style / transposition and circulation vocabulary used here is course-method vocabulary; this guide does not yet cite a source for it.  
-**Sources:** Eckersall, Grehan, and Scheer (2017) support material composition and circulation; Craft, Chen, and Csikszentmihalyi support process literacy.
+**Sources:** Eckersall, Grehan, and Scheer (2017) support material composition and circulation; Craft, Chen, and Csikszentmihalyi support process literacy. The *Endtroducing.....* worked case lives on its [own lesson]({{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}).
 
 ## AI-assisted authorship
 

@@ -1,0 +1,50 @@
+---
+description: Worked masterclass case — Endtroducing..... sampling/collage politics for Creative Process Analysis
+globs: 'creativity-techniques-pedagogy/forge/**,docs/lessons/**,docs/tracks/**'
+alwaysApply: false
+---
+
+# ENDTRODUCING SAMPLING CASE — worked masterclass (CT)
+
+**Role:** professor **worked example** for the Creative Process Analysis special unit.  
+Object = DJ Shadow’s *Endtroducing.....* sample process + politics of sampling.  
+Does **not** invent CONTENIDOS; does **not** replace the eight-step method forge.
+
+**Method (binding):** [`CREATIVE-PROCESS-ANALYSIS-FORGE.mdc`](./CREATIVE-PROCESS-ANALYSIS-FORGE.mdc)  
+**Shared frame:** `~/src/profield/runs/curriculum-analysis-guides/20260927-special-analysis/SHARED-ANALYSIS-FRAME.md`  
+**Research orchestrator:** `~/src/profield/runs/sampling-collage-politics/20261217-endtroducing-case/ORCHESTRATOR.md`  
+**Professor brief:** [`session-prompts/endtroducing-sampling-case.md`](./session-prompts/endtroducing-sampling-case.md)
+
+---
+
+## Pedagogical thesis (case-specific)
+
+```text
+Sampling is a creative process you can inventory (dig → chop → layer → release).
+Collage technique has a language, a medium (genre/press), and supports (vinyl, sampler, disc).
+“Forgotten vinyl” is never empty labour — source musicians and labels sit in the gap.
+Suburban cut-and-paste innovation can mute hip-hop’s social codes; name that tension.
+Clearance regimes and GenAI corpora remake who may collage next.
+```
+
+Critical step is mandatory. Erlewine’s AllMusic review is a **primary discussion text** (with URL), not a final theory.
+
+---
+
+## Deliverables (when you forge student surfaces)
+
+| Artefact | Note |
+| -------- | ---- |
+| Case lesson | `/lessons/en/master-lectures/creative-process-analysis-endtroducing/` — fork of the method lesson; method stays on the parent page |
+| Optional 3–6 slides | Insert into the special-unit deck as case demo — still ≤ 6 Masterclass ideas overall |
+| Lab | Same 8-step card; this case as shared board demo |
+| Professor brief | Already drafted in `session-prompts/` |
+
+Prefer extending the existing special unit over spinning a parallel track ID.
+
+---
+
+## Grounding gate
+
+Field `sampling-collage-politics` → Pass 1–3 → digest → stage `pdfs/` → coats → inject CT slug.  
+Until coats are safe: professor may use Wikipedia + Erlewine in session notes; student HTML waits.
