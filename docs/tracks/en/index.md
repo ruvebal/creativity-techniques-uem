@@ -30,6 +30,12 @@ permalink: /tracks/en/
         <span>Eight-step guide · <em>slideshow ready</em></span>
       </a>
     </li>
+    <li>
+      <a href="{{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}">
+        <strong>Creative process analysis · Endtroducing case</strong>
+        <span>Worked case · <em>own slideshow</em></span>
+      </a>
+    </li>
   </ul>
   <p><a href="{{ '/lessons/en/master-lectures/' | relative_url }}">All master lectures →</a></p>
 

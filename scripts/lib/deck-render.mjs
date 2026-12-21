@@ -186,7 +186,14 @@ export function questionsHtml(questions) {
   return `<ol class="student-media-slide__questions">${items.map((q) => `<li>${escapeHtml(q)}</li>`).join('')}</ol>`;
 }
 
-const isStructural = (slide) => slide.background_kind === 'geometrical' || STRUCTURAL_ROLES.includes(slide.slide_role);
+// Same policy as media-rules.bindSlides: a structural role may opt into a curated
+// image by setting background_kind: "curated" + asset_id; otherwise the role falls
+// back to the geometric cycle.
+const isStructural = (slide) => {
+  if (slide.background_kind === 'geometrical') return true;
+  if (slide.background_kind === 'curated' && slide.media_slot_id) return false;
+  return STRUCTURAL_ROLES.includes(slide.slide_role);
+};
 
 /**
  * Background of one slide.

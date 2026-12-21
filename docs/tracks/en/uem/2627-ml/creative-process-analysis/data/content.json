@@ -9,64 +9,26 @@ layout: null
     "unit_id": "ML-CPA",
     "project_id": "ml",
     "strategy": "slide-bound",
-    "description": "Each image is bound to one named slide by asset_id; slides without a cleared image use the course diagram."
+    "description": "Each image is bound to one named slide by asset_id; schematic slides use a course diagram."
   },
   "assets": [
     {
       "media_slot_id": "ML-CPA.cover",
-      "asset_id": "wikimedia:File:Iterative Process Diagram.svg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/1b014b8e74a8b772.webp",
-      "source_file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Iterative_Process_Diagram.svg/1920px-Iterative_Process_Diagram.svg.png",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Iterative_Process_Diagram.svg",
-      "title": "Iterative Process Diagram",
-      "alt_text": "Diagram of an iterative cycle: planning, requirements, analysis and design, implementation, testing and evaluation, looping back before deployment.",
-      "author": "Krupadeluxe",
-      "licence": "CC-BY-SA-4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1505.jpg",
+      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/57d7c47591fc93f2.webp",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Leonardo_Design_for_a_Flying_Machine%2C_c._1505.jpg",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_Design_for_a_Flying_Machine,_c._1505.jpg",
+      "title": "Leonardo Design for a Flying Machine, c. 1505",
+      "alt_text": "Leonardo sketch of a flying machine from around 1505.",
+      "author": "Leonardo da Vinci",
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "provider": "Wikimedia Commons",
-      "credit_line": "Krupadeluxe · Wikimedia Commons",
-      "author_death_year": null,
+      "credit_line": "Leonardo da Vinci · Wikimedia Commons",
+      "author_death_year": 1519,
       "eu_term_ok": true,
-      "eu_term_reason": "own CC BY-SA 4.0; prospector title carries modern_rights_review_required",
-      "rights_status": "flagged",
-      "cropped": false
-    },
-    {
-      "media_slot_id": "ML-CPA.analysis-model",
-      "asset_id": "wikimedia:File:Standard Symbols for Process Charts (1), 1921.jpg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/206324d9cdf778ac.webp",
-      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Standard_Symbols_for_Process_Charts_%281%29%2C_1921.jpg",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Standard_Symbols_for_Process_Charts_(1),_1921.jpg",
-      "title": "Standard Symbols for Process Charts, 1921",
-      "alt_text": "A 1921 page of standard process-chart symbols by Frank and Lillian Gilbreth: a column of circles, squares and arrows, each labelled with the step it records.",
-      "author": "Frank B. Gilbreth and Lillian M. Gilbreth",
-      "licence": "PD-old-70",
-      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "provider": "Wikimedia Commons",
-      "credit_line": "Frank B. Gilbreth and Lillian M. Gilbreth · Wikimedia Commons",
-      "author_death_year": 1972,
-      "eu_term_ok": false,
-      "eu_term_reason": "author death year 1972: EU term runs through 2042 — Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only (pre-1929)",
-      "rights_status": "flagged",
-      "cropped": false
-    },
-    {
-      "media_slot_id": "ML-CPA.masterclass-1",
-      "asset_id": "wikimedia:File:Process Chart for Ordering Blank Forms - Present Method, 1921.jpg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/8a77d4b4393cc371.webp",
-      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Process_Chart_for_Ordering_Blank_Forms_-_Present_Method%2C_1921.jpg",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Process_Chart_for_Ordering_Blank_Forms_-_Present_Method,_1921.jpg",
-      "title": "Process Chart for Ordering Blank Forms – Present Method, 1921",
-      "alt_text": "A 1921 Gilbreth process chart of the 'present method' for ordering printed forms: numbered circles and squares run down the page, each labelled with who does what.",
-      "author": "Frank B. Gilbreth and Lillian M. Gilbreth",
-      "licence": "PD-old-70",
-      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "provider": "Wikimedia Commons",
-      "credit_line": "Frank B. Gilbreth and Lillian M. Gilbreth · Wikimedia Commons",
-      "author_death_year": 1972,
-      "eu_term_ok": false,
-      "eu_term_reason": "author death year 1972: EU term runs through 2042 — Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only",
-      "rights_status": "flagged",
+      "eu_term_reason": "Author died 1519; public domain in the EU.",
+      "rights_status": "ok",
       "cropped": false
     },
     {
@@ -85,25 +47,6 @@ layout: null
       "author_death_year": null,
       "eu_term_ok": true,
       "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-4.0 (file page); publication relies on the licence, not on an expired term.",
-      "rights_status": "ok",
-      "cropped": false
-    },
-    {
-      "media_slot_id": "ML-CPA.masterclass-3",
-      "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1505.jpg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/57d7c47591fc93f2.webp",
-      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Leonardo_Design_for_a_Flying_Machine%2C_c._1505.jpg",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_Design_for_a_Flying_Machine,_c._1505.jpg",
-      "title": "Leonardo Design for a Flying Machine, c. 1505",
-      "alt_text": "Leonardo sketch of a flying machine from around 1505.",
-      "author": "Leonardo da Vinci",
-      "licence": "PD-old-70",
-      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "provider": "Wikimedia Commons",
-      "credit_line": "Leonardo da Vinci · Wikimedia Commons",
-      "author_death_year": 1519,
-      "eu_term_ok": true,
-      "eu_term_reason": "Author died 1519; public domain in the EU.",
       "rights_status": "ok",
       "cropped": false
     },
@@ -144,63 +87,6 @@ layout: null
       "eu_term_reason": "anonymous image before 1900",
       "rights_status": "ok",
       "cropped": false
-    },
-    {
-      "media_slot_id": "ML-CPA.masterclass-6",
-      "asset_id": "wikimedia:File:Tableau de résultats au test de Binet-Simon.jpg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/1ab95a4cc1ab40a2.webp",
-      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tableau_de_r%C3%A9sultats_au_test_de_Binet-Simon.jpg",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Tableau_de_r%C3%A9sultats_au_test_de_Binet-Simon.jpg",
-      "title": "Tableau de résultats au test de Binet-Simon",
-      "alt_text": "A printed 1911 table of Binet–Simon test results from two Paris schools: rows of test tasks cross-referenced with pass rates (out of 10) for each age group.",
-      "author": "Alfred Binet",
-      "licence": "PD-old-70",
-      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "provider": "Wikimedia Commons",
-      "credit_line": "Alfred Binet · Wikimedia Commons",
-      "author_death_year": 1911,
-      "eu_term_ok": true,
-      "eu_term_reason": "Author died 1911; 1911+70 < 2026: public domain in the EU.",
-      "rights_status": "ok",
-      "cropped": false
-    },
-    {
-      "media_slot_id": "ML-CPA.lab-1",
-      "asset_id": "wikimedia:File:Proposed Process Chart for First Orders, 1921.jpg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/49671848d45566b1.webp",
-      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Proposed_Process_Chart_for_First_Orders%2C_1921.jpg",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Proposed_Process_Chart_for_First_Orders,_1921.jpg",
-      "title": "Proposed Process Chart for First Orders, 1921",
-      "alt_text": "A 1921 Gilbreth 'proposed process chart' for first orders: a short vertical flow of numbered steps for preparing a purchase order, each with a line of description.",
-      "author": "Frank B. Gilbreth and Lillian M. Gilbreth",
-      "licence": "PD-old-70",
-      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "provider": "Wikimedia Commons",
-      "credit_line": "Frank B. Gilbreth and Lillian M. Gilbreth · Wikimedia Commons",
-      "author_death_year": 1972,
-      "eu_term_ok": false,
-      "eu_term_reason": "author death year 1972: EU term runs through 2042 — Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only",
-      "rights_status": "flagged",
-      "cropped": false
-    },
-    {
-      "media_slot_id": "ML-CPA.lab-2",
-      "asset_id": "wikimedia:File:Drafting room methods (1918) (14778398165).jpg",
-      "asset_url": "/creativity-techniques-uem/assets/images/deck-media/aa4c4294c2dad0b2.webp",
-      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Drafting_room_methods_%281918%29_%2814778398165%29.jpg",
-      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Drafting_room_methods_(1918)_(14778398165).jpg",
-      "title": "Drafting room methods (1918) (14778398165)",
-      "alt_text": "Historic drafting-room methods plate from 1918 showing workstations.",
-      "author": "Charles Dickey Collins",
-      "licence": "NoC-US+EU-checked",
-      "licence_url": "https://www.flickr.com/commons/usage/",
-      "provider": "Wikimedia Commons",
-      "credit_line": "Charles Dickey Collins · Wikimedia Commons",
-      "author_death_year": null,
-      "eu_term_ok": true,
-      "eu_term_reason": "Published 1918; Internet Archive no restrictions.",
-      "rights_status": "ok",
-      "cropped": false
     }
   ],
   "slides": [
@@ -208,21 +94,13 @@ layout: null
       "slide_id": "cover",
       "slide_role": "unit_cover",
       "background_kind": "curated",
-      "heading": "Master Lecture · Creative process analysis",
-      "sentence": "Eight steps. Two lenses. One process trail. Critical always.",
-      "prompt": "Transversal analysis guide · language / medium / support + circulation",
-      "quote": "Eight steps. Two lenses. One process trail. Critical always.",
-      "quote_origin": "tao_invented",
-      "semantic_tags": {
-        "themes": [
-          "creativity-techniques",
-          "special-analysis",
-          "process"
-        ]
-      },
-      "image_brief": "A generic iterative-process diagram (plan, design, implement, test, evaluate, loop back): a process trail drawn as a cycle, the object this lecture teaches you to analyse.",
-      "asset_id": "wikimedia:File:Iterative Process Diagram.svg",
-      "media_slot_id": "ML-CPA.cover"
+      "heading": "Creative process analysis",
+      "sentence": "Read the making before you praise the result.",
+      "prompt": "Eight steps. Two lenses. The critical step is mandatory.",
+      "image_brief": "Leonardo flying-machine studies, c. 1505: a trail of attempts on one sheet, the making this lecture teaches you to read before the finished object.",
+      "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1505.jpg",
+      "media_slot_id": "ML-CPA.cover",
+      "notes": "- Start from the sketches, not from a famous result.\n- Tell the group the eight-step card comes next.\nAsk: What can you see of the making here that a finished machine would hide?"
     },
     {
       "slide_id": "analysis-opener",
@@ -236,40 +114,50 @@ layout: null
     {
       "slide_id": "analysis-model",
       "slide_role": "analysis_model",
-      "background_kind": "curated",
-      "heading": "Eight steps (guide)",
-      "sentence": "Describe → Inventory → Forms → Origin → Context → Meaning → Critical → Circulation.",
-      "prompt": "Step 7 (critical) is mandatory. A clean diary without power questions fails.",
-      "image_brief": "Frank and Lillian Gilbreth's standard symbols for process charts, 1921: a notation for recording every step of a process in order, before anyone judges it.",
-      "asset_id": "wikimedia:File:Standard Symbols for Process Charts (1), 1921.jpg",
-      "media_slot_id": "ML-CPA.analysis-model"
+      "layout": "graphic",
+      "background_kind": "geometrical",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-10-eight-steps-3de5d459.svg",
+      "background_alt": "Course diagram of eight steps in two columns: Describe, Inventory, Forms, Origin, Context, Meaning, Critical, Circulation. Step 7, Critical, is marked in red. A line says that without step 7 the card fails.",
+      "heading": "Eight steps",
+      "citation": {
+        "label": "Course diagram",
+        "href": "/lessons/en/master-lectures/creative-process-analysis/"
+      },
+      "notes": "- Read the eight steps aloud, in order.\n- Stop on step 7: without a critical sentence the card fails.\nAsk: Which step do people skip when they only praise the result?"
     },
     {
       "slide_id": "masterclass-1",
       "slide_role": "masterclass",
-      "background_kind": "curated",
-      "heading": "1 · Describe the process first",
-      "sentence": "Say what happened — task, sequence, tools — before you praise the result.",
-      "image_brief": "Gilbreth process chart of the 'present method' for ordering blank forms, 1921: the task and its sequence written down step by step before a better method is proposed.",
-      "asset_id": "wikimedia:File:Process Chart for Ordering Blank Forms - Present Method, 1921.jpg",
-      "media_slot_id": "ML-CPA.masterclass-1"
+      "layout": "graphic",
+      "background_kind": "geometrical",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-11-describe-first-e6c2818b.svg",
+      "background_alt": "Course diagram: three boxes, Task, Sequence and Tools, lead by an arrow to a later box marked Result.",
+      "heading": "Describe the process first",
+      "citation": {
+        "label": "Course diagram",
+        "href": "/lessons/en/master-lectures/creative-process-analysis/"
+      },
+      "notes": "- Ask for the task, the order of actions, and the tools before any judgement.\n- Praise is not evidence.\nAsk: What was the task, and what happened first?"
     },
     {
       "slide_id": "masterclass-2",
       "slide_role": "masterclass",
       "background_kind": "curated",
-      "heading": "2 · Language ≠ medium ≠ support",
-      "sentence": "Where does the technique act: code, channel/genre, or material/file? Three questions.",
-      "prompt": "Example: constraint cards (language) in a workshop (medium) on paper or an app (support).",
-      "image_brief": "A Jacquard loom with its chain of punched cards (19th-century mechanism, National Museum of Scotland): the pattern code (language), weaving (medium) and card and cloth (support) are three different things.",
+      "heading": "Language, medium, support",
+      "sentence": "Ask three questions: the code, the channel or genre, and the material or file.",
+      "prompt": "On this loom the punched cards carry the pattern. Weaving is the channel. Card and cloth are the support.",
+      "image_brief": "A Jacquard loom with its chain of punched cards: pattern code, weaving, and card or cloth are three different things.",
       "asset_id": "wikimedia:File:A Jacquard loom showing information punchcards, National Museum of Scotland.jpg",
-      "media_slot_id": "ML-CPA.masterclass-2"
+      "media_slot_id": "ML-CPA.masterclass-2",
+      "notes": "- Point at the cards, then the weaving, then the cloth.\n- Do not let students call the screen the medium when they mean the file.\nAsk: In your last project, what was language, what was medium, and what was support?"
     },
     {
       "slide_id": "masterclass-3",
       "slide_role": "masterclass",
-      "background_kind": "curated",
-      "heading": "3 · Open, then close",
+      "background_kind": "geometrical",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-12-open-close-98c847e8.svg",
+      "background_alt": "Course diagram on the right: five paths open from one point, then one red arrow closes toward a single choice.",
+      "heading": "Open, then close",
       "sentence": "A process often needs both: invent many options, then select what fits the brief.",
       "quote": "The same creative act may involve both divergent and convergent thinking.",
       "quote_origin": "page_verified",
@@ -277,29 +165,27 @@ layout: null
         "label": "(Craft 2000, 30)",
         "href": "/lessons/en/master-lectures/creative-process-analysis/#references"
       },
-      "image_brief": "Leonardo flying-machine study (c. 1505): open options on the sheet, then close toward a workable plan.",
       "claims": [
         {
           "text": "The same creative act may involve both divergent and convergent thinking.",
           "cite": "Craft 2000, 30"
         }
       ],
-      "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1505.jpg",
-      "media_slot_id": "ML-CPA.masterclass-3"
+      "notes": "- Open means inventing options. Close means keeping what fits the brief.\n- One job often needs both, more than once.\nSource: (Craft 2000, 30).\nAsk: Where did you open, and where did you close?"
     },
     {
       "slide_id": "masterclass-4",
       "slide_role": "masterclass",
       "background_kind": "curated",
-      "heading": "4 · Divergent is a hallmark — not the whole job",
-      "sentence": "Opening many paths matters; so does closing under constraints.",
+      "heading": "Many paths, one brief",
+      "sentence": "Opening many paths matters. Closing under the brief finishes the job.",
       "quote": "Divergent thinking has been widely regarded as a major hallmark of creativity.",
       "quote_origin": "page_verified",
       "citation": {
         "label": "(Chen 2011, 25)",
         "href": "/lessons/en/master-lectures/creative-process-analysis/#references"
       },
-      "image_brief": "An early-19th-century design for six chairs with scarlet upholstery: many variants opened, but all inside one commission's constraints — divergence is a hallmark, closing under constraint finishes the job.",
+      "image_brief": "Six chairs on one sheet, each a different frame, all sharing the same scarlet upholstery: many variants inside one commission.",
       "asset_id": "wikimedia:File:Design for Six Chairs with Scarlet Upholstery (verso- Sketch for Sofa) MET DP807166.jpg",
       "media_slot_id": "ML-CPA.masterclass-4",
       "claims": [
@@ -307,22 +193,23 @@ layout: null
           "text": "Divergent thinking has been widely regarded as a major hallmark of creativity.",
           "cite": "Chen 2011, 25"
         }
-      ]
+      ],
+      "notes": "- Count the variants. Then name the constraint they share: the same upholstery, one commission.\nSource: (Chen 2011, 25).\nAsk: Which variant would you keep, and what in the brief decides?"
     },
     {
       "slide_id": "masterclass-5",
       "slide_role": "masterclass",
       "background_kind": "curated",
-      "heading": "5 · Process is also material",
-      "sentence": "Composition is not only steps on paper — media and materials shape how ideas get realised.",
+      "heading": "Process is also material",
+      "sentence": "Media and materials shape how an idea gets made, not only the steps on paper.",
       "quote": "As a compositional device and an agent for realising ideas in performance, it, too, has become a material medium in many of our examples.",
       "quote_origin": "page_verified",
       "citation": {
         "label": "(Eckersall, Grehan, and Scheer 2017, 211)",
         "href": "/lessons/en/master-lectures/creative-process-analysis/#references"
       },
-      "prompt": "Convergent/divergent still matters (lesson text); here ask what the medium does to the process.",
-      "image_brief": "Loïe Fuller's Serpentine Dance in a wood engraving of her 'transformations', before 1900: silk, light and movement are the material in which the idea is composed.",
+      "prompt": "Silk, light and movement are the material of this dance.",
+      "image_brief": "Loïe Fuller's Serpentine Dance in eight panels: silk, light and movement are the material in which the idea is composed.",
       "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
       "media_slot_id": "ML-CPA.masterclass-5",
       "claims": [
@@ -330,13 +217,16 @@ layout: null
           "text": "As a compositional device and an agent for realising ideas in performance, it, too, has become a material medium in many of our examples.",
           "cite": "Eckersall, Grehan, and Scheer 2017, 211"
         }
-      ]
+      ],
+      "notes": "- Ask what the silk does that a written plan cannot.\nSource: (Eckersall, Grehan, and Scheer 2017, 211).\nAsk: What material carried the process you are analysing?"
     },
     {
       "slide_id": "masterclass-6",
       "slide_role": "masterclass",
-      "background_kind": "curated",
-      "heading": "6 · Critical: a score is not the designer",
+      "background_kind": "geometrical",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-13-critical-step-e99d43ff.svg",
+      "background_alt": "Course diagram on the right with three questions: whose labour is visible, who gets credit or pay, and a score is not the designer.",
+      "heading": "Critical: a score is not the designer",
       "sentence": "A fluency score on a toy task does not prove judgement inside a real brief.",
       "quote": "the ability of divergent thinking with a paper clip may tell us little about an individual's talent in music.",
       "quote_origin": "page_verified",
@@ -344,16 +234,14 @@ layout: null
         "label": "(Chen 2011, 26)",
         "href": "/lessons/en/master-lectures/creative-process-analysis/#references"
       },
-      "prompt": "Also ask: whose labour is visible? Does GenAI hide authorship? (C1–C3 hooks)",
-      "image_brief": "Alfred Binet's 1911 table of Binet–Simon test results: pass rates per age group on short tasks, a reminder that a score is not the designer in context.",
-      "asset_id": "wikimedia:File:Tableau de résultats au test de Binet-Simon.jpg",
-      "media_slot_id": "ML-CPA.masterclass-6",
+      "prompt": "Whose labour is visible? Who gets credit or pay?",
       "claims": [
         {
           "text": "the ability of divergent thinking with a paper clip may tell us little about an individual's talent in music.",
           "cite": "Chen 2011, 26"
         }
-      ]
+      ],
+      "notes": "- A score on a short task is not the person at work.\n- Then ask whose labour, credit and pay the process hides.\nSource: (Chen 2011, 26).\nAsk: What would a score miss in the process you are reading?"
     },
     {
       "slide_id": "lab-opener",
@@ -367,26 +255,24 @@ layout: null
     {
       "slide_id": "lab-1",
       "slide_role": "lab_exercise",
-      "background_kind": "curated",
+      "background_kind": "geometrical",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-03-branching-e18a0dc7.svg",
       "heading": "Exercise 1 · Shared process",
-      "sentence": "Fill the 8-step card on the process trail the professor models (Lens A + Lens B).",
+      "sentence": "Fill the eight-step card on the process the professor models. Include both lenses.",
       "portfolio_bound": true,
       "portfolio_trace": "Save the card in the portfolio index.",
-      "image_brief": "Gilbreth's proposed process chart for first orders, 1921: a shared process laid out step by step on one card, the model for filling the 8-step card together.",
-      "asset_id": "wikimedia:File:Proposed Process Chart for First Orders, 1921.jpg",
-      "media_slot_id": "ML-CPA.lab-1"
+      "notes": "- Model one step aloud, then let the group fill the card.\nAsk: What evidence supports your critical sentence?"
     },
     {
       "slide_id": "lab-2",
       "slide_role": "lab_exercise",
-      "background_kind": "curated",
+      "background_kind": "geometrical",
+      "background_url": "/assets/images/fractal-pass-track/ct-pass-05-feedback-86525d56.svg",
       "heading": "Exercise 2 · Your Lab trail",
-      "sentence": "Apply the same card to your own Lab sequence. One critical sentence + one circulation claim.",
+      "sentence": "Use the same card on your own Lab sequence. Write one critical sentence and one circulation claim.",
       "portfolio_bound": true,
-      "portfolio_trace": "Save card + traces — feeds D1 analysis path.",
-      "image_brief": "Second drafting-room methods plate: leave a trail of process marks another reader can follow.",
-      "asset_id": "wikimedia:File:Drafting room methods (1918) (14778398165).jpg",
-      "media_slot_id": "ML-CPA.lab-2"
+      "portfolio_trace": "Save the card and the traces. This feeds the D1 analysis.",
+      "notes": "- Students analyse their own making, not a famous album.\nAsk: Where did recognition change what you made next?"
     },
     {
       "slide_id": "outro",

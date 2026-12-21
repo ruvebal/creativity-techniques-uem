@@ -143,7 +143,13 @@ function withoutKeys(object, keys) {
 }
 
 function isStructural(slide) {
-  return slide.background_kind === 'geometrical' || STRUCTURAL_ROLES.includes(slide.slide_role);
+  // A slide is only forced into the geometric cycle when it declares it explicitly.
+  // A structural role (e.g. `outro`) may opt into a curated image by setting
+  // background_kind: "curated" + asset_id; without those it still falls back to
+  // the geometric cycle.
+  if (slide.background_kind === 'geometrical') return true;
+  if (slide.background_kind === 'curated' && slide.asset_id) return false;
+  return STRUCTURAL_ROLES.includes(slide.slide_role);
 }
 
 /**

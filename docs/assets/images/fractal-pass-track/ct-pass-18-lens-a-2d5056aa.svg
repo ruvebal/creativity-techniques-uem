@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title-ct-pass-18-lens-a desc-ct-pass-18-lens-a">
+  <title id="title-ct-pass-18-lens-a">Language, medium, support</title>
+  <desc id="desc-ct-pass-18-lens-a">On this album, language is cut-and-paste sampling, medium is instrumental hip-hop, and support runs from vinyl to sampler to disc.</desc>
+  <rect width="1600" height="900" fill="#12080c"/>
+  
+  <text x="70" y="100" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFF5F3" text-anchor="start">Three different questions</text>
+  <text x="70" y="152" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#E7C9C4" text-anchor="start">Do not call the disc the medium.</text>
+  <rect x="70" y="230" width="1080" height="140" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="282" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFF5F3" text-anchor="start">Language</text>
+  <text x="98" y="322" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Cut-and-paste sampling</text>
+  <rect x="70" y="400" width="1080" height="140" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="452" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFF5F3" text-anchor="start">Medium</text>
+  <text x="98" y="492" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Instrumental hip-hop · UK press said trip-hop</text>
+  <rect x="70" y="570" width="1080" height="140" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="622" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFF5F3" text-anchor="start">Support</text>
+  <text x="98" y="662" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Vinyl, then sampler, then CD or LP</text>
+
+</svg>

@@ -5,7 +5,8 @@
 **Method:** [`CREATIVE-PROCESS-ANALYSIS-FORGE.mdc`](../CREATIVE-PROCESS-ANALYSIS-FORGE.mdc)  
 **Student method lesson:** `/lessons/en/master-lectures/creative-process-analysis/`  
 **Student case lesson:** `/lessons/en/master-lectures/creative-process-analysis-endtroducing/`  
-**Student deck:** `/master-lectures/creative-process-analysis/`  
+**Student deck:** `/master-lectures/creative-process-analysis-endtroducing/`  
+**Method deck:** `/master-lectures/creative-process-analysis/`  
 **Case handout:** `/printables/en/endtroducing-sampling-case-handout/`  
 **Research pack:** `~/src/profield/runs/sampling-collage-politics/20261217-endtroducing-case/`
 
@@ -18,7 +19,7 @@ Use the existing Master Lecture deck for the method. Use this case as Lab exerci
 ```text
 00–15  Recap 8 steps + Lens A/B from the Master Lecture (do not reteach the whole deck unless they have not seen it)
 15–25  Play 60–90 s of “Midnight in a Perfect World” or “Building Steam…” if you have a licensed classroom copy; otherwise describe without playback
-25–40  Read the Erlewine paragraph aloud; students underline suburb / cut-and-paste / forgotten vinyl / half-familiar dream
+25–40  Read the Erlewine paragraph aloud; students underline suburb / cut-and-paste / forgotten vinyl / half-familiar dream. Case deck: “Collage as a way of making music”, then “The collage of mistakes”. No lab-time opening slide.
 40–70  Walk steps 1–5. For step 4, project the Menil original collages, then one printed MoMA page: *The Hundred Headless Woman*, *A Little Girl Dreams of Taking the Veil*, *A Week of Kindness*. The books include sexual violence and religious parody; keep the looking on cuts, joins, and credit. Do not download the plates onto the course site. Then the Wikipedia process spine (MPC60, Rare Records, obscure-vinyl rule, Glue Factory)
 70–95  Steps 6–8: meaning hypothesis, then mandatory critical politics, then circulation UK→US→imitators
 95–115 Lab: fill the 8-step card on this case OR on their Lab trail

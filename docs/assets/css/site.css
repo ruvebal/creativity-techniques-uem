@@ -870,6 +870,8 @@ html.dark,
 	text-decoration-color: currentColor;
 	text-underline-offset: 2px;
 	color: var(--link) !important;
+	overflow-wrap: break-word;
+	word-break: normal;
 }
 .prose a:hover {
 	color: var(--primary-hover);
@@ -2258,6 +2260,8 @@ html.dark,
 	display: flex;
 	align-items: center;
 	gap: 0.5rem;
+	min-width: 0;
+	max-width: 100%;
 }
 
 .breadcrumb-separator {
@@ -2283,6 +2287,8 @@ html.dark,
 .breadcrumb-current .breadcrumb-text {
 	color: var(--text-primary);
 	font-weight: 500;
+	overflow-wrap: break-word;
+	word-break: normal;
 }
 
 /* ========================================
@@ -2953,9 +2959,12 @@ html.dark,
 }
 
 .lesson-permalink {
+	display: inline-block;
+	max-width: 100%;
 	color: var(--primary);
 	text-decoration: none;
-	word-break: break-all;
+	overflow-wrap: break-word;
+	word-break: normal;
 	transition: color 0.2s ease;
 }
 

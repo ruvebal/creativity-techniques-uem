@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title-ct-pass-11-describe-first desc-ct-pass-11-describe-first">
+  <title id="title-ct-pass-11-describe-first">Describe the process before you praise the result</title>
+  <desc id="desc-ct-pass-11-describe-first">Three boxes: Task, Sequence, Tools. An arrow leads to Result, which comes later.</desc>
+  <rect width="1600" height="900" fill="#12080c"/>
+  
+  <text x="70" y="96" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="600" fill="#FFF5F3" text-anchor="start">Describe first</text>
+  <text x="70" y="148" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#E7C9C4" text-anchor="start">Name the making. Praise comes after.</text>
+  
+  <rect x="70" y="300" width="220" height="170" rx="18" fill="#221016" stroke="#C9C932" stroke-width="3"/>
+  <text x="180" y="398" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="middle">Task</text>
+  <rect x="330" y="300" width="220" height="170" rx="18" fill="#221016" stroke="#C9C932" stroke-width="3"/>
+  <text x="440" y="398" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="middle">Sequence</text>
+  <rect x="590" y="300" width="220" height="170" rx="18" fill="#221016" stroke="#C9C932" stroke-width="3"/>
+  <text x="700" y="398" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="middle">Tools</text>
+  <path d="M830 385 H900" stroke="#FFF5F3" stroke-width="4"/>
+  <polygon points="922,385 896,370 896,400" fill="#FFF5F3"/>
+  <rect x="940" y="300" width="220" height="170" rx="18" fill="#3A1518" stroke="#C93532" stroke-width="3"/>
+  <text x="1050" y="382" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="middle">Result</text>
+  <text x="1050" y="424" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="middle">later</text>
+  <text x="70" y="560" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFF5F3" text-anchor="start">What happened, in order, with what.</text>
+
+</svg>

@@ -1,6 +1,6 @@
 {
   "schema": "autopilot-assets/v1",
-  "note": "Private rights registry and autopilot acceptance (AUTOPILOT.md §2). Read by scripts/rehydrate-student-media.mjs and scripts/validate-decks.mjs; never published. Rights fields are read from the Commons file page (API extmetadata), not from search snippets. Every bound asset has a record here with raw_title (A6/F3). rights_status here is the curator's verdict: 'flagged' always wins over rightsVerdict at rehydration. EX4 (2026-10-05): picks checked locally with a vision model and recorded in PHASE-EX4-REPORT.md. Every bound asset has a record here with raw_title (A6/F3). rights_status here is the curator's verdict: 'flagged' always wins over rightsVerdict at rehydration. EX4 (2026-10-05): picks checked locally with a vision model and recorded in PHASE-EX4-REPORT.md.",
+  "note": "Private rights registry and autopilot acceptance (AUTOPILOT.md \u00a72). Read by scripts/rehydrate-student-media.mjs and scripts/validate-decks.mjs; never published. Rights fields are read from the Commons file page (API extmetadata), not from search snippets. Every bound asset has a record here with raw_title (A6/F3). rights_status here is the curator's verdict: 'flagged' always wins over rightsVerdict at rehydration. EX4 (2026-10-05): picks checked locally with a vision model and recorded in PHASE-EX4-REPORT.md. Every bound asset has a record here with raw_title (A6/F3). rights_status here is the curator's verdict: 'flagged' always wins over rightsVerdict at rehydration. EX4 (2026-10-05): picks checked locally with a vision model and recorded in PHASE-EX4-REPORT.md.",
   "assets": [
     {
       "asset_id": "wikimedia:File:Leonardo da Vinci - 1860,0616.98, Two studies of the Virgin and Child with a cat and three studies of the Child with a cat.jpg",
@@ -39,12 +39,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Leonardo da Vinci, studies of the Virgin and Child with a cat, c. 1478–81: one sheet holds many trial poses before one is chosen, so creativity reads as paced work, not a flash of talent.",
+      "brief": "Leonardo da Vinci, studies of the Virgin and Child with a cat, c. 1478\u201381: one sheet holds many trial poses before one is chosen, so creativity reads as paced work, not a flash of talent.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "Based on the image provided, here is a literal description:\n\nThis is a photograph of a Renaissance-era drawing executed in brown ink and wash on paper, depicting several studies of figures, including a woman holding a child, a profile of a face, and various poses of infants. Visible text at the bottom of the mount includes the catalog numbers \"B.B. 1024\" and \"F.&F. 98,\" the name \"LEONARDO DA VINCI,\" and a ruler marked \"BRITISH MUSEUM.\" No person's face is clearly identifiable as a specific individual, as the figures are generic studies.",
       "origin": "EX4 autopilot pick for U1 cover",
-      "brief_title": "Leonardo da Vinci, studies of the Virgin and Child with a cat, c. 1478–81"
+      "brief_title": "Leonardo da Vinci, studies of the Virgin and Child with a cat, c. 1478\u201381"
     },
     {
       "asset_id": "wikimedia:File:Beat the Whites with the Red Wedge.jpg",
@@ -56,7 +56,7 @@
       ],
       "title": "Beat the Whites with the Red Wedge",
       "raw_title": "File:Beat the Whites with the Red Wedge.jpg",
-      "alt_text": "El Lissitzky's 1919–20 poster: a sharp red triangle drives into a white circle on a black and white field, with Russian words placed along the shapes.",
+      "alt_text": "El Lissitzky's 1919\u201320 poster: a sharp red triangle drives into a white circle on a black and white field, with Russian words placed along the shapes.",
       "author": "El Lissitzky",
       "author_death_year": 1941,
       "licence": "PD-old-70",
@@ -75,12 +75,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "El Lissitzky, Beat the Whites with the Red Wedge, 1919–20: a poster whose language (geometric signs), medium (political poster) and support (printed sheet) can be named at a glance.",
+      "brief": "El Lissitzky, Beat the Whites with the Red Wedge, 1919\u201320: a poster whose language (geometric signs), medium (political poster) and support (printed sheet) can be named at a glance.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a graphic print or poster featuring bold, abstract geometric shapes in red, black, and white, including a large red triangle, a white circle, and various lines and rectangles. The image contains Cyrillic text: \"КЛИНОМ КРАСНЫМ\" (With a Red Wedge) on the left, \"БЕЙ БЕЛЫХ\" (Beat the Whites) on the right, and smaller text at the bottom reading \"N 19 ЛИТИЗАТ ПОЛИТУПРАВЛЕНИЯ ЗАПФРОНТА\" and \"УНОВИС\". No person's face is visible or identifiable in the image.",
+      "vision_description": "This is a graphic print or poster featuring bold, abstract geometric shapes in red, black, and white, including a large red triangle, a white circle, and various lines and rectangles. The image contains Cyrillic text: \"\u041a\u041b\u0418\u041d\u041e\u041c \u041a\u0420\u0410\u0421\u041d\u042b\u041c\" (With a Red Wedge) on the left, \"\u0411\u0415\u0419 \u0411\u0415\u041b\u042b\u0425\" (Beat the Whites) on the right, and smaller text at the bottom reading \"N 19 \u041b\u0418\u0422\u0418\u0417\u0410\u0422 \u041f\u041e\u041b\u0418\u0422\u0423\u041f\u0420\u0410\u0412\u041b\u0415\u041d\u0418\u042f \u0417\u0410\u041f\u0424\u0420\u041e\u041d\u0422\u0410\" and \"\u0423\u041d\u041e\u0412\u0418\u0421\". No person's face is visible or identifiable in the image.",
       "origin": "EX4 autopilot pick for U1 analysis-model",
-      "brief_title": "El Lissitzky, Beat the Whites with the Red Wedge, 1919–20"
+      "brief_title": "El Lissitzky, Beat the Whites with the Red Wedge, 1919\u201320"
     },
     {
       "asset_id": "wikimedia:File:Studies for the Libyan Sibyl (recto); Studies for the Libyan Sibyl and a small Sketch for a Seated Figure (verso) MET DP807402.jpg",
@@ -114,17 +114,17 @@
       "flag_reason": null,
       "commons_licence": "CC0",
       "commons_artist": "Michelangelo",
-      "date": "circa 1510date QS:P571,+1510-00-00T00:00:00Z/9,P1480,Q5727902–11",
+      "date": "circa 1510date QS:P571,+1510-00-00T00:00:00Z/9,P1480,Q5727902\u201311",
       "cropped": false,
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Michelangelo, a sheet of studies connected with the Libyan Sibyl, c. 1510–11: a large worked-up leg study beside two small trial sketches of a seated figure — options opened quickly, one carried through in detail.",
+      "brief": "Michelangelo, a sheet of studies connected with the Libyan Sibyl, c. 1510\u201311: a large worked-up leg study beside two small trial sketches of a seated figure \u2014 options opened quickly, one carried through in detail.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a monochrome drawing, likely executed in charcoal or soft pencil on aged, textured paper. It depicts a study of a human figure's lower body and legs in a dynamic pose, with smaller, less detailed studies of figures in the upper right and lower right corners. Visible text includes the number \"56\" in the top right corner and \"n° 2\" near the bottom center. No person's face is clearly identifiable in any of the figures.",
+      "vision_description": "This is a monochrome drawing, likely executed in charcoal or soft pencil on aged, textured paper. It depicts a study of a human figure's lower body and legs in a dynamic pose, with smaller, less detailed studies of figures in the upper right and lower right corners. Visible text includes the number \"56\" in the top right corner and \"n\u00b0 2\" near the bottom center. No person's face is clearly identifiable in any of the figures.",
       "origin": "EX4 autopilot pick for U1 masterclass-1",
-      "brief_title": "Michelangelo, a sheet of studies connected with the Libyan Sibyl, c. 1510–11"
+      "brief_title": "Michelangelo, a sheet of studies connected with the Libyan Sibyl, c. 1510\u201311"
     },
     {
       "asset_id": "wikimedia:File:GemPaperClipAdvertisementJan1893.png",
@@ -203,12 +203,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Auguste Rodin, The Thinker (modelled 1880–81): a figure halted in thought before any tool is picked up, to picture framing the unclear problem before choosing a technique.",
+      "brief": "Auguste Rodin, The Thinker (modelled 1880\u201381): a figure halted in thought before any tool is picked up, to picture framing the unclear problem before choosing a technique.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a photograph of a bronze sculpture depicting a nude male figure in a seated, contemplative pose, with his right elbow resting on his left knee and his chin supported by his hand. The figure’s muscular anatomy is highly detailed, and the base appears rough and abstract, contrasting with the smoothness of the body. There is no visible text, and while the face is clearly rendered, it is not identifiable as a specific real person.",
+      "vision_description": "This is a photograph of a bronze sculpture depicting a nude male figure in a seated, contemplative pose, with his right elbow resting on his left knee and his chin supported by his hand. The figure\u2019s muscular anatomy is highly detailed, and the base appears rough and abstract, contrasting with the smoothness of the body. There is no visible text, and while the face is clearly rendered, it is not identifiable as a specific real person.",
       "origin": "EX4 autopilot pick for U1 masterclass-4",
-      "brief_title": "Auguste Rodin, The Thinker (modelled 1880–81)"
+      "brief_title": "Auguste Rodin, The Thinker (modelled 1880\u201381)"
     },
     {
       "asset_id": "wikimedia:File:Pocket set of drawing instruments MET DP232308.jpg",
@@ -238,15 +238,15 @@
       "flag_reason": null,
       "commons_licence": "CC0",
       "commons_artist": "Creator:Peter Dollond",
-      "date": "circa 1755date QS:P571,+1755-00-00T00:00:00Z/9,P1480,Q5727902–60",
+      "date": "circa 1755date QS:P571,+1755-00-00T00:00:00Z/9,P1480,Q5727902\u201360",
       "cropped": false,
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "A pocket set of drawing instruments by Peter Dollond, London, c. 1755: tools that extend the hand but do not decide the line — a technique serves judgement, it does not replace it.",
+      "brief": "A pocket set of drawing instruments by Peter Dollond, London, c. 1755: tools that extend the hand but do not decide the line \u2014 a technique serves judgement, it does not replace it.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a photograph of an antique drafting or surveying instrument set, including a brass ruler with markings, a white scale bar inscribed with \"Galland London,\" and several precision metal tools such as dividers and scribes. The set is housed in a decorative green tortoiseshell-patterned case with a hinged lid, which is open to reveal internal compartments. No person’s face is visible in the image.",
+      "vision_description": "This is a photograph of an antique drafting or surveying instrument set, including a brass ruler with markings, a white scale bar inscribed with \"Galland London,\" and several precision metal tools such as dividers and scribes. The set is housed in a decorative green tortoiseshell-patterned case with a hinged lid, which is open to reveal internal compartments. No person\u2019s face is visible in the image.",
       "origin": "EX4 autopilot pick for U1 masterclass-5",
       "brief_title": "A pocket set of drawing instruments by Peter Dollond, London, c. 1755"
     },
@@ -305,9 +305,9 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": false,
-      "eu_term_reason": "author death year 1968: EU term runs through 2038; photograph: Stieglitz d. 1946 (EU term expired 2016); depicted readymade: Duchamp d. 1968 (EU term to 2038) — whether a mass-produced urinal carries Duchamp's copyright is doubtful, but the claim cannot be cleared here",
+      "eu_term_reason": "author death year 1968: EU term runs through 2038; photograph: Stieglitz d. 1946 (EU term expired 2016); depicted readymade: Duchamp d. 1968 (EU term to 2038) \u2014 whether a mass-produced urinal carries Duchamp's copyright is doubtful, but the claim cannot be cleared here",
       "rights_status": "flagged",
-      "flag_reason": "author death year 1968: EU term runs through 2038; photograph: Stieglitz d. 1946 (EU term expired 2016); depicted readymade: Duchamp d. 1968 (EU term to 2038) — whether a mass-produced urinal carries Duchamp's copyright is doubtful, but the claim cannot be cleared here",
+      "flag_reason": "author death year 1968: EU term runs through 2038; photograph: Stieglitz d. 1946 (EU term expired 2016); depicted readymade: Duchamp d. 1968 (EU term to 2038) \u2014 whether a mass-produced urinal carries Duchamp's copyright is doubtful, but the claim cannot be cleared here",
       "commons_licence": "Public domain",
       "commons_artist": "Marcel Duchamp / Alfred Stieglitz",
       "date": "1917date QS:P571,+1917-00-00T00:00:00Z/9",
@@ -315,7 +315,7 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Marcel Duchamp, Fountain, 1917, in Alfred Stieglitz's photograph: a factory urinal signed 'R. Mutt' that changes meaning when it moves into an art exhibition — the readymade students research.",
+      "brief": "Marcel Duchamp, Fountain, 1917, in Alfred Stieglitz's photograph: a factory urinal signed 'R. Mutt' that changes meaning when it moves into an art exhibition \u2014 the readymade students research.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "This is a black-and-white photograph of a white ceramic urinal mounted on a pedestal, viewed from the front. The urinal has the text \"R. Mutt 1917\" handwritten in black ink on its left side. A paper tag with illegible text hangs from the left mounting bracket. No person's face is visible in the image.",
@@ -323,16 +323,16 @@
       "brief_title": "Marcel Duchamp, Fountain, 1917, in Alfred Stieglitz's photograph"
     },
     {
-      "asset_id": "wikimedia:File:Theo van Doesburg and Kurt Schwitters, Kleine Dada Soirée (Small Dada Evening), 1922, NGA 154076.jpg",
+      "asset_id": "wikimedia:File:Theo van Doesburg and Kurt Schwitters, Kleine Dada Soir\u00e9e (Small Dada Evening), 1922, NGA 154076.jpg",
       "assignments": [
         {
           "project_id": "tc",
           "unit_id": "U1"
         }
       ],
-      "title": "Kleine Dada Soirée (Small Dada Evening)",
-      "raw_title": "File:Theo van Doesburg and Kurt Schwitters, Kleine Dada Soirée (Small Dada Evening), 1922, NGA 154076.jpg",
-      "alt_text": "The 1922 Kleine Dada Soirée poster: words in German, Dutch and French, in many sizes, typefaces and directions, jumbled around giant red letters spelling 'DADA'.",
+      "title": "Kleine Dada Soir\u00e9e (Small Dada Evening)",
+      "raw_title": "File:Theo van Doesburg and Kurt Schwitters, Kleine Dada Soir\u00e9e (Small Dada Evening), 1922, NGA 154076.jpg",
+      "alt_text": "The 1922 Kleine Dada Soir\u00e9e poster: words in German, Dutch and French, in many sizes, typefaces and directions, jumbled around giant red letters spelling 'DADA'.",
       "author": "Theo van Doesburg and Kurt Schwitters",
       "author_death_year": 1948,
       "licence": "CC0",
@@ -351,12 +351,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Theo van Doesburg and Kurt Schwitters, Kleine Dada Soirée poster, 1922: Dada typography that scrambles the rules of the poster, a Dada tactic students can link to a studio technique.",
+      "brief": "Theo van Doesburg and Kurt Schwitters, Kleine Dada Soir\u00e9e poster, 1922: Dada typography that scrambles the rules of the poster, a Dada tactic students can link to a studio technique.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "This is a printed poster or broadside, likely from the early 20th century, featuring a chaotic collage of text in multiple languages (primarily German and Dutch) overlaid on a background of bold red diagonal stripes. The typography is highly experimental, with words of varying sizes, orientations, and fonts jumbled together to create a dynamic, fragmented composition. No person's face is visible; the image consists entirely of abstract graphic elements and typographic design.",
       "origin": "EX4 autopilot pick for U1 lab-2",
-      "brief_title": "Theo van Doesburg and Kurt Schwitters, Kleine Dada Soirée poster, 1922"
+      "brief_title": "Theo van Doesburg and Kurt Schwitters, Kleine Dada Soir\u00e9e poster, 1922"
     },
     {
       "asset_id": "wikimedia:File:Darwin Tree 1837.png",
@@ -387,7 +387,7 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Charles Darwin's 'I think' sketch in Notebook B, 1837: a branching tree that opens many lines and lets most of them end — generation and selection in one drawing.",
+      "brief": "Charles Darwin's 'I think' sketch in Notebook B, 1837: a branching tree that opens many lines and lets most of them end \u2014 generation and selection in one drawing.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "This is a photograph of a historical handwritten document on aged, yellowed paper. It features a central, branching tree-like diagram with nodes labeled A, B, C, and D, surrounded by extensive cursive text in English, including phrases like \"I think\" and \"The first gradation.\" No person's face is visible in the image.",
@@ -459,10 +459,10 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Concept-art sheet for the Blender Studio short Sprite Fright (2021): many labelled variants of one character's head rendered side by side before one is chosen — generate first, then select.",
+      "brief": "Concept-art sheet for the Blender Studio short Sprite Fright (2021): many labelled variants of one character's head rendered side by side before one is chosen \u2014 generate first, then select.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This image is a digital character expression sheet, likely from a video game or animation production, displaying 16 different facial expressions of a stylized female character with voluminous orange hair, pink top, and pearl necklace. The expressions are labeled with handwritten-style text above each portrait (e.g., “Default,” “Amused,” “Smile,” “Frown,” “Shout,” “Disgust,” “Shocked,” “Pout,” “Uh,” “Uhhhh”), arranged in two rows against a plain gray background. No real person’s face is identifiable — the character is clearly a 3D-rendered or digitally illustrated fictional model.",
+      "vision_description": "This image is a digital character expression sheet, likely from a video game or animation production, displaying 16 different facial expressions of a stylized female character with voluminous orange hair, pink top, and pearl necklace. The expressions are labeled with handwritten-style text above each portrait (e.g., \u201cDefault,\u201d \u201cAmused,\u201d \u201cSmile,\u201d \u201cFrown,\u201d \u201cShout,\u201d \u201cDisgust,\u201d \u201cShocked,\u201d \u201cPout,\u201d \u201cUh,\u201d \u201cUhhhh\u201d), arranged in two rows against a plain gray background. No real person\u2019s face is identifiable \u2014 the character is clearly a 3D-rendered or digitally illustrated fictional model.",
       "origin": "EX3: existing U2 Masterclass 1 binding kept (variant sheet matches 'Generate, then select'); accepted in review-state for tc/U2; EX4: re-briefed and vision-checked",
       "brief_title": "Concept-art sheet for the Blender Studio short Sprite Fright (2021)"
     },
@@ -512,7 +512,7 @@
       ],
       "title": "Sombrero negro (Dudas)",
       "raw_title": "File:Sombrero negro (Dudas).jpg",
-      "alt_text": "A workshop board headed 'Sombrero negro (Dudas)' — the black thinking hat — asking 'What are the doubts? What are the risks?', with coloured sticky-note answers below.",
+      "alt_text": "A workshop board headed 'Sombrero negro (Dudas)' \u2014 the black thinking hat \u2014 asking 'What are the doubts? What are the risks?', with coloured sticky-note answers below.",
       "author": "NMontoya (WMCO)",
       "author_death_year": null,
       "licence": "CC-BY-4.0",
@@ -534,7 +534,7 @@
       "brief": "A Six Thinking Hats session board for the black hat ('doubts': what are the risks?), Wikimedia Colombia workshop, 2025: a role tool that stages one mode of thinking at a time.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a photograph of a whiteboard or wall covered with handwritten notes and colorful sticky notes. The main heading at the top reads \"Sombreno Negro (Dudas)\" followed by questions like \"¿Cuáles son las dudas?\" and \"¿Cuáles son los riesgos?\". Below, there are multiple small sticky notes in blue, orange, pink, green, and red, each containing handwritten text in Spanish, likely brainstorming ideas or questions related to a project or discussion. No person's face is visible in the image.",
+      "vision_description": "This is a photograph of a whiteboard or wall covered with handwritten notes and colorful sticky notes. The main heading at the top reads \"Sombreno Negro (Dudas)\" followed by questions like \"\u00bfCu\u00e1les son las dudas?\" and \"\u00bfCu\u00e1les son los riesgos?\". Below, there are multiple small sticky notes in blue, orange, pink, green, and red, each containing handwritten text in Spanish, likely brainstorming ideas or questions related to a project or discussion. No person's face is visible in the image.",
       "origin": "EX4 autopilot pick for U2 masterclass-4",
       "brief_title": "A Six Thinking Hats session board for the black hat ('doubts'"
     },
@@ -607,10 +607,10 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Vincent van Gogh, Self-Portrait with Bandaged Ear, 1889: the icon of the 'tortured genius' myth that this slide questions — workshops train practice, they do not manufacture genius.",
+      "brief": "Vincent van Gogh, Self-Portrait with Bandaged Ear, 1889: the icon of the 'tortured genius' myth that this slide questions \u2014 workshops train practice, they do not manufacture genius.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a painting depicting a man with dark hair, wearing a blue cap and a green coat, with a white bandage wrapped around his head and neck. The background features a light green wall with a colorful Japanese-style print or poster hanging on it, showing figures in traditional attire. There is no visible text in the image, and while the man’s face is clearly rendered, it is not identifiable as a specific known individual without external context.",
+      "vision_description": "This is a painting depicting a man with dark hair, wearing a blue cap and a green coat, with a white bandage wrapped around his head and neck. The background features a light green wall with a colorful Japanese-style print or poster hanging on it, showing figures in traditional attire. There is no visible text in the image, and while the man\u2019s face is clearly rendered, it is not identifiable as a specific known individual without external context.",
       "origin": "EX4 autopilot pick for U2 masterclass-6",
       "brief_title": "Vincent van Gogh, Self-Portrait with Bandaged Ear, 1889"
     },
@@ -624,7 +624,7 @@
       ],
       "title": "Kodo Sawaki, zazen",
       "raw_title": "File:Kodo Sawaki Zazen.jpg",
-      "alt_text": "Black-and-white photograph of the Zen teacher Kōdō Sawaki seated cross-legged in robes, upright and still, hands resting in his lap in meditation.",
+      "alt_text": "Black-and-white photograph of the Zen teacher K\u014dd\u014d Sawaki seated cross-legged in robes, upright and still, hands resting in his lap in meditation.",
       "author": "Unknown photographer (c. 1920)",
       "author_death_year": null,
       "licence": "PD-EU",
@@ -633,9 +633,9 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Kodo_Sawaki_Zazen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": true,
-      "eu_term_reason": "anonymous photograph c. 1920; identifiable sitter (Kōdō Sawaki, public religious teacher, d. 1965)",
+      "eu_term_reason": "anonymous photograph c. 1920; identifiable sitter (K\u014dd\u014d Sawaki, public religious teacher, d. 1965)",
       "rights_status": "flagged",
-      "flag_reason": "anonymous photograph c. 1920; identifiable sitter (Kōdō Sawaki, public religious teacher, d. 1965)",
+      "flag_reason": "anonymous photograph c. 1920; identifiable sitter (K\u014dd\u014d Sawaki, public religious teacher, d. 1965)",
       "commons_licence": "Public domain",
       "commons_artist": "Unknown authorUnknown author",
       "date": "1920-01-01",
@@ -643,12 +643,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Kōdō Sawaki seated in zazen, c. 1920: still, upright meditation with attention on breath and body, the posture of the guided concentration that opens the Lab.",
+      "brief": "K\u014dd\u014d Sawaki seated in zazen, c. 1920: still, upright meditation with attention on breath and body, the posture of the guided concentration that opens the Lab.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "This is a black-and-white photograph of an elderly, bald man seated in a formal, cross-legged posture. He wears traditional layered robes with visible stitching and texture, and his hands are clasped together in his lap. His face is clearly visible and identifiable as an individual, showing deep wrinkles and a solemn expression; there is no visible text in the image.",
       "origin": "EX4 autopilot pick for U2 lab-1",
-      "brief_title": "Kōdō Sawaki seated in zazen, c. 1920"
+      "brief_title": "K\u014dd\u014d Sawaki seated in zazen, c. 1920"
     },
     {
       "asset_id": "wikimedia:File:Gliding flight, Wright Glider, Kitty Hawk, NC. 1902.10459 A.S..jpg",
@@ -686,7 +686,7 @@
       "brief": "The Wright brothers' 1902 glider in flight at Kitty Hawk: an idea made visible in material, learned from, and changed from the year before.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a black-and-white photograph showing an early biplane in flight against a cloudy sky. A pilot wearing a light-colored shirt and dark cap is visible seated in the open cockpit, leaning forward with hands on the controls. The aircraft features two sets of wings connected by struts and wires, with a tail assembly at the rear; no text is visible, and the pilot’s face is not clearly identifiable due to distance and image resolution.",
+      "vision_description": "This is a black-and-white photograph showing an early biplane in flight against a cloudy sky. A pilot wearing a light-colored shirt and dark cap is visible seated in the open cockpit, leaning forward with hands on the controls. The aircraft features two sets of wings connected by struts and wires, with a tail assembly at the rear; no text is visible, and the pilot\u2019s face is not clearly identifiable due to distance and image resolution.",
       "origin": "EX4 autopilot pick for U3 cover",
       "brief_title": "The Wright brothers' 1902 glider in flight at Kitty Hawk"
     },
@@ -723,12 +723,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Theo van Doesburg, a study for Composition (The Cow), c. 1917–18: an intermediate version in which the cow is already reduced to lines and masses — one step of a development whose next version tried to learn something new.",
+      "brief": "Theo van Doesburg, a study for Composition (The Cow), c. 1917\u201318: an intermediate version in which the cow is already reduced to lines and masses \u2014 one step of a development whose next version tried to learn something new.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "Based on the visual evidence, here is a literal description of the image:\n\nThis is a monochromatic drawing, likely executed in charcoal or soft pencil on aged, off-white paper, depicting the abstracted, skeletal form of a quadruped animal, possibly a horse or cow, with its head lowered. The artwork consists of loose, expressive lines and shading that suggest the animal's musculature and structure rather than providing realistic detail. There is a small, handwritten numeral \"3\" visible in the lower-left quadrant of the paper, and no human faces are present in the image.",
       "origin": "EX4 autopilot pick for U3 analysis-model",
-      "brief_title": "Theo van Doesburg, a study for Composition (The Cow), c. 1917–18"
+      "brief_title": "Theo van Doesburg, a study for Composition (The Cow), c. 1917\u201318"
     },
     {
       "asset_id": "wikimedia:File:Maqueta polifunicular.jpg",
@@ -744,8 +744,8 @@
       ],
       "title": "Maqueta polifunicular",
       "raw_title": "File:Maqueta polifunicular.jpg",
-      "alt_text": "Early-1900s photograph of Gaudí's hanging model for the Colonia Güell church: strings loaded with small sacks of weight hang from the ceiling, with paper draped over them to show the inverted form.",
-      "author": "Unknown photographer (Gaudí workshop, c. 1908)",
+      "alt_text": "Early-1900s photograph of Gaud\u00ed's hanging model for the Colonia G\u00fcell church: strings loaded with small sacks of weight hang from the ceiling, with paper draped over them to show the inverted form.",
+      "author": "Unknown photographer (Gaud\u00ed workshop, c. 1908)",
       "author_death_year": null,
       "licence": "PD-EU",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -753,7 +753,7 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Maqueta_polifunicular.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": true,
-      "eu_term_reason": "anonymous photograph c. 1898–1908; model by Antoni Gaudí (d. 1926)",
+      "eu_term_reason": "anonymous photograph c. 1898\u20131908; model by Antoni Gaud\u00ed (d. 1926)",
       "rights_status": "ok",
       "flag_reason": null,
       "commons_licence": "Public domain",
@@ -763,12 +763,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Antoni Gaudí's hanging string-and-weight model for the Colonia Güell church, photographed c. 1908: a rough model built early to ask a structural question in material form.",
+      "brief": "Antoni Gaud\u00ed's hanging string-and-weight model for the Colonia G\u00fcell church, photographed c. 1908: a rough model built early to ask a structural question in material form.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a black-and-white photograph showing a large, ornate ceremonial object or structure suspended from the ceiling of an indoor space, possibly a museum or exhibition hall. The object features layered fabric panels with numerous hanging tassels, beads, or small ornaments, creating a dense, textured appearance. A person’s face is not clearly identifiable in the image; only their lower body and part of their torso are visible on the right side, standing near the base of the structure. There is no visible text in the photograph.",
+      "vision_description": "This is a black-and-white photograph showing a large, ornate ceremonial object or structure suspended from the ceiling of an indoor space, possibly a museum or exhibition hall. The object features layered fabric panels with numerous hanging tassels, beads, or small ornaments, creating a dense, textured appearance. A person\u2019s face is not clearly identifiable in the image; only their lower body and part of their torso are visible on the right side, standing near the base of the structure. There is no visible text in the photograph.",
       "origin": "EX4 autopilot pick for U3 masterclass-1",
-      "brief_title": "Antoni Gaudí's hanging string-and-weight model for the Colonia Güell church, photographed c. 1908"
+      "brief_title": "Antoni Gaud\u00ed's hanging string-and-weight model for the Colonia G\u00fcell church, photographed c. 1908"
     },
     {
       "asset_id": "wikimedia:File:Sketches for the second movement of Symphony no. 7, op. 92, Beethoven, Petter Sketchbook, 1812, musical autograph - Morgan Library & Museum - New York City - DSC06691.jpg",
@@ -807,7 +807,7 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Beethoven's sketchbook for the Seventh Symphony, 1812: themes tried in several versions before any is judged final — a protected space for variation before decision.",
+      "brief": "Beethoven's sketchbook for the Seventh Symphony, 1812: themes tried in several versions before any is judged final \u2014 a protected space for variation before decision.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "Based on the visual evidence, here is a literal description of the image:\n\nThis is a photograph of a historical musical manuscript, which is a document consisting of a single, aged sheet of paper with handwritten musical notation. The page features multiple staves with inked notes, clefs, and various markings, along with some illegible handwritten text and annotations scattered throughout the score. No person's face is visible in the image.",
@@ -815,7 +815,7 @@
       "brief_title": "Beethoven's sketchbook for the Seventh Symphony, 1812"
     },
     {
-      "asset_id": "wikimedia:File:Paul Klee Pädagogisches Skizzenbuch 10.jpg",
+      "asset_id": "wikimedia:File:Paul Klee P\u00e4dagogisches Skizzenbuch 10.jpg",
       "assignments": [
         {
           "project_id": "tc",
@@ -826,8 +826,8 @@
           "unit_id": "U6.1"
         }
       ],
-      "title": "Pädagogisches Skizzenbuch",
-      "raw_title": "File:Paul Klee Pädagogisches Skizzenbuch 10.jpg",
+      "title": "P\u00e4dagogisches Skizzenbuch",
+      "raw_title": "File:Paul Klee P\u00e4dagogisches Skizzenbuch 10.jpg",
       "alt_text": "A spread from Paul Klee's 1925 Pedagogical Sketchbook: simple lines and shapes worked out as a 'first case', 'second case' and 'third case', each a different development.",
       "author": "Paul Klee",
       "author_death_year": 1940,
@@ -850,7 +850,7 @@
       "brief": "Paul Klee, a page of the Pedagogical Sketchbook (1925): one line or form opened into several possible developments, a bounded way to widen the solution space.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a photograph of a two-page spread from a printed document, likely a book or art publication, featuring black-and-white diagrams and German text. The left page (numbered 10) displays three sections labeled \"ERSTER FALL,\" \"ZWEITER FALL,\" and \"DRITTER FALL,\" each with simple geometric shapes (lines, squares, triangles, circles) and handwritten-style annotations, along with explanatory text about active/passive lines and surfaces. The right page (numbered 11) contains a large, complex diagram labeled \"Fig. 12\" showing an infinity-like symbol with arrows and handwritten German terms like \"gelet\" and \"Medial,\" accompanied by a section titled \"Sprachliche Erläuterung\" that defines the concepts of \"aktiv,\" \"medial,\" and \"passiv\" using examples related to felling a tree. No person's face is visible in the image.",
+      "vision_description": "This is a photograph of a two-page spread from a printed document, likely a book or art publication, featuring black-and-white diagrams and German text. The left page (numbered 10) displays three sections labeled \"ERSTER FALL,\" \"ZWEITER FALL,\" and \"DRITTER FALL,\" each with simple geometric shapes (lines, squares, triangles, circles) and handwritten-style annotations, along with explanatory text about active/passive lines and surfaces. The right page (numbered 11) contains a large, complex diagram labeled \"Fig. 12\" showing an infinity-like symbol with arrows and handwritten German terms like \"gelet\" and \"Medial,\" accompanied by a section titled \"Sprachliche Erl\u00e4uterung\" that defines the concepts of \"aktiv,\" \"medial,\" and \"passiv\" using examples related to felling a tree. No person's face is visible in the image.",
       "origin": "EX4 autopilot pick for U3 masterclass-5",
       "brief_title": "Paul Klee, a page of the Pedagogical Sketchbook (1925)"
     },
@@ -887,7 +887,7 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Orville Wright's diary entry for 17 December 1903: a written record of what was tried, what happened and what was learned — reflection at a checkpoint.",
+      "brief": "Orville Wright's diary entry for 17 December 1903: a written record of what was tried, what happened and what was learned \u2014 reflection at a checkpoint.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "This is a photograph of a historical document, specifically a page from a handwritten journal or logbook. The page, numbered \"54\" in the top left corner, features dense cursive handwriting in dark ink on lined paper, describing what appears to be a series of flight tests with details about engine performance, altitude, and mechanical issues. No person's face is visible in the image.",
@@ -970,7 +970,7 @@
       "brief": "The Wright brothers' 1900 glider flown unmanned as a kite: one version tested against one question (does it lift?) before judging it and revising once.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a black-and-white photograph showing an early biplane in flight against a cloudy sky, with its two sets of wings, struts, and tail clearly visible. The image appears to be a historical print or reproduction, given its grainy texture and monochrome tone. There is no visible text, and no person’s face is identifiable in the frame.",
+      "vision_description": "This is a black-and-white photograph showing an early biplane in flight against a cloudy sky, with its two sets of wings, struts, and tail clearly visible. The image appears to be a historical print or reproduction, given its grainy texture and monochrome tone. There is no visible text, and no person\u2019s face is identifiable in the frame.",
       "origin": "EX4 autopilot pick for U3 lab-2",
       "brief_title": "The Wright brothers' 1900 glider flown unmanned as a kite"
     },
@@ -1045,7 +1045,7 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Standard_Symbols_for_Process_Charts_%281%29%2C_1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": false,
-      "eu_term_reason": "author death year 1972: EU term runs through 2042 — Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only (pre-1929)",
+      "eu_term_reason": "author death year 1972: EU term runs through 2042 \u2014 Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only (pre-1929)",
       "rights_status": "flagged",
       "flag_reason": "author death year 1972: EU term runs through 2042",
       "commons_licence": "Public domain",
@@ -1078,7 +1078,7 @@
           "unit_id": "ML-IM-CH"
         }
       ],
-      "title": "Process Chart for Ordering Blank Forms – Present Method, 1921",
+      "title": "Process Chart for Ordering Blank Forms \u2013 Present Method, 1921",
       "raw_title": "File:Process Chart for Ordering Blank Forms - Present Method, 1921.jpg",
       "alt_text": "A 1921 Gilbreth process chart of the 'present method' for ordering printed forms: numbered circles and squares run down the page, each labelled with who does what.",
       "author": "Frank B. Gilbreth and Lillian M. Gilbreth",
@@ -1089,7 +1089,7 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Process_Chart_for_Ordering_Blank_Forms_-_Present_Method%2C_1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": false,
-      "eu_term_reason": "author death year 1972: EU term runs through 2042 — Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only",
+      "eu_term_reason": "author death year 1972: EU term runs through 2042 \u2014 Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only",
       "rights_status": "flagged",
       "flag_reason": "author death year 1972: EU term runs through 2042",
       "commons_licence": "Public domain",
@@ -1102,7 +1102,7 @@
       "brief": "Gilbreth process chart of the 'present method' for ordering blank forms, 1921: the task and its sequence written down step by step before a better method is proposed.",
       "vision_fit_score": 5,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This image is a black-and-white document, specifically a flowchart or process chart, illustrating a step-by-step procedure. It features a vertical timeline with numbered circles and squares connected by lines, with descriptive text next to each step detailing actions like \"STOREKEEPER WRITES PRINTING REQUISITION\" and \"BUYER TAKES IT UP WITH PURCHASING AGENT.\" The title at the bottom reads \"FIG. 7 PROCESS CHART FOR ORDERING BLANK FORMS — PRESENT METHOD.\" No people or faces are visible in the image.",
+      "vision_description": "This image is a black-and-white document, specifically a flowchart or process chart, illustrating a step-by-step procedure. It features a vertical timeline with numbered circles and squares connected by lines, with descriptive text next to each step detailing actions like \"STOREKEEPER WRITES PRINTING REQUISITION\" and \"BUYER TAKES IT UP WITH PURCHASING AGENT.\" The title at the bottom reads \"FIG. 7 PROCESS CHART FOR ORDERING BLANK FORMS \u2014 PRESENT METHOD.\" No people or faces are visible in the image.",
       "origin": "EX4 autopilot pick for ML-CPA masterclass-1",
       "brief_title": "Gilbreth process chart of the 'present method' for ordering blank forms, 1921"
     },
@@ -1187,7 +1187,7 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "An early-19th-century design for six chairs with scarlet upholstery: many variants opened, but all inside one commission's constraints — divergence is a hallmark, closing under constraint finishes the job.",
+      "brief": "An early-19th-century design for six chairs with scarlet upholstery: many variants opened, but all inside one commission's constraints \u2014 divergence is a hallmark, closing under constraint finishes the job.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
       "vision_description": "Based on the visual evidence, here is a literal description of the image:\n\nThis is a watercolor and ink drawing on paper that depicts six different designs for chairs with pink upholstery and slender, light-colored legs. The chairs are arranged in two rows, with two in the top row and four in the bottom row, showcasing variations in the shape of the backrests. There is a small, handwritten number \"6\" in blue ink in the upper left corner, and no people or faces are visible in the image.",
@@ -1195,7 +1195,7 @@
       "brief_title": "An early-19th-century design for six chairs with scarlet upholstery"
     },
     {
-      "asset_id": "wikimedia:File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
+      "asset_id": "wikimedia:File:La danse serpentine, Lo\u00efe Fuller et ses transformations.jpg",
       "assignments": [
         {
           "project_id": "ml",
@@ -1210,9 +1210,9 @@
           "unit_id": "ML-IM-CH"
         }
       ],
-      "title": "La danse serpentine, Loïe Fuller et ses transformations",
-      "raw_title": "File:La danse serpentine, Loïe Fuller et ses transformations.jpg",
-      "alt_text": "A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
+      "title": "La danse serpentine, Lo\u00efe Fuller et ses transformations",
+      "raw_title": "File:La danse serpentine, Lo\u00efe Fuller et ses transformations.jpg",
+      "alt_text": "A 19th-century wood engraving of Lo\u00efe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
       "author": "Unknown author (before 1900)",
       "author_death_year": null,
       "licence": "PD-EU",
@@ -1231,15 +1231,15 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Loïe Fuller's Serpentine Dance in a wood engraving of her 'transformations', before 1900: silk, light and movement are the material in which the idea is composed.",
+      "brief": "Lo\u00efe Fuller's Serpentine Dance in a wood engraving of her 'transformations', before 1900: silk, light and movement are the material in which the idea is composed.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a black-and-white printed illustration, likely an engraving or lithograph, depicting a female dancer in eight different poses and costumes, arranged in a grid format. The image includes French text labels beneath each figure, such as \"Les serpents,\" \"La corbeille,\" \"L'Espagnole,\" \"Au repos,\" \"L'hélice,\" and \"Les papillons,\" with a main title at the bottom reading \"LA DANSE SERPENTINE. — Mlle Loïe Fuller et ses transformations.\" The dancer's face is visible in most of the illustrations but is not clearly identifiable as a specific individual due to the artistic style and historical context.",
+      "vision_description": "This is a black-and-white printed illustration, likely an engraving or lithograph, depicting a female dancer in eight different poses and costumes, arranged in a grid format. The image includes French text labels beneath each figure, such as \"Les serpents,\" \"La corbeille,\" \"L'Espagnole,\" \"Au repos,\" \"L'h\u00e9lice,\" and \"Les papillons,\" with a main title at the bottom reading \"LA DANSE SERPENTINE. \u2014 Mlle Lo\u00efe Fuller et ses transformations.\" The dancer's face is visible in most of the illustrations but is not clearly identifiable as a specific individual due to the artistic style and historical context.",
       "origin": "EX4 autopilot pick for ML-CPA masterclass-5",
-      "brief_title": "Loïe Fuller's Serpentine Dance in a wood engraving of her 'transformations', before 1900"
+      "brief_title": "Lo\u00efe Fuller's Serpentine Dance in a wood engraving of her 'transformations', before 1900"
     },
     {
-      "asset_id": "wikimedia:File:Tableau de résultats au test de Binet-Simon.jpg",
+      "asset_id": "wikimedia:File:Tableau de r\u00e9sultats au test de Binet-Simon.jpg",
       "assignments": [
         {
           "project_id": "ml",
@@ -1250,9 +1250,9 @@
           "unit_id": "U6.3"
         }
       ],
-      "title": "Tableau de résultats au test de Binet-Simon",
-      "raw_title": "File:Tableau de résultats au test de Binet-Simon.jpg",
-      "alt_text": "A printed 1911 table of Binet–Simon test results from two Paris schools: rows of test tasks cross-referenced with pass rates (out of 10) for each age group.",
+      "title": "Tableau de r\u00e9sultats au test de Binet-Simon",
+      "raw_title": "File:Tableau de r\u00e9sultats au test de Binet-Simon.jpg",
+      "alt_text": "A printed 1911 table of Binet\u2013Simon test results from two Paris schools: rows of test tasks cross-referenced with pass rates (out of 10) for each age group.",
       "author": "Alfred Binet",
       "author_death_year": 1911,
       "licence": "PD-old-70",
@@ -1271,12 +1271,12 @@
       "rights_checked_on": "2026-10-05",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal); death years: standard biographical dates",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Alfred Binet's 1911 table of Binet–Simon test results: pass rates per age group on short tasks, a reminder that a score is not the designer in context.",
+      "brief": "Alfred Binet's 1911 table of Binet\u2013Simon test results: pass rates per age group on short tasks, a reminder that a score is not the designer in context.",
       "vision_fit_score": 4,
       "vision_model": "qwen3.8:27b (think:false)",
-      "vision_description": "This is a black-and-white printed document, likely a page from a historical educational report or textbook, featuring a detailed table. The table, titled \"ÉCOLES DE M. L. ET DE M. M. SITUÉES A PARIS RUE DES RÉCOLLETS ET RUE SAMBRE-ET-MEUSE,\" cross-references various cognitive and academic tasks (\"DIFFÉRENTES ÉPREUVES\") against the ages of children (7 to 12 years old), with numerical scores recorded in the corresponding cells. No people or faces are visible in the image.",
+      "vision_description": "This is a black-and-white printed document, likely a page from a historical educational report or textbook, featuring a detailed table. The table, titled \"\u00c9COLES DE M. L. ET DE M. M. SITU\u00c9ES A PARIS RUE DES R\u00c9COLLETS ET RUE SAMBRE-ET-MEUSE,\" cross-references various cognitive and academic tasks (\"DIFF\u00c9RENTES \u00c9PREUVES\") against the ages of children (7 to 12 years old), with numerical scores recorded in the corresponding cells. No people or faces are visible in the image.",
       "origin": "EX4 autopilot pick for ML-CPA masterclass-6",
-      "brief_title": "Alfred Binet's 1911 table of Binet–Simon test results"
+      "brief_title": "Alfred Binet's 1911 table of Binet\u2013Simon test results"
     },
     {
       "asset_id": "wikimedia:File:Proposed Process Chart for First Orders, 1921.jpg",
@@ -1297,7 +1297,7 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Proposed_Process_Chart_for_First_Orders%2C_1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": false,
-      "eu_term_reason": "author death year 1972: EU term runs through 2042 — Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only",
+      "eu_term_reason": "author death year 1972: EU term runs through 2042 \u2014 Lillian Gilbreth d. 1972: EU term runs to 2042; PD in the US only",
       "rights_status": "flagged",
       "flag_reason": "author death year 1972: EU term runs through 2042",
       "commons_licence": "Public domain",
@@ -1333,9 +1333,9 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Kohs_Block_Design_Test_-_Figure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": true,
-      "eu_term_reason": "US monograph figure (1920). Author death 1988 — flagged.",
+      "eu_term_reason": "US monograph figure (1920). Author death 1988 \u2014 flagged.",
       "rights_status": "flagged",
-      "flag_reason": "US monograph figure (1920). Author death 1988 — flagged.",
+      "flag_reason": "US monograph figure (1920). Author death 1988 \u2014 flagged.",
       "commons_licence": "Public domain",
       "commons_artist": "S.C. Kohs",
       "date": "1920",
@@ -1343,7 +1343,7 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Kohs Block Design Test figure (1920): a measuring task that scores patterned thinking — stand-in for fluency / flexibility / originality / elaboration as trainable dimensions.",
+      "brief": "Kohs Block Design Test figure (1920): a measuring task that scores patterned thinking \u2014 stand-in for fluency / flexibility / originality / elaboration as trainable dimensions.",
       "origin": "gap-fill 2026-10-17 for U1/masterclass-2",
       "brief_title": "Kohs Block Design Test figure (1920)"
     },
@@ -1357,8 +1357,8 @@
       ],
       "title": "Self-portrait, Study of a Hand and a Pillow (recto); Six Studies of Pillows (verso) MET DP809588.jpg",
       "raw_title": "File:Self-portrait, Study of a Hand and a Pillow (recto); Six Studies of Pillows (verso) MET DP809588.jpg",
-      "alt_text": "Dürer sheet with self-portrait study and six pillow studies.",
-      "author": "Albrecht Dürer",
+      "alt_text": "D\u00fcrer sheet with self-portrait study and six pillow studies.",
+      "author": "Albrecht D\u00fcrer",
       "author_death_year": 1528,
       "licence": "CC0",
       "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -1370,15 +1370,15 @@
       "rights_status": "ok",
       "flag_reason": null,
       "commons_licence": "CC0",
-      "commons_artist": "Albrecht Dürer",
+      "commons_artist": "Albrecht D\u00fcrer",
       "date": "1493date QS:P571,+1493-00-00T00:00:00Z/9",
       "cropped": false,
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Dürer, six pillow studies (verso, 1493): many variations of one motif — fluency with flexibility before a chosen form.",
+      "brief": "D\u00fcrer, six pillow studies (verso, 1493): many variations of one motif \u2014 fluency with flexibility before a chosen form.",
       "origin": "gap-fill 2026-10-17 for U2/masterclass-2",
-      "brief_title": "Dürer, six pillow studies (verso, 1493)"
+      "brief_title": "D\u00fcrer, six pillow studies (verso, 1493)"
     },
     {
       "asset_id": "wikimedia:File:Selig presents Mike's Brainstorm An exceptional wild animal comedy. LCCN2015645268.jpg",
@@ -1409,9 +1409,9 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "1912 film poster for “Mike's Brainstorm”: comic brainstorm as public culture — selection and pitch after wild generation.",
+      "brief": "1912 film poster for \u201cMike's Brainstorm\u201d: comic brainstorm as public culture \u2014 selection and pitch after wild generation.",
       "origin": "gap-fill 2026-10-17 for U2/lab-2",
-      "brief_title": "1912 film poster for “Mike's Brainstorm”"
+      "brief_title": "1912 film poster for \u201cMike's Brainstorm\u201d"
     },
     {
       "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1488.jpg",
@@ -1527,7 +1527,7 @@
       "flag_reason": null,
       "commons_licence": "Public domain",
       "commons_artist": "Harless Todd, U.S. Fish and Wildlife Service",
-      "date": "Not given Transferred by Fæ on 2013-02-26",
+      "date": "Not given Transferred by F\u00e6 on 2013-02-26",
       "cropped": false,
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
@@ -1569,7 +1569,7 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Workshop groups at tables: generate routes before judging — many hands, one room.",
+      "brief": "Workshop groups at tables: generate routes before judging \u2014 many hands, one room.",
       "origin": "gap-fill 2026-10-17 for U4/masterclass-1",
       "brief_title": "Workshop groups at tables"
     },
@@ -1658,7 +1658,7 @@
       "title": "Designing room in the Navy Department, 1893 - A. Castaigne. LCCN2003662986.jpg",
       "raw_title": "File:Designing room in the Navy Department, 1893 - A. Castaigne. LCCN2003662986.jpg",
       "alt_text": "Engraved view of designers at tables in the Navy Department designing room, 1893.",
-      "author": "J. André Castaigne",
+      "author": "J. Andr\u00e9 Castaigne",
       "author_death_year": 1930,
       "licence": "PD-old-70",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -1670,7 +1670,7 @@
       "rights_status": "ok",
       "flag_reason": null,
       "commons_licence": "Public domain",
-      "commons_artist": "Castaigne, J. André, artist",
+      "commons_artist": "Castaigne, J. Andr\u00e9, artist",
       "date": "1893",
       "cropped": false,
       "rights_checked_on": "2026-10-17",
@@ -1709,9 +1709,9 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Unrelated narrative picture as a diverge prompt — Ask a Crab style stimulus for a workplace brief.",
+      "brief": "Unrelated narrative picture as a diverge prompt \u2014 Ask a Crab style stimulus for a workplace brief.",
       "origin": "gap-fill 2026-10-17 for U4/lab-1",
-      "brief_title": "Unrelated narrative picture as a diverge prompt — Ask a Crab style stimulus for a workplace brief."
+      "brief_title": "Unrelated narrative picture as a diverge prompt \u2014 Ask a Crab style stimulus for a workplace brief."
     },
     {
       "asset_id": "wikimedia:File:Finland road sign 151 (1969-198?).png",
@@ -1775,9 +1775,9 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Public signs that carry a route into shared space — observation becomes a readable notice.",
+      "brief": "Public signs that carry a route into shared space \u2014 observation becomes a readable notice.",
       "origin": "gap-fill 2026-10-17 for U4/workshop-1",
-      "brief_title": "Public signs that carry a route into shared space — observation becomes a readable notice."
+      "brief_title": "Public signs that carry a route into shared space \u2014 observation becomes a readable notice."
     },
     {
       "asset_id": "wikimedia:File:Leonardo Design for a Flying Machine, c. 1505.jpg",
@@ -1919,9 +1919,9 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Card punch as language / medium / support for machine work — name the stack before you judge the output.",
+      "brief": "Card punch as language / medium / support for machine work \u2014 name the stack before you judge the output.",
       "origin": "U5/U6 forge bind 2026-10-17 U5/analysis-model",
-      "brief_title": "Card punch as language / medium / support for machine work — name the stack before you judge the output."
+      "brief_title": "Card punch as language / medium / support for machine work \u2014 name the stack before you judge the output."
     },
     {
       "asset_id": "wikimedia:File:Bletchley Park 1945 photo of punched card machines.jpg",
@@ -2117,7 +2117,7 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Name the costs: industrial systems carry labour and power alongside “innovation”.",
+      "brief": "Name the costs: industrial systems carry labour and power alongside \u201cinnovation\u201d.",
       "origin": "U5/U6 forge bind 2026-10-17 U5/masterclass-6",
       "brief_title": "Name the costs"
     },
@@ -2253,9 +2253,9 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API imageinfo extmetadata",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Confidence is practiced in the studio — not waited for as a gift.",
+      "brief": "Confidence is practiced in the studio \u2014 not waited for as a gift.",
       "origin": "U5/U6 forge bind 2026-10-17 U6/cover",
-      "brief_title": "Confidence is practiced in the studio — not waited for as a gift."
+      "brief_title": "Confidence is practiced in the studio \u2014 not waited for as a gift."
     },
     {
       "asset_id": "wikimedia:File:Frances Benjamin Johnston, Self-Portrait (as \"New Woman\"), 1896.jpg",
@@ -2271,7 +2271,7 @@
       ],
       "title": "Frances Benjamin Johnston, Self-Portrait (as \"New Woman\"), 1896.jpg",
       "raw_title": "File:Frances Benjamin Johnston, Self-Portrait (as \"New Woman\"), 1896.jpg",
-      "alt_text": "Frances Benjamin Johnston self-portrait as the “New Woman,” 1896.",
+      "alt_text": "Frances Benjamin Johnston self-portrait as the \u201cNew Woman,\u201d 1896.",
       "author": "Frances Benjamin Johnston",
       "author_death_year": 1952,
       "licence": "NoC-US+EU-checked",
@@ -2280,9 +2280,9 @@
       "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Frances_Benjamin_Johnston%2C_Self-Portrait_%28as_%22New_Woman%22%29%2C_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "provider": "wikimedia_commons",
       "eu_term_ok": true,
-      "eu_term_reason": "Author died 1952 — flagged; published 1896 US photograph.",
+      "eu_term_reason": "Author died 1952 \u2014 flagged; published 1896 US photograph.",
       "rights_status": "flagged",
-      "flag_reason": "Author died 1952 — flagged; published 1896 US photograph.",
+      "flag_reason": "Author died 1952 \u2014 flagged; published 1896 US photograph.",
       "commons_licence": "Public domain",
       "commons_artist": "Frances Benjamin Johnston / Adam Cuerden",
       "date": "1896",
@@ -2473,7 +2473,7 @@
       ],
       "title": "Study in the mirror, workshop of Rembrandt, c.1629, MOA Museum of Art, Atami, Japan.jpg",
       "raw_title": "File:Study in the mirror, workshop of Rembrandt, c.1629, MOA Museum of Art, Atami, Japan.jpg",
-      "alt_text": "Study in the mirror from Rembrandt’s workshop, c.1629.",
+      "alt_text": "Study in the mirror from Rembrandt\u2019s workshop, c.1629.",
       "author": "Workshop of Rembrandt",
       "author_death_year": null,
       "licence": "PD-old-70",
@@ -2497,7 +2497,7 @@
       "brief_title": "Draft your confidence paragraph"
     },
     {
-      "asset_id": "wikimedia:File:Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
+      "asset_id": "wikimedia:File:Jean Sim\u00e9on Chardin, The House of Cards, probably 1737, NGA 97.jpg",
       "assignments": [
         {
           "project_id": "tc",
@@ -2508,10 +2508,10 @@
           "unit_id": "ML-IM-BA"
         }
       ],
-      "title": "Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
-      "raw_title": "File:Jean Siméon Chardin, The House of Cards, probably 1737, NGA 97.jpg",
+      "title": "Jean Sim\u00e9on Chardin, The House of Cards, probably 1737, NGA 97.jpg",
+      "raw_title": "File:Jean Sim\u00e9on Chardin, The House of Cards, probably 1737, NGA 97.jpg",
       "alt_text": "Chardin painting of a boy building a house of cards.",
-      "author": "Jean-Baptiste-Siméon Chardin",
+      "author": "Jean-Baptiste-Sim\u00e9on Chardin",
       "author_death_year": 1779,
       "licence": "CC0",
       "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -2523,7 +2523,7 @@
       "rights_status": "ok",
       "flag_reason": null,
       "commons_licence": "CC0",
-      "commons_artist": "Jean Siméon Chardin",
+      "commons_artist": "Jean Sim\u00e9on Chardin",
       "date": "probably 1737",
       "cropped": false,
       "rights_checked_on": "2026-10-17",
@@ -2595,7 +2595,7 @@
       "rights_checked_on": "2026-10-17",
       "rights_source": "Commons API",
       "approved_by": "autopilot (final review pending)",
-      "brief": "Autonomy with accountability: face the brief’s fog without romantic isolation.",
+      "brief": "Autonomy with accountability: face the brief\u2019s fog without romantic isolation.",
       "origin": "U6 gap masterclass-6",
       "brief_title": "Autonomy with accountability"
     },
@@ -2759,13 +2759,13 @@
           "unit_id": "ML-WCOS-E"
         }
       ],
-      "title": "Kinetoscope parlor, San Francisco, c. 1894–95",
+      "title": "Kinetoscope parlor, San Francisco, c. 1894\u201395",
       "alt_text": "A row of wooden Kinetoscope cabinets in a parlor, each with a single eyepiece on top for one viewer at a time.",
       "author": "Unknown photographer (National Park Service collection)",
       "author_death_year": null,
       "licence": "PDM",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "eu_term_reason": "Anonymous publicity photograph c. 1894–95; anonymous-work term (70 years from publication) expired.",
+      "eu_term_reason": "Anonymous publicity photograph c. 1894\u201395; anonymous-work term (70 years from publication) expired.",
       "date": "c. 1894-95",
       "brief": "One viewer per machine: the peephole design before projection made film a collective audience.",
       "asset_id": "wikimedia:File:KinetoscopeParlorbis.jpg",
@@ -2914,7 +2914,7 @@
       "author_death_year": null,
       "licence": "PDM",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "eu_term_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term — same basis as the Wolcott FSA photographs. Publishing needs a professor exception.",
+      "eu_term_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term \u2014 same basis as the Wolcott FSA photographs. Publishing needs a professor exception.",
       "date": "undated (HABS recording at the Henry Ford Museum)",
       "brief": "The house as an engineered system: mast, cables, and shell drawn as one assembly.",
       "asset_id": "wikimedia:File:Historic American Buildings Survey - Dymaxion House - Structure.jpg",
@@ -2929,7 +2929,7 @@
       "rights_checked_on": "2026-10-25",
       "approved_by": "autopilot (final review pending)",
       "origin": "WCOS cycle 3 (2026-10-25): operator visual catalog edison_fuller_visual_resources.json + Commons/NPS/Google Patents checks",
-      "flag_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term — same basis as the Wolcott FSA photographs. Publishing needs a professor exception."
+      "flag_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term \u2014 same basis as the Wolcott FSA photographs. Publishing needs a professor exception."
     },
     {
       "assignments": [
@@ -3003,7 +3003,7 @@
       "author_death_year": null,
       "licence": "PDM",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "eu_term_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term — same basis as the Wolcott FSA photographs. Publishing needs a professor exception.",
+      "eu_term_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term \u2014 same basis as the Wolcott FSA photographs. Publishing needs a professor exception.",
       "date": "undated (HABS recording at the Henry Ford Museum)",
       "brief": "Even a portable house needs a footing: here, the mast foundation set into a museum floor.",
       "asset_id": "wikimedia:File:Historic American Buildings Survey - Dymaxion House - Foundation.jpg",
@@ -3018,7 +3018,7 @@
       "rights_checked_on": "2026-10-25",
       "approved_by": "autopilot (final review pending)",
       "origin": "WCOS cycle 3 (2026-10-25): operator visual catalog edison_fuller_visual_resources.json + Commons/NPS/Google Patents checks",
-      "flag_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term — same basis as the Wolcott FSA photographs. Publishing needs a professor exception."
+      "flag_reason": "Named delineator (Alexander Titenkov, US/ICOMOS) with no recorded death year; US federal-work status does not clear the EU term \u2014 same basis as the Wolcott FSA photographs. Publishing needs a professor exception."
     },
     {
       "assignments": [
@@ -3231,15 +3231,15 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "One style written down as a grammar: many patterns, same rules — a conceptual space on a single page.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "One style written down as a grammar: many patterns, same rules \u2014 a conceptual space on a single page.",
       "brief_title": "Owen Jones, The Grammar of Ornament (1868), plate XLIII",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
       "origin": "ML-CS conceptual-spaces-creative-change cover (2026-11-16)"
     },
     {
-      "asset_id": "wikimedia:File:La Mode Illustrée, 1880, No. 22 Toilettes de Mon. Fladry, RP-P-2009-3683.jpg",
+      "asset_id": "wikimedia:File:La Mode Illustr\u00e9e, 1880, No. 22 Toilettes de Mon. Fladry, RP-P-2009-3683.jpg",
       "assignments": [
         {
           "project_id": "tc",
@@ -3250,10 +3250,10 @@
           "unit_id": "ML-IM-BA"
         }
       ],
-      "title": "La Mode Illustrée, 1880, No. 22: Toilettes de Mon. Fladry",
-      "raw_title": "File:La Mode Illustrée, 1880, No. 22 Toilettes de Mon. Fladry, RP-P-2009-3683.jpg",
-      "alt_text": "A hand-coloured fashion plate from La Mode Illustrée (1880): two women in bustle dresses, one teal, one purple, standing in a salon beside a window.",
-      "author": "La Mode Illustrée (publisher); Rijksmuseum (CC0)",
+      "title": "La Mode Illustr\u00e9e, 1880, No. 22: Toilettes de Mon. Fladry",
+      "raw_title": "File:La Mode Illustr\u00e9e, 1880, No. 22 Toilettes de Mon. Fladry, RP-P-2009-3683.jpg",
+      "alt_text": "A hand-coloured fashion plate from La Mode Illustr\u00e9e (1880): two women in bustle dresses, one teal, one purple, standing in a salon beside a window.",
+      "author": "La Mode Illustr\u00e9e (publisher); Rijksmuseum (CC0)",
       "author_death_year": null,
       "licence": "CC0",
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -3270,15 +3270,15 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
       "brief": "A fashion plate to read with language, medium and support: the style, the print, and the magazine that circulated it.",
-      "brief_title": "La Mode Illustrée fashion plate (1880)",
+      "brief_title": "La Mode Illustr\u00e9e fashion plate (1880)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
       "origin": "ML-CS conceptual-spaces-creative-change analysis-model (2026-11-16)"
     },
     {
-      "asset_id": "wikimedia:File:Albert Anker - Strickendes Mädchen (1888).jpg",
+      "asset_id": "wikimedia:File:Albert Anker - Strickendes M\u00e4dchen (1888).jpg",
       "assignments": [
         {
           "project_id": "tc",
@@ -3289,8 +3289,8 @@
           "unit_id": "ML-IM-BA"
         }
       ],
-      "title": "Strickendes Mädchen (Girl Knitting)",
-      "raw_title": "File:Albert Anker - Strickendes Mädchen (1888).jpg",
+      "title": "Strickendes M\u00e4dchen (Girl Knitting)",
+      "raw_title": "File:Albert Anker - Strickendes M\u00e4dchen (1888).jpg",
       "alt_text": "Albert Anker's 1888 painting of a young girl standing at a table, knitting, with a basket of yarn on her arm.",
       "author": "Albert Anker",
       "author_death_year": 1910,
@@ -3309,8 +3309,8 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "A young person absorbed in an ordinary craft — an idea can be new to her even if it is old to history.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "A young person absorbed in an ordinary craft \u2014 an idea can be new to her even if it is old to history.",
       "brief_title": "Albert Anker, Girl Knitting (1888)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
@@ -3344,8 +3344,8 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "A road map with main roads and side roads — the map metaphor for a conceptual space you can explore.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "A road map with main roads and side roads \u2014 the map metaphor for a conceptual space you can explore.",
       "brief_title": "John Ogilby, Britannia strip map (1675)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
@@ -3383,8 +3383,8 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "Familiar scraps joined into an unfamiliar whole — combination as textile collage.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "Familiar scraps joined into an unfamiliar whole \u2014 combination as textile collage.",
       "brief_title": "Crazy quilt, United States, about 1880",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
@@ -3398,10 +3398,10 @@
           "unit_id": "ML-CS"
         }
       ],
-      "title": "Benzene structures proposed by Kekulé in 1866",
+      "title": "Benzene structures proposed by Kekul\u00e9 in 1866",
       "raw_title": "File:Benzene-1866.jpg",
-      "alt_text": "Two line diagrams from 1866: a single hexagon ring of six carbon atoms, and a larger linked ring structure, as proposed by August Kekulé.",
-      "author": "August Kekulé",
+      "alt_text": "Two line diagrams from 1866: a single hexagon ring of six carbon atoms, and a larger linked ring structure, as proposed by August Kekul\u00e9.",
+      "author": "August Kekul\u00e9",
       "author_death_year": 1896,
       "licence": "PD-old-70",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -3418,9 +3418,9 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "An open chain turned into a closed ring — one rule changed, and a new family of shapes becomes thinkable.",
-      "brief_title": "August Kekulé, benzene ring diagrams (1866)",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "An open chain turned into a closed ring \u2014 one rule changed, and a new family of shapes becomes thinkable.",
+      "brief_title": "August Kekul\u00e9, benzene ring diagrams (1866)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
       "origin": "ML-CS conceptual-spaces-creative-change masterclass-4 (2026-11-16)"
@@ -3435,8 +3435,8 @@
       ],
       "title": "Alexander Cuts the Gordian Knot",
       "raw_title": "File:Alexander cuts the Gordian Knot.jpg",
-      "alt_text": "Jean-Simon Berthélemy's 1767 painting: Alexander in armour raises his sword over the knot while soldiers and priests crowd around.",
-      "author": "Jean-Simon Berthélemy",
+      "alt_text": "Jean-Simon Berth\u00e9lemy's 1767 painting: Alexander in armour raises his sword over the knot while soldiers and priests crowd around.",
+      "author": "Jean-Simon Berth\u00e9lemy",
       "author_death_year": 1811,
       "licence": "PD-old-70",
       "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -3448,14 +3448,14 @@
       "rights_status": "ok",
       "flag_reason": null,
       "commons_licence": "Public domain",
-      "commons_artist": "Jean-Simon Berthélemy",
+      "commons_artist": "Jean-Simon Berth\u00e9lemy",
       "date": "1767",
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "Changing the rules of the game in one stroke — the story a critic uses to open his review.",
-      "brief_title": "Jean-Simon Berthélemy, Alexander Cuts the Gordian Knot (1767)",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "Changing the rules of the game in one stroke \u2014 the story a critic uses to open his review.",
+      "brief_title": "Jean-Simon Berth\u00e9lemy, Alexander Cuts the Gordian Knot (1767)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
       "origin": "ML-CS conceptual-spaces-creative-change masterclass-5 (2026-11-16)"
@@ -3488,8 +3488,8 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "Ordinary scenes drawn with practised skill — extraordinary results from ordinary means.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "Ordinary scenes drawn with practised skill \u2014 extraordinary results from ordinary means.",
       "brief_title": "Katsushika Hokusai, Manga vol. I (early 19th century)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
@@ -3523,8 +3523,8 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "Seven variants that keep one set of rules — exploring a style on a single sheet.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "Seven variants that keep one set of rules \u2014 exploring a style on a single sheet.",
       "brief_title": "Luigi Baccio del Bianco, Seven Designs for Hats (about 1620)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
@@ -3558,8 +3558,8 @@
       "cropped": false,
       "rights_checked_on": "2026-11-16",
       "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal, Credit, categories); death years: standard biographical dates",
-      "approved_by": "Claude (option b — new PD/CC images — chosen by the professor on 2026-11-16; final review pending)",
-      "brief": "A painter changing one rule of his style — the tree stays, the look of nature goes.",
+      "approved_by": "Claude (option b \u2014 new PD/CC images \u2014 chosen by the professor on 2026-11-16; final review pending)",
+      "brief": "A painter changing one rule of his style \u2014 the tree stays, the look of nature goes.",
       "brief_title": "Piet Mondrian, Gray Tree (1911)",
       "vision_model": "manual contact-sheet check (500 px previews)",
       "vision_fit_score": null,
@@ -3601,7 +3601,7 @@
       "origin": "ML-IM-BA imagination-bachelard-matter masterclass-1 (2026-11-29)"
     },
     {
-      "asset_id": "wikimedia:File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
+      "asset_id": "wikimedia:File:Vilhelm Hammersh\u00f8i, Interi\u00f8r fra Strandgade 30, 1900.jpg",
       "assignments": [
         {
           "project_id": "tc",
@@ -3609,7 +3609,7 @@
         }
       ],
       "title": "Interior from Strandgade 30",
-      "raw_title": "File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg",
+      "raw_title": "File:Vilhelm Hammersh\u00f8i, Interi\u00f8r fra Strandgade 30, 1900.jpg",
       "alt_text": "A quiet Hammershoi interior: pale walls, a wooden floor, and a solitary figure turned away in a nearly empty room.",
       "author": "Vilhelm Hammershoi",
       "author_death_year": 1916,
@@ -3634,6 +3634,468 @@
       "vision_model": "manual source-image inspection",
       "vision_fit_score": null,
       "origin": "ML-IM-BA imagination-bachelard-matter masterclass-4 (2026-11-29)"
+    },
+    {
+      "asset_id": "wikimedia:File:Classical CDs at Pandemonium record store, Toronto 2026.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Classical CDs at Pandemonium record store, Toronto 2026",
+      "raw_title": "File:Classical CDs at Pandemonium record store, Toronto 2026.jpg",
+      "alt_text": "Wooden record-shop bins packed with discs, divided by black labels reading Bach, Beethoven, Brahms, Handel, Haydn, Mozart and Classical.",
+      "author": "Chicken4War",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Classical_CDs_at_Pandemonium_record_store,_Toronto_2026.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Classical_CDs_at_Pandemonium_record_store%2C_Toronto_2026.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-4.0 (file page); publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY-SA 4.0",
+      "commons_artist": "Chicken4War",
+      "date": "2026-12-05",
+      "cropped": false,
+      "rights_checked_on": "2026-12-20",
+      "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal)",
+      "approved_by": "professor in-session instruction 2026-12-20 (final review pending)",
+      "brief": "Record-shop bins: the trail starts among other people's records, not in the finished album. These are CD bins, not Rare Records.",
+      "origin": "ML-CPA-E cover, Commons check 2026-12-20, looked at thumb",
+      "brief_title": "Record-shop bins"
+    },
+    {
+      "asset_id": "wikimedia:File:Turntables and mixer.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Turntables and mixer",
+      "raw_title": "File:Turntables and mixer.jpg",
+      "alt_text": "Two silver Vestax turntables side by side, each with a black vinyl record and tonearm, and a Vestax mixer with faders between them.",
+      "author": "Baskoner",
+      "author_death_year": null,
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Turntables_and_mixer.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Turntables_and_mixer.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-3.0 (file page); publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY 3.0",
+      "commons_artist": "Baskoner",
+      "date": "2004-02-21",
+      "cropped": false,
+      "rights_checked_on": "2026-12-20",
+      "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal)",
+      "approved_by": "professor in-session instruction 2026-12-20 (final review pending)",
+      "brief": "Two turntables and a mixer: support and playing setup, distinct from genre and from the cut.",
+      "origin": "ML-CPA-E masterclass-3, Commons check 2026-12-20, looked at thumb",
+      "brief_title": "Turntables and mixer"
+    },
+    {
+      "asset_id": "wikimedia:File:Plate 2 from Merz 3 by Kurt Schwitters, 1923, lithograph, Metropolitan Museum of Art.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Plate 2 from Merz 3",
+      "raw_title": "File:Plate 2 from Merz 3 by Kurt Schwitters, 1923, lithograph, Metropolitan Museum of Art.jpg",
+      "alt_text": "A 1923 lithograph by Kurt Schwitters: red rectangles, bars and fragments scattered on a cream sheet, with the letters d, ABCD and H, and a small figure near the bottom.",
+      "author": "Kurt Schwitters",
+      "author_death_year": 1948,
+      "licence": "PD-old-70",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Plate_2_from_Merz_3_by_Kurt_Schwitters,_1923,_lithograph,_Metropolitan_Museum_of_Art.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Plate_2_from_Merz_3_by_Kurt_Schwitters%2C_1923%2C_lithograph%2C_Metropolitan_Museum_of_Art.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Author died 1948; public domain in the EU.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "Public domain",
+      "commons_artist": "Hiart",
+      "date": "1923",
+      "cropped": false,
+      "rights_checked_on": "2026-12-20",
+      "rights_source": "Commons API imageinfo extmetadata; death year: standard biographical date",
+      "approved_by": "professor in-session instruction 2026-12-20 (final review pending)",
+      "brief": "Schwitters Merz plate, 1923: a public-domain collage page for looking at cuts and joins before the copyrighted Ernst books.",
+      "origin": "ML-CPA-E masterclass-4, Commons check 2026-12-20, looked at thumb",
+      "brief_title": "Schwitters Merz 3 plate"
+    },
+    {
+      "asset_id": "wikimedia:File:Akai MPC2000XL.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Akai MPC2000XL",
+      "raw_title": "File:Akai MPC2000XL.jpg",
+      "alt_text": "A grey Akai MPC2000XL sampler on a wooden table, with pads, a small screen, a round dial, and black headphones resting on top.",
+      "author": "Withe",
+      "author_death_year": null,
+      "licence": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Akai_MPC2000XL.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Akai_MPC2000XL.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Uploader Withe dedicated own work to the public domain (PD-self) on the Commons file page.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "Public domain",
+      "commons_artist": "user:withe",
+      "date": "",
+      "cropped": false,
+      "rights_checked_on": "2026-12-20",
+      "rights_source": "Commons file page wikitext: permission PD-self; API LicenseShortName Public domain",
+      "approved_by": "professor in-session instruction 2026-12-20 (final review pending)",
+      "brief": "A later Akai MPC sampler. The album article names an MPC60 MKII; this photograph is not that machine.",
+      "origin": "ML-CPA-E masterclass-5, Commons check 2026-12-20, looked at thumb",
+      "brief_title": "Akai MPC2000XL"
+    },
+    {
+      "asset_id": "wikimedia:File:Making a paper collage.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Making a paper collage",
+      "raw_title": "File:Making a paper collage.jpg",
+      "alt_text": "Cut paper scraps, tickets and printed fragments scattered on a white surface, with orange-handled scissors resting across them.",
+      "author": "Luovuksissa",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Making_a_paper_collage.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Making_a_paper_collage.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-4.0 (file page); publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY-SA 4.0",
+      "commons_artist": "Luovuksissa",
+      "date": "2018-12-05",
+      "cropped": false,
+      "rights_checked_on": "2026-12-20",
+      "rights_source": "Commons API imageinfo extmetadata (Artist, LicenseShortName, LicenseUrl, DateTimeOriginal)",
+      "approved_by": "professor in-session instruction 2026-12-20 (final review pending)",
+      "brief": "Cut printed scraps: collage reuses pages that already had makers.",
+      "origin": "ML-CPA-E masterclass-6, Commons check 2026-12-20, looked at thumb",
+      "brief_title": "Making a paper collage"
+    },
+    {
+      "asset_id": "wikimedia:File:Akai MPC60.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Akai MPC60",
+      "raw_title": "File:Akai MPC60.jpg",
+      "alt_text": "A top view of a pale Akai MPC60 sampler, with sixteen grey pads, a small green screen, a round dial, and rows of buttons.",
+      "author": "Matt Friedman",
+      "author_death_year": null,
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Akai_MPC60.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Akai_MPC60.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-3.0 (Commons file page and VRT ticket); publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY 3.0",
+      "commons_artist": "Matt Friedman",
+      "date": "2009-07-08",
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC BY 3.0, VRT ticket 2009070810045301; original upload log names copyright holder Matt Friedman. Wikipedia album article uses this file.",
+      "approved_by": "professor in-session instruction 2026-12-21 (final review pending)",
+      "brief": "The MPC60 picture on the Wikipedia album article. A sampler used to talk about the kit, not a photograph of Shadow's own machine.",
+      "origin": "ML-CPA-E masterclass-1, Commons check 2026-12-21, looked at the file",
+      "brief_title": "Akai MPC60"
+    },
+    {
+      "asset_id": "wikimedia:File:View of 5 Pointz, January 20, 2013.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "View of 5 Pointz, January 20, 2013",
+      "raw_title": "File:View of 5 Pointz, January 20, 2013.jpg",
+      "alt_text": "The full 5 Pointz warehouse in Long Island City, every outer wall covered in colourful aerosol murals, tags, and pieces, seen from street level in January 2013.",
+      "author": "Ezmosis",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:View_of_5_Pointz,_January_20,_2013.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/View_of_5_Pointz%2C_January_20%2C_2013.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY SA -3.0",
+      "commons_artist": "Ezmosis",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-SA-3.0; author Ezmosis. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "View of 5 Pointz, January 20, 2013"
+    },
+    {
+      "asset_id": "wikimedia:File:5pointz wall.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "5pointz wall",
+      "raw_title": "File:5pointz wall.jpg",
+      "alt_text": "Close-up of a dense 5 Pointz wall: layered wildstyle letters, cartoon characters, and spray tags overlapping on a weathered brick surface.",
+      "author": "P.Lindgren",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:5pointz_wall.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/5pointz_wall.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-4.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY SA -4.0",
+      "commons_artist": "P.Lindgren",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-SA-4.0; author P.Lindgren. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "5pointz wall"
+    },
+    {
+      "asset_id": "wikimedia:File:5 Pointz Building Rear View.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "5 Pointz Building Rear View",
+      "raw_title": "File:5 Pointz Building Rear View.jpg",
+      "alt_text": "Rear view of the 5 Pointz building: fire escapes, grey sky, and every wall panel painted in large graffiti pieces reading names and crews.",
+      "author": "Vinniebar",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:5_Pointz_Building_Rear_View.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/5_Pointz_Building_Rear_View.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY SA -3.0",
+      "commons_artist": "Vinniebar",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-SA-3.0; author Vinniebar. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "5 Pointz Building Rear View"
+    },
+    {
+      "asset_id": "wikimedia:File:5 Pointz Rear November 2010.JPG",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "5 Pointz, rear wall, November 2010",
+      "raw_title": "File:5 Pointz Rear November 2010.JPG",
+      "alt_text": "Rear wall of 5 Pointz in November 2010: dozens of aerosol pieces stacked on top of each other, with bright figures and crisp wildstyle letters.",
+      "author": "Eco84",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:5_Pointz_Rear_November_2010.JPG",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/5_Pointz_Rear_November_2010.JPG",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY SA -3.0",
+      "commons_artist": "Eco84",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-SA-3.0; author Eco84. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "5 Pointz, rear wall, November 2010"
+    },
+    {
+      "asset_id": "wikimedia:File:5 Pointz; Jackson Avenue and Crane Street (14948341).jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "5 Pointz, Jackson Avenue and Crane Street",
+      "raw_title": "File:5 Pointz; Jackson Avenue and Crane Street (14948341).jpg",
+      "alt_text": "Street corner view of 5 Pointz at Jackson Avenue and Crane Street, Long Island City: industrial windows framed by overlapping murals, a yellow cab passing in front.",
+      "author": "Jorge Cortell",
+      "author_death_year": null,
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:5_Pointz;_Jackson_Avenue_and_Crane_Street_(14948341).jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/5_Pointz%3B_Jackson_Avenue_and_Crane_Street_%2814948341%29.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY 3.0",
+      "commons_artist": "Jorge Cortell",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-3.0; author Jorge Cortell. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "5 Pointz, Jackson Avenue and Crane Street"
+    },
+    {
+      "asset_id": "wikimedia:File:5 Pointz Rear September 2012 (14948331).jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "5 Pointz, rear fa\u00e7ade, September 2012",
+      "raw_title": "File:5 Pointz Rear September 2012 (14948331).jpg",
+      "alt_text": "Rear fa\u00e7ade of 5 Pointz in September 2012: tall warehouse walls fully covered with layered aerosol murals, blue sky overhead.",
+      "author": "Jorge Cortell",
+      "author_death_year": null,
+      "licence": "CC-BY-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:5_Pointz_Rear_September_2012_(14948331).jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/5_Pointz_Rear_September_2012_%2814948331%29.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY 3.0",
+      "commons_artist": "Jorge Cortell",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-3.0; author Jorge Cortell. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "5 Pointz, rear fa\u00e7ade, September 2012"
+    },
+    {
+      "asset_id": "wikimedia:File:Queens, NY , view from the Subway - panoramio.jpg",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "5 Pointz seen from the Queens subway",
+      "raw_title": "File:Queens, NY , view from the Subway - panoramio.jpg",
+      "alt_text": "5 Pointz from an elevated New York subway platform in Queens: the painted warehouse spreading across the frame, train tracks in the foreground.",
+      "author": "Patrick Nouhailler",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Queens,_NY_,_view_from_the_Subway_-_panoramio.jpg",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Queens%2C_NY_%2C_view_from_the_Subway_-_panoramio.jpg",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY SA -3.0",
+      "commons_artist": "Patrick Nouhailler",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-SA-3.0; author Patrick Nouhailler. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "5 Pointz seen from the Queens subway"
+    },
+    {
+      "asset_id": "wikimedia:File:Hunters Point.JPG",
+      "assignments": [
+        {
+          "project_id": "ml",
+          "unit_id": "ML-CPA-E"
+        }
+      ],
+      "title": "Hunters Point with 5 Pointz",
+      "raw_title": "File:Hunters Point.JPG",
+      "alt_text": "Wide view of Hunters Point in Long Island City with the painted 5 Pointz warehouse in the mid-ground and the Manhattan skyline rising behind it.",
+      "author": "Patrice78500",
+      "author_death_year": null,
+      "licence": "CC-BY-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "canonical_source_url": "https://commons.wikimedia.org/wiki/File:Hunters_Point.JPG",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hunters_Point.JPG",
+      "provider": "wikimedia_commons",
+      "eu_term_ok": true,
+      "eu_term_reason": "Licensed by the rights holder under CC-BY-SA-3.0 on the Commons file page; publication relies on the licence, not on an expired term.",
+      "rights_status": "ok",
+      "flag_reason": null,
+      "commons_licence": "CC BY SA -3.0",
+      "commons_artist": "Patrice78500",
+      "date": null,
+      "cropped": false,
+      "rights_checked_on": "2026-12-21",
+      "rights_source": "Commons file page: CC-BY-SA-3.0; author Patrice78500. Checked via Commons imageinfo API on 2026-12-21.",
+      "approved_by": "professor in-session instruction 2026-12-21 (street-art backgrounds for ML-CPA-E)",
+      "brief": "Background street-art photograph from 5 Pointz, the Long Island City graffiti landmark whitewashed in November 2013.",
+      "origin": "ML-CPA-E hip-hop street-art pass; Commons 5 Pointz category, 2026-12-21",
+      "brief_title": "Hunters Point with 5 Pointz"
     }
   ]
 }

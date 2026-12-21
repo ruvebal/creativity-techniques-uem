@@ -53,6 +53,7 @@ const decks = [
   '/tracks/ct/u-3-development-solutions/',
   '/tracks/ct/u-4-workplace-application/',
   '/master-lectures/creative-process-analysis/',
+  '/master-lectures/creative-process-analysis-endtroducing/',
 ];
 
 function findChrome() {

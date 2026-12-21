@@ -36,8 +36,8 @@ Critical step is mandatory. Erlewine’s AllMusic review is a **primary discussi
 | Artefact | Note |
 | -------- | ---- |
 | Case lesson | `/lessons/en/master-lectures/creative-process-analysis-endtroducing/` — fork of the method lesson; method stays on the parent page |
-| Optional 3–6 slides | Insert into the special-unit deck as case demo — still ≤ 6 Masterclass ideas overall |
-| Lab | Same 8-step card; this case as shared board demo |
+| Case deck | `/master-lectures/creative-process-analysis-endtroducing/` — its own slideshow. Do not insert case slides into the method deck. |
+| Lab | Same 8-step card; this case as the board demo on the case deck |
 | Professor brief | Already drafted in `session-prompts/` |
 
 Prefer extending the existing special unit over spinning a parallel track ID.

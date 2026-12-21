@@ -29,6 +29,12 @@ description: 'English lesson hub for Creativity Techniques and master lectures.'
       </a>
     </li>
     <li>
+      <a href="{{ '/lessons/en/master-lectures/creative-process-analysis-endtroducing/' | relative_url }}">
+        <strong>Creative process analysis · Endtroducing case</strong>
+        <span>Worked case · <em>own slideshow</em></span>
+      </a>
+    </li>
+    <li>
       <a href="{{ '/lessons/en/master-lectures/imagination-chekhov-body/' | relative_url }}">
         <strong>Imagination series</strong>
         <span>Chekhov imagined body → Bachelard material imagination · two Mondays</span>

@@ -156,7 +156,7 @@ breadcrumbs = breadcrumbs | push: breadcrumb_item %} {% endif %} {% endfor %}
 						href="{{ site.url }}{{ site.baseurl }}{{ page.url }}"
 						class="lesson-permalink"
 						aria-label="Permanent link to this lesson">
-						{{ site.url }}{{ site.baseurl }}{{ page.url }}
+						{{ site.url }}{{ site.baseurl }}{{ page.url | replace: '/', '/<wbr>' }}
 					</a>
 				</p>
 			</header>

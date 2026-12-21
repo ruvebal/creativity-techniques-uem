@@ -150,12 +150,7 @@ Dramaturgy here is compositional: it realises ideas *in* the medium.
 
 ### Critical emphasis
 
-<figure class="lesson-figure" id="figure-masterclass-6">
-<img src="{{ '/assets/images/deck-media/1ab95a4cc1ab40a2.webp' | relative_url }}" alt="A printed 1911 table of Binet–Simon test results from two Paris schools: rows of test tasks cross-referenced with pass rates (out of 10) for each age group." loading="lazy" decoding="async">
-<figcaption>{% include lesson-figure.html deck="creative-process-analysis" slide="masterclass-6" %}</figcaption>
-</figure>
-
-A test score is not the designer in context.
+A test score is not the designer in context. Whose labour is visible, and who gets credit or pay?
 
 > “the ability of divergent thinking with a paper clip may tell us little about an individual's talent in music.”  
 > — [(Chen 2011, 26)](#ref-chen-2011)

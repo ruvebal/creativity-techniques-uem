@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title-ct-pass-17-claim-circulates desc-ct-pass-17-claim-circulates">
+  <title id="title-ct-pass-17-claim-circulates">The claim circulates</title>
+  <desc id="desc-ct-pass-17-claim-circulates">Do not treat the first-album claim as settled. Wikipedia repeats it and also names earlier sample-heavy albums.</desc>
+  <rect width="1600" height="900" fill="#12080c"/>
+  
+  <text x="70" y="120" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="600" fill="#FFF5F3" text-anchor="start">The claim circulates</text>
+  <text x="70" y="190" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#C93532" text-anchor="start">Do not teach it as settled fact.</text>
+  <rect x="70" y="280" width="1080" height="160" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="332" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFF5F3" text-anchor="start">“Entirely from samples”</text>
+  <text x="98" y="372" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Wikipedia repeats a Guinness line.</text>
+  <rect x="70" y="480" width="1080" height="160" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="532" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFF5F3" text-anchor="start">Earlier sample-heavy albums</text>
+  <text x="98" y="572" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">The same article names them. Say so.</text>
+
+</svg>

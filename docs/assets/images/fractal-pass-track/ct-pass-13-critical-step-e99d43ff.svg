@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title-ct-pass-13-critical-step desc-ct-pass-13-critical-step">
+  <title id="title-ct-pass-13-critical-step">Critical: a score is not the designer</title>
+  <desc id="desc-ct-pass-13-critical-step">Three questions on the right: whose labour is visible, who gets credit or pay, and a score is not the designer.</desc>
+  <rect width="1600" height="900" fill="#12080c"/>
+  
+  <text x="1320" y="240" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#FFF5F3" text-anchor="middle">Step 7 is mandatory</text>
+  
+  <rect x="1080" y="310" width="480" height="110" rx="16" fill="#221016" stroke="#C93532" stroke-width="2"/>
+  <text x="1320" y="378" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#FFF5F3" text-anchor="middle">Whose labour is visible?</text>
+  <rect x="1080" y="450" width="480" height="110" rx="16" fill="#221016" stroke="#C93532" stroke-width="2"/>
+  <text x="1320" y="518" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#FFF5F3" text-anchor="middle">Who gets credit or pay?</text>
+  <rect x="1080" y="590" width="480" height="110" rx="16" fill="#221016" stroke="#C93532" stroke-width="2"/>
+  <text x="1320" y="658" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#FFF5F3" text-anchor="middle">A score is not the designer.</text>
+  <text x="1320" y="770" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#E7C9C4" text-anchor="middle">Ask with evidence from the trail.</text>
+
+</svg>

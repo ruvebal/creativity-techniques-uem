@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title-ct-pass-10-eight-steps desc-ct-pass-10-eight-steps">
+  <title id="title-ct-pass-10-eight-steps">Eight steps for reading a creative process</title>
+  <desc id="desc-ct-pass-10-eight-steps">Eight numbered steps in order: Describe, Inventory, Forms, Origin, Context, Meaning, Critical, Circulation. Step 7, Critical, is marked as mandatory. Without step 7 the card fails.</desc>
+  <rect width="1600" height="900" fill="#12080c"/>
+  
+  <text x="70" y="88" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="600" fill="#FFF5F3" text-anchor="start">Eight steps</text>
+  <text x="70" y="138" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#E7C9C4" text-anchor="start">Walk them in order. Do not skip the critical step.</text>
+  <text x="70" y="184" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#C93532" text-anchor="start">Without step 7 the card fails.</text>
+  
+  <rect x="70" y="210" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="292" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">1</text>
+  <text x="160" y="268" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Describe</text>
+  <text x="160" y="308" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Task and sequence</text>
+  <rect x="70" y="360" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="442" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">2</text>
+  <text x="160" y="418" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Inventory</text>
+  <text x="160" y="458" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Stages, tools, people</text>
+  <rect x="70" y="510" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="592" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">3</text>
+  <text x="160" y="568" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Forms</text>
+  <text x="160" y="608" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Rules that shaped it</text>
+  <rect x="70" y="660" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="98" y="742" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">4</text>
+  <text x="160" y="718" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Origin</text>
+  <text x="160" y="758" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Where the steps come from</text>
+  <rect x="640" y="210" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="668" y="292" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">5</text>
+  <text x="730" y="268" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Context</text>
+  <text x="730" y="308" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Brief, time, who decides</text>
+  <rect x="640" y="360" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="668" y="442" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">6</text>
+  <text x="730" y="418" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Meaning</text>
+  <text x="730" y="458" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">A hypothesis, with evidence</text>
+  <rect x="640" y="510" width="540" height="130" rx="16" fill="#3A1518" stroke="#C93532" stroke-width="2"/>
+  <text x="668" y="592" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C93532" text-anchor="start">7</text>
+  <text x="730" y="568" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Critical</text>
+  <text x="730" y="608" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Whose labour, credit, pay</text>
+  <rect x="640" y="660" width="540" height="130" rx="16" fill="#221016" stroke="#963590" stroke-width="2"/>
+  <text x="668" y="742" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" fill="#C9C932" text-anchor="start">8</text>
+  <text x="730" y="718" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#FFF5F3" text-anchor="start">Circulation</text>
+  <text x="730" y="758" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#E7C9C4" text-anchor="start">Making, then recognition</text>
+
+</svg>

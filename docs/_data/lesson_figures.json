@@ -63,33 +63,15 @@
   },
   "creative-process-analysis": {
     "cover": {
-      "src": "/assets/images/deck-media/1b014b8e74a8b772.webp",
-      "alt": "Diagram of an iterative cycle: planning, requirements, analysis and design, implementation, testing and evaluation, looping back before deployment.",
-      "caption_html": "<span class=\"slide-caption__title\">Iterative Process Diagram</span> · <span class=\"slide-caption__author\">Krupadeluxe</span> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Iterative_Process_Diagram.svg/1920px-Iterative_Process_Diagram.svg.png\" target=\"_blank\" rel=\"noopener\">Source</a>",
-      "rights_status": "flagged"
-    },
-    "analysis-model": {
-      "src": "/assets/images/deck-media/206324d9cdf778ac.webp",
-      "alt": "A 1921 page of standard process-chart symbols by Frank and Lillian Gilbreth: a column of circles, squares and arrows, each labelled with the step it records.",
-      "caption_html": "<span class=\"slide-caption__title\">Standard Symbols for Process Charts, 1921</span> · <span class=\"slide-caption__author\">Frank B. Gilbreth and Lillian M. Gilbreth</span> · <span class=\"slide-caption__rights\">Rights under review. Pedagogical illustration only.</span> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/2/20/Standard_Symbols_for_Process_Charts_%281%29%2C_1921.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
-      "rights_status": "flagged"
-    },
-    "masterclass-1": {
-      "src": "/assets/images/deck-media/8a77d4b4393cc371.webp",
-      "alt": "A 1921 Gilbreth process chart of the 'present method' for ordering printed forms: numbered circles and squares run down the page, each labelled with who does what.",
-      "caption_html": "<span class=\"slide-caption__title\">Process Chart for Ordering Blank Forms – Present Method, 1921</span> · <span class=\"slide-caption__author\">Frank B. Gilbreth and Lillian M. Gilbreth</span> · <span class=\"slide-caption__rights\">Rights under review. Pedagogical illustration only.</span> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/4/45/Process_Chart_for_Ordering_Blank_Forms_-_Present_Method%2C_1921.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
-      "rights_status": "flagged"
+      "src": "/assets/images/deck-media/57d7c47591fc93f2.webp",
+      "alt": "Leonardo sketch of a flying machine from around 1505.",
+      "caption_html": "<span class=\"slide-caption__title\">Leonardo Design for a Flying Machine, c. 1505</span> · <span class=\"slide-caption__author\">Leonardo da Vinci</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/d/da/Leonardo_Design_for_a_Flying_Machine%2C_c._1505.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
     },
     "masterclass-2": {
       "src": "/assets/images/deck-media/a4122f03534da849.webp",
       "alt": "A wooden Jacquard loom in a museum: warp threads stretched on one side and a long chain of punched cards hanging on the other, the cards carrying the woven pattern.",
       "caption_html": "<span class=\"slide-caption__title\">A Jacquard loom showing information punchcards</span> · <span class=\"slide-caption__author\">Stephen C. Dickson</span> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/A_Jacquard_loom_showing_information_punchcards%2C_National_Museum_of_Scotland.jpg/1920px-A_Jacquard_loom_showing_information_punchcards%2C_National_Museum_of_Scotland.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
-      "rights_status": "ok"
-    },
-    "masterclass-3": {
-      "src": "/assets/images/deck-media/57d7c47591fc93f2.webp",
-      "alt": "Leonardo sketch of a flying machine from around 1505.",
-      "caption_html": "<span class=\"slide-caption__title\">Leonardo Design for a Flying Machine, c. 1505</span> · <span class=\"slide-caption__author\">Leonardo da Vinci</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/d/da/Leonardo_Design_for_a_Flying_Machine%2C_c._1505.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
       "rights_status": "ok"
     },
     "masterclass-4": {
@@ -103,23 +85,67 @@
       "alt": "A 19th-century wood engraving of Loïe Fuller's Serpentine Dance in eight panels: the dancer's swirling silk takes the shape of serpents, a basket, a propeller and butterflies.",
       "caption_html": "<span class=\"slide-caption__title\">La danse serpentine, Loïe Fuller et ses transformations</span> · <span class=\"slide-caption__author\">Unknown author (before 1900)</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg/1920px-La_danse_serpentine%2C_Lo%C3%AFe_Fuller_et_ses_transformations.jpg\" target=\"_blank\" rel=\"noopener\">Source</a>",
       "rights_status": "ok"
-    },
-    "masterclass-6": {
-      "src": "/assets/images/deck-media/1ab95a4cc1ab40a2.webp",
-      "alt": "A printed 1911 table of Binet–Simon test results from two Paris schools: rows of test tasks cross-referenced with pass rates (out of 10) for each age group.",
-      "caption_html": "<span class=\"slide-caption__title\">Tableau de résultats au test de Binet-Simon</span> · <span class=\"slide-caption__author\">Alfred Binet</span> · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/d/d9/Tableau_de_r%C3%A9sultats_au_test_de_Binet-Simon.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+    }
+  },
+  "creative-process-analysis-endtroducing": {
+    "cover": {
+      "src": "/assets/images/deck-media/e0cfe4bf52d2c23f.webp",
+      "alt": "The full 5 Pointz warehouse in Long Island City, every outer wall covered in colourful aerosol murals, tags, and pieces, seen from street level in January 2013.",
+      "caption_html": "<span class=\"slide-caption__title\">View of 5 Pointz, January 20, 2013</span> · <span class=\"slide-caption__author\">Ezmosis</span> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/9/9a/View_of_5_Pointz%2C_January_20%2C_2013.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
       "rights_status": "ok"
     },
-    "lab-1": {
-      "src": "/assets/images/deck-media/49671848d45566b1.webp",
-      "alt": "A 1921 Gilbreth 'proposed process chart' for first orders: a short vertical flow of numbered steps for preparing a purchase order, each with a line of description.",
-      "caption_html": "<span class=\"slide-caption__title\">Proposed Process Chart for First Orders, 1921</span> · <span class=\"slide-caption__author\">Frank B. Gilbreth and Lillian M. Gilbreth</span> · <span class=\"slide-caption__rights\">Rights under review. Pedagogical illustration only.</span> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/4/4c/Proposed_Process_Chart_for_First_Orders%2C_1921.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
-      "rights_status": "flagged"
+    "analysis-opener": {
+      "src": "/assets/images/deck-media/2cfe3ce9ef1f568c.webp",
+      "alt": "Close-up of a dense 5 Pointz wall: layered wildstyle letters, cartoon characters, and spray tags overlapping on a weathered brick surface.",
+      "caption_html": "<span class=\"slide-caption__title\">5pointz wall</span> · <span class=\"slide-caption__author\">P.Lindgren</span> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/a/ab/5pointz_wall.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
     },
-    "lab-2": {
-      "src": "/assets/images/deck-media/aa4c4294c2dad0b2.webp",
-      "alt": "Historic drafting-room methods plate from 1918 showing workstations.",
-      "caption_html": "<span class=\"slide-caption__title\">Drafting room methods (1918) (14778398165)</span> · <span class=\"slide-caption__author\">Charles Dickey Collins</span> · <a href=\"https://www.flickr.com/commons/usage/\" target=\"_blank\" rel=\"noopener\">Public domain</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/0/0c/Drafting_room_methods_%281918%29_%2814778398165%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+    "analysis-model": {
+      "src": "/assets/images/deck-media/32e4441cb6458369.webp",
+      "alt": "Rear view of the 5 Pointz building: fire escapes, grey sky, and every wall panel painted in large graffiti pieces reading names and crews.",
+      "caption_html": "<span class=\"slide-caption__title\">5 Pointz Building Rear View</span> · <span class=\"slide-caption__author\">Vinniebar</span> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/9/97/5_Pointz_Building_Rear_View.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-1": {
+      "src": "/assets/images/deck-media/891c889b05451be2.webp",
+      "alt": "A top view of a pale Akai MPC60 sampler, with sixteen grey pads, a small green screen, a round dial, and rows of buttons.",
+      "caption_html": "<span class=\"slide-caption__title\">Akai MPC60</span> · <span class=\"slide-caption__author\">Matt Friedman</span> · <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/2/2d/Akai_MPC60.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-2": {
+      "src": "/assets/images/deck-media/ef328b97db39daa1.webp",
+      "alt": "Two silver Vestax turntables side by side, each with a black vinyl record and tonearm, and a Vestax mixer with faders between them.",
+      "caption_html": "<span class=\"slide-caption__title\">Turntables and mixer</span> · <span class=\"slide-caption__author\">Baskoner</span> · <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/6/64/Turntables_and_mixer.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-3": {
+      "src": "/assets/images/deck-media/d207af56c6ba46a4.webp",
+      "alt": "Rear wall of 5 Pointz in November 2010: dozens of aerosol pieces stacked on top of each other, with bright figures and crisp wildstyle letters.",
+      "caption_html": "<span class=\"slide-caption__title\">5 Pointz, rear wall, November 2010</span> · <span class=\"slide-caption__author\">Eco84</span> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/6/60/5_Pointz_Rear_November_2010.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-4": {
+      "src": "/assets/images/deck-media/bfa854d55ec15b0a.webp",
+      "alt": "Street corner view of 5 Pointz at Jackson Avenue and Crane Street, Long Island City: industrial windows framed by overlapping murals, a yellow cab passing in front.",
+      "caption_html": "<span class=\"slide-caption__title\">5 Pointz, Jackson Avenue and Crane Street</span> · <span class=\"slide-caption__author\">Jorge Cortell</span> · <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/d/da/5_Pointz%3B_Jackson_Avenue_and_Crane_Street_%2814948341%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-5": {
+      "src": "/assets/images/deck-media/f1ab748e9078eacc.webp",
+      "alt": "Rear façade of 5 Pointz in September 2012: tall warehouse walls fully covered with layered aerosol murals, blue sky overhead.",
+      "caption_html": "<span class=\"slide-caption__title\">5 Pointz, rear façade, September 2012</span> · <span class=\"slide-caption__author\">Jorge Cortell</span> · <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/8/80/5_Pointz_Rear_September_2012_%2814948331%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "masterclass-6": {
+      "src": "/assets/images/deck-media/a33cbf5aa47e2487.webp",
+      "alt": "5 Pointz from an elevated New York subway platform in Queens: the painted warehouse spreading across the frame, train tracks in the foreground.",
+      "caption_html": "<span class=\"slide-caption__title\">5 Pointz seen from the Queens subway</span> · <span class=\"slide-caption__author\">Patrick Nouhailler</span> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/c/c3/Queens%2C_NY_%2C_view_from_the_Subway_-_panoramio.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
+      "rights_status": "ok"
+    },
+    "outro": {
+      "src": "/assets/images/deck-media/152b12320559d6a9.webp",
+      "alt": "Wide view of Hunters Point in Long Island City with the painted 5 Pointz warehouse in the mid-ground and the Manhattan skyline rising behind it.",
+      "caption_html": "<span class=\"slide-caption__title\">Hunters Point with 5 Pointz</span> · <span class=\"slide-caption__author\">Patrice78500</span> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> · <a href=\"https://upload.wikimedia.org/wikipedia/commons/0/0a/Hunters_Point.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" target=\"_blank\" rel=\"noopener\">Source</a>",
       "rights_status": "ok"
     }
   },

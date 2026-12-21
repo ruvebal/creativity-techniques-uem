@@ -89,6 +89,16 @@
     "alt_en": "Ornamental geometric band (placeholder \u2014 not a semantic plate) for Creative process analysis master lecture; abstract, no people.",
     "semantic": false
   },
+  "creative-process-analysis-endtroducing": {
+    "asset": "ct-u2-threshold",
+    "course": "CT",
+    "index": 16,
+    "family": "ct",
+    "mode": "hexaform",
+    "master_idea": "Walk the sample trail before you praise the album",
+    "alt_en": "Ornamental geometric band (placeholder \u2014 not a semantic plate) for the Endtroducing case; abstract, no people.",
+    "semantic": false
+  },
   "who-creates-edison": {
     "asset": "ct-u3-branching",
     "course": "CT",
