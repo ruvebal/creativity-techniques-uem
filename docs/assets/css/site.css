@@ -3569,6 +3569,10 @@ main#main:has(.lesson-wrapper) {
 	max-width: 46rem;
 }
 
+.lesson-figure--book {
+	max-width: 14rem;
+}
+
 .lesson-figure img,
 .lesson-diagram img {
 	display: block;

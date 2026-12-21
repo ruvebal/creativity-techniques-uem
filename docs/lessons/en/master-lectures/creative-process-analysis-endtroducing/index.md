@@ -91,11 +91,10 @@ Shadow calls the method a collage. In a 2012 NPR interview he said: “I call it
 
 The long book interview with Eliot Wilder (2005), in the 33⅓ series, is where Shadow explained the method in detail.
 
-<figure class="lesson-figure lesson-figure--book" id="figure-wilder-cover" style="max-width:220px">
-<a href="https://openlibrary.org/books/OL8167967M/DJ_Shadows_Endtroducing..." target="_blank" rel="noopener">
+<figure class="lesson-figure lesson-figure--book" id="figure-wilder-cover">
 <img src="https://covers.openlibrary.org/b/id/630281-L.jpg" alt="Cover of Eliot Wilder, DJ Shadow's Endtroducing... (33 1/3, Continuum 2005): small square paperback with the album title in a modernist sans-serif on a dark ground." loading="lazy" decoding="async">
-</a>
-<figcaption>Eliot Wilder, <em>DJ Shadow’s Endtroducing…..</em> 33⅓ series, Continuum 2005. Cover shown for bibliographic identification; image © the publisher. <a href="https://openlibrary.org/books/OL8167967M/DJ_Shadows_Endtroducing..." target="_blank" rel="noopener">Open Library edition record</a>.</figcaption>
+<figcaption>Eliot Wilder, <em>DJ Shadow’s Endtroducing…..</em> 33⅓ series, Continuum, 2005. Cover shown for bibliographic identification; image © the publisher. <a href="https://openlibrary.org/books/OL8167967M/DJ_Shadows_Endtroducing..." target="_blank" rel="noopener">Open Library edition record</a>.
+</figcaption>
 </figure>
 
 In that interview Shadow placed the method inside hip-hop:
